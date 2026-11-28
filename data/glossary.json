@@ -7574,26 +7574,21 @@
     "de": "verhalten, sich",
     "uk": [
       {
-        "term": "складатися",
+        "term": "обстояти",
         "occurrences": [
           "3.328",
+          "3.3421",
           "4.022",
           "4.023",
           "4.062",
           "4.5",
-          "5.552"
-        ]
-      },
-      {
-        "term": "так само",
-        "occurrences": [
-          "3.3421",
+          "5.552",
           "5.633"
         ]
       }
     ],
-    "ogden": "work, happen, things stand, be the case",
-    "pears": "behave, be, things stand"
+    "ogden": "work, happen, things stand, possess, be the case, be like",
+    "pears": "behave, be so, things stand, be the state of things, be like"
   },
   {
     "de": "verhalten, sich zu einander",
