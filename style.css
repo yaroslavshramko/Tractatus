@@ -167,3 +167,21 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 
 /* Centered, one-fifth-width divider before the chapter 2 conclusion. */
 #commentary-2 .section-commentary-body hr{width:20%;margin:1.5em auto;border:0;border-top:1px solid var(--line)}
+
+
+/* Editorial hierarchy for individual proposition commentaries. */
+.proposition > .comment:not(.note) > .proposition-comment-title {
+  margin: 0 0 .8em;
+  font-size: 1.12rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  color: var(--text);
+}
+.proposition > .comment:not(.note) > h3 {
+  margin: 1.25em 0 .5em;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+}
