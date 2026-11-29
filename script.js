@@ -1,4 +1,16 @@
 const tractatusGerman = Object.create(null);
+const commentaryTitles = new Map();
+function commentaryKey(number, index = 0) { return String(number) + ":" + String(index); }
+function renderCommentaryTitle(panel, number, index) {
+  const title = commentaryTitles.get(commentaryKey(number, index));
+  if (!title) return;
+  const heading = document.createElement("h2");
+  heading.className = "proposition-comment-title";
+  heading.innerHTML = title;
+  const first = panel.firstElementChild;
+  if (first && /^(P|H[1-6])$/.test(first.tagName) && first.textContent.trim() === heading.textContent.trim()) first.remove();
+  panel.prepend(heading);
+}
 function propositionElement(item) {
   const wrapper = document.createElement("div");
   wrapper.className = "proposition";
@@ -103,7 +115,10 @@ function propositionElement(item) {
     const panel = document.createElement("div");
     panel.className = kind === "note" ? "comment note" : "comment";
     panel.innerHTML = content;
-    if (kind === "comment") panel.dataset.commentIndex = String(commentIndex);
+    if (kind === "comment") {
+      panel.dataset.commentIndex = String(commentIndex);
+      renderCommentaryTitle(panel, item.number, commentIndex);
+    }
     wrapper.appendChild(panel);
     button.addEventListener("click", event => { event.stopPropagation(); panel.classList.toggle("visible"); });
   }
@@ -231,6 +246,12 @@ async function loadTractatus() {
     const tractatus = await Promise.all([fetchJson("data/tractatus1.json"), fetchJson("data/tractatus2.json")]);
     const branchFiles = [["3","data/tractatus3.json"],["4","data/tractatus4.json"],["5","data/tractatus5.json"],["6","data/tractatus6.json"],["7","data/tractatus7.json"]];
     for (const [number,path] of branchFiles) { try { const branch=await fetchBranch(path); const branchIndex=tractatus.findIndex(item=>item.number===number); if(branchIndex!==-1) tractatus[branchIndex]=branch; else tractatus.push(branch); } catch(error) { console.error(`Не вдалося завантажити ${path}:`,error); } }
+    try {
+      const entries = await fetchJson("data/comments-index.json");
+      if (Array.isArray(entries)) entries.forEach(entry => {
+        if (typeof entry.title === "string" && entry.title.trim()) commentaryTitles.set(commentaryKey(entry.number, entry.commentIndex ?? 0), entry.title);
+      });
+    } catch (error) { console.error("Не вдалося завантажити заголовки коментарів:", error); }
     tractatus.sort((a,b)=>Number(a.number)-Number(b.number)); tree.replaceChildren(); tractatus.forEach(item=>tree.appendChild(propositionElement(item)));
     try {
       const sectionComments = await fetchJson("data/section-commentaries.json");
