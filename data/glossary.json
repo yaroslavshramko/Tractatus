@@ -5189,6 +5189,19 @@
     "pears": "natural science"
   },
   {
+    "de": "naturwissenschaftlich",
+    "uk": [
+      {
+        "term": "природничо-науковий",
+        "occurrences": [
+          "6.111"
+        ]
+      }
+    ],
+    "ogden": "of natural science",
+    "pears": "of natural science"
+  },
+  {
     "de": "Negation",
     "uk": [
       {
