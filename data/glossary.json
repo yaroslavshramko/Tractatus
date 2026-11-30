@@ -4862,6 +4862,21 @@
     "pears": "logical product"
   },
   {
+    "de": "Logisches",
+    "uk": [
+      {
+        "term": "логічне",
+        "occurrences": [
+          "2.0121",
+          "4.023",
+          "6.3211"
+        ]
+      }
+    ],
+    "ogden": "logical entity, logical features, something logical",
+    "pears": "in the province of logic, logically, something logical"
+  },
+  {
     "de": "Mannigfaltigkeit",
     "uk": [
       {
