@@ -4987,6 +4987,19 @@
     "pears": "possible"
   },
   {
+    "de": "möglich machen",
+    "uk": [
+      {
+        "term": "давати змогу",
+        "occurrences": [
+          "5.555"
+        ]
+      }
+    ],
+    "ogden": "make possible",
+    "pears": "make possible"
+  },
+  {
     "de": "Möglichkeit",
     "uk": [
       {
