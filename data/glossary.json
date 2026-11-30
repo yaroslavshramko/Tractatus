@@ -5291,6 +5291,19 @@
     "pears": "necessity"
   },
   {
+    "de": "Nullmethode",
+    "uk": [
+      {
+        "term": "нульовий метод",
+        "occurrences": [
+          "6.121"
+        ]
+      }
+    ],
+    "ogden": "zero-method",
+    "pears": "zero-method"
+  },
+  {
     "de": "offenbar",
     "uk": [
       {
@@ -6786,6 +6799,19 @@
     ],
     "ogden": "substance",
     "pears": "substance"
+  },
+  {
+    "de": "Substitutionsmethode",
+    "uk": [
+      {
+        "term": "метод підстановки",
+        "occurrences": [
+          "6.24"
+        ]
+      }
+    ],
+    "ogden": "method of substitution",
+    "pears": "method of substitution"
   },
   {
     "de": "successive Anwendung",
