@@ -5402,6 +5402,19 @@
     "pears": "sign for operation"
   },
   {
+    "de": "Personenname",
+    "uk": [
+      {
+        "term": "власне ім’я",
+        "occurrences": [
+          "3.323"
+        ]
+      }
+    ],
+    "ogden": "proper name",
+    "pears": "proper name of a person"
+  },
+  {
     "de": "Philosophie",
     "uk": [
       {
