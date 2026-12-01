@@ -5594,6 +5594,21 @@
     "pears": "proper name of a person"
   },
   {
+    "de": "Philosoph",
+    "uk": [
+      {
+        "term": "філософ",
+        "occurrences": [
+          "4.003",
+          "4.1121",
+          "4.122"
+        ]
+      }
+    ],
+    "ogden": "philosopher",
+    "pears": "philosopher"
+  },
+  {
     "de": "Philosophie",
     "uk": [
       {
