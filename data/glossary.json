@@ -5633,6 +5633,20 @@
     "pears": "philosophy"
   },
   {
+    "de": "Philosophie der Logik",
+    "uk": [
+      {
+        "term": "філософія логіки",
+        "occurrences": [
+          "4.1121",
+          "6.113"
+        ]
+      }
+    ],
+    "ogden": "philosophy of logic",
+    "pears": "philosophy of logic"
+  },
+  {
     "de": "philosophisch",
     "uk": [
       {
