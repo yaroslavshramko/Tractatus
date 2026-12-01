@@ -5804,6 +5804,20 @@
     "pears": "psychology"
   },
   {
+    "de": "psychologisch",
+    "uk": [
+      {
+        "term": "психологічний",
+        "occurrences": [
+          "4.1121",
+          "6.3631"
+        ]
+      }
+    ],
+    "ogden": "psychological",
+    "pears": "psychological"
+  },
+  {
     "de": "Raum",
     "uk": [
       {
