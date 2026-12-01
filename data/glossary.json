@@ -5633,6 +5633,22 @@
     "pears": "philosophy"
   },
   {
+    "de": "philosophisch",
+    "uk": [
+      {
+        "term": "філософський",
+        "occurrences": [
+          "4.003",
+          "4.112",
+          "4.128",
+          "5.641"
+        ]
+      }
+    ],
+    "ogden": "philosophical",
+    "pears": "philosophical"
+  },
+  {
     "de": "Physik",
     "uk": [
       {
