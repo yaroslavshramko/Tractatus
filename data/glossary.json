@@ -8288,12 +8288,17 @@
       {
         "term": "істиннісна операція",
         "occurrences": [
-          "5.3"
+          "5.234",
+          "5.3",
+          "5.32",
+          "5.41",
+          "5.442",
+          "5.54"
         ]
       }
     ],
     "ogden": "truth-operation",
-    "pears": "truth-operation"
+    "pears": "truth-operation, operation"
   },
   {
     "de": "Wahrheitswert",
