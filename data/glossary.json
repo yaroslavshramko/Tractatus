@@ -5857,6 +5857,19 @@
     "pears": "space"
   },
   {
+    "de": "Raumbrille",
+    "uk": [
+      {
+        "term": "просторові окуляри",
+        "occurrences": [
+          "4.0412"
+        ]
+      }
+    ],
+    "ogden": "spatial spectacles",
+    "pears": "spatial spectacles"
+  },
+  {
     "de": "räumlich",
     "uk": [
       {
@@ -5887,6 +5900,19 @@
     ],
     "ogden": "spatial",
     "pears": "spatial"
+  },
+  {
+    "de": "Raumpunkt",
+    "uk": [
+      {
+        "term": "точка простору",
+        "occurrences": [
+          "2.0131"
+        ]
+      }
+    ],
+    "ogden": "point in space",
+    "pears": "spatial point"
   },
   {
     "de": "Realität",
