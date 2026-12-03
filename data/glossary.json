@@ -6129,6 +6129,19 @@
     "pears": "correct, correctly, right, properly, aright"
   },
   {
+    "de": "Richtigkeit",
+    "uk": [
+      {
+        "term": "правильність",
+        "occurrences": [
+          "6.2321"
+        ]
+      }
+    ],
+    "ogden": "correctness",
+    "pears": "correctness"
+  },
+  {
     "de": "Sache",
     "uk": [
       {
