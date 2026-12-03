@@ -4317,6 +4317,19 @@
     "pears": "classification"
   },
   {
+    "de": "Kombinationsregel",
+    "uk": [
+      {
+        "term": "правило комбінування",
+        "occurrences": [
+          "4.442"
+        ]
+      }
+    ],
+    "ogden": "rule of combination",
+    "pears": "combinatory rule"
+  },
+  {
     "de": "komplex",
     "uk": [
       {
