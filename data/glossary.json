@@ -5942,8 +5942,8 @@
         ]
       }
     ],
-    "ogden": "justify",
-    "pears": "justify"
+    "ogden": "justify, justification",
+    "pears": "justify, justification"
   },
   {
     "de": "Rechtfertigung",
