@@ -6018,6 +6018,20 @@
     "pears": "series, row"
   },
   {
+    "de": "Reihenfolge",
+    "uk": [
+      {
+        "term": "порядок",
+        "occurrences": [
+          "4.442",
+          "5.501"
+        ]
+      }
+    ],
+    "ogden": "sequence, order",
+    "pears": "order"
+  },
+  {
     "de": "Relation",
     "uk": [
       {
