@@ -1177,6 +1177,25 @@
     "pears": "constituent"
   },
   {
+    "de": "besitzen",
+    "uk": [
+      {
+        "term": "володіти",
+        "occurrences": [
+          "3.34",
+          "4.002",
+          "4.04",
+          "4.123",
+          "4.1271",
+          "6.111",
+          "6.12"
+        ]
+      }
+    ],
+    "ogden": "possess",
+    "pears": "possess"
+  },
+  {
     "de": "bestätigen",
     "uk": [
       {
