@@ -5999,7 +5999,6 @@
         "term": "ряд",
         "occurrences": [
           "4.1252",
-          "4.31",
           "4.442",
           "4.45",
           "5.1",
@@ -6007,10 +6006,16 @@
           "5.2522",
           "6.02"
         ]
+      },
+      {
+        "term": "рядок",
+        "occurrences": [
+          "4.31"
+        ]
       }
     ],
-    "ogden": "series",
-    "pears": "series"
+    "ogden": "series, row",
+    "pears": "series, row"
   },
   {
     "de": "Relation",
