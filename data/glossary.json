@@ -6689,14 +6689,19 @@
           "5.156",
           "5.47",
           "5.471",
-          "5.472",
+          "5.472"
+        ]
+      },
+      {
+        "term": "реченнєва форма",
+        "occurrences": [
           "5.54",
           "5.541"
         ]
       }
     ],
-    "ogden": "form of proporition",
-    "pears": "propositional form"
+    "ogden": "form of proposition, proposition form, propositional form, form",
+    "pears": "propositional form, form of proposition"
   },
   {
     "de": "Satzgefüge",
