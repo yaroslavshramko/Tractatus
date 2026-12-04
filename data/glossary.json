@@ -8762,7 +8762,7 @@
     "de": "Wahrheitsbedingung",
     "uk": [
       {
-        "term": "істиннісна умова",
+        "term": "умова істинності",
         "occurrences": [
           "4.431",
           "4.442",
@@ -8775,6 +8775,19 @@
     ],
     "ogden": "truth-condition",
     "pears": "truth-condition"
+  },
+  {
+    "de": "Wahrheitsbedingungen des Satzes",
+    "uk": [
+      {
+        "term": "умови істинності речення",
+        "occurrences": [
+          "4.431"
+        ]
+      }
+    ],
+    "ogden": "truth-conditions of the proposition",
+    "pears": "truth-conditions of a proposition"
   },
   {
     "de": "Wahrheitsbegriff",
