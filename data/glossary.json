@@ -5439,6 +5439,19 @@
     "pears": "of natural science"
   },
   {
+    "de": "naturwissenschaftlicher Satz",
+    "uk": [
+      {
+        "term": "природничо-наукове речення",
+        "occurrences": [
+          "6.111"
+        ]
+      }
+    ],
+    "ogden": "proposition of natural science",
+    "pears": "proposition of natural science"
+  },
+  {
     "de": "Negation",
     "uk": [
       {
@@ -6670,7 +6683,6 @@
       {
         "term": "речення природознавства",
         "occurrences": [
-          "6.111",
           "6.53"
         ]
       }
