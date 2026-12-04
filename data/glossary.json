@@ -6665,6 +6665,19 @@
     "pears": "constituent of proposition"
   },
   {
+    "de": "Satzelement",
+    "uk": [
+      {
+        "term": "елемент речення",
+        "occurrences": [
+          "3.24"
+        ]
+      }
+    ],
+    "ogden": "propositional element",
+    "pears": "propositional element"
+  },
+  {
     "de": "Satzform",
     "uk": [
       {
