@@ -5476,6 +5476,19 @@
     "pears": "non-psychological"
   },
   {
+    "de": "Nicht-Satz",
+    "uk": [
+      {
+        "term": "не-речення",
+        "occurrences": [
+          "5.5351"
+        ]
+      }
+    ],
+    "ogden": "non-proposition",
+    "pears": "non-proposition"
+  },
+  {
     "de": "Nichtübereinstimmung",
     "uk": [
       {
