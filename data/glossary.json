@@ -6771,17 +6771,21 @@
           "3.12",
           "3.14",
           "3.143",
+          "3.1431",
+          "3.2",
           "3.21",
           "3.332",
+          "3.34",
           "3.41",
           "3.5",
+          "4.02",
           "4.44",
           "4.442",
           "5.31"
         ]
       }
     ],
-    "ogden": "propositional sign",
+    "ogden": "propositional sign, sign of a proposition",
     "pears": "propositional sign"
   },
   {
