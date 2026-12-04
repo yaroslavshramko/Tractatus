@@ -5854,6 +5854,19 @@
     "pears": "philosophical"
   },
   {
+    "de": "philosophischer Satz",
+    "uk": [
+      {
+        "term": "філософське речення",
+        "occurrences": [
+          "4.112"
+        ]
+      }
+    ],
+    "ogden": "philosophical proposition",
+    "pears": "philosophical proposition"
+  },
+  {
     "de": "Physik",
     "uk": [
       {
