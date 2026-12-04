@@ -5897,6 +5897,19 @@
     "pears": "positive fact"
   },
   {
+    "de": "positiver Satz",
+    "uk": [
+      {
+        "term": "позитивне речення",
+        "occurrences": [
+          "5.5151"
+        ]
+      }
+    ],
+    "ogden": "positive proposition",
+    "pears": "positive proposition"
+  },
+  {
     "de": "präjudizieren",
     "uk": [
       {
