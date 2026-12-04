@@ -135,6 +135,19 @@
     "pears": "derived"
   },
   {
+    "de": "abgeleiteter Satz",
+    "uk": [
+      {
+        "term": "виведене речення",
+        "occurrences": [
+          "6.127"
+        ]
+      }
+    ],
+    "ogden": "deduced proposition",
+    "pears": "derived proposition"
+  },
+  {
     "de": "abgrenzen",
     "uk": [
       {
