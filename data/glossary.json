@@ -4150,6 +4150,19 @@
     "pears": "content"
   },
   {
+    "de": "Inhalt des Satzes",
+    "uk": [
+      {
+        "term": "зміст речення",
+        "occurrences": [
+          "3.13"
+        ]
+      }
+    ],
+    "ogden": "content of the proposition",
+    "pears": "content of a proposition"
+  },
+  {
     "de": "innere Notwendigkeit",
     "uk": [
       {
