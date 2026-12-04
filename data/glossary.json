@@ -5481,6 +5481,19 @@
     "pears": "negative fact"
   },
   {
+    "de": "negativer Satz",
+    "uk": [
+      {
+        "term": "негативне речення",
+        "occurrences": [
+          "5.5151"
+        ]
+      }
+    ],
+    "ogden": "negative proposition",
+    "pears": "negative proposition"
+  },
+  {
     "de": "nennen",
     "uk": [
       {
