@@ -6800,6 +6800,23 @@
     "pears": "proposition of logic"
   },
   {
+    "de": "Satz der Mathematik",
+    "uk": [
+      {
+        "term": "речення математики",
+        "occurrences": [
+          "5.43",
+          "6.2",
+          "6.21",
+          "6.2321",
+          "6.2341"
+        ]
+      }
+    ],
+    "ogden": "proposition of mathematics, mathematical proposition",
+    "pears": "proposition of mathematics"
+  },
+  {
     "de": "Satz der Naturwissenschaft",
     "uk": [
       {
