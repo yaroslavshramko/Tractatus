@@ -5582,6 +5582,19 @@
     "pears": "non-proposition"
   },
   {
+    "de": "nichtssagender Satz",
+    "uk": [
+      {
+        "term": "речення, яке нічого не каже",
+        "occurrences": [
+          "6.121"
+        ]
+      }
+    ],
+    "ogden": "proposition which says nothing",
+    "pears": "proposition that says nothing"
+  },
+  {
     "de": "Nichtübereinstimmung",
     "uk": [
       {
