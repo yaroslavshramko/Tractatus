@@ -9149,6 +9149,22 @@
     "pears": "essence, essential nature"
   },
   {
+    "de": "Wesen des Satzes",
+    "uk": [
+      {
+        "term": "сутність речення",
+        "occurrences": [
+          "4.016",
+          "4.027",
+          "5.471",
+          "5.4711"
+        ]
+      }
+    ],
+    "ogden": "essence of the proposition, essence of proposition, essential to propositions",
+    "pears": "essential nature of a proposition, essence of a proposition"
+  },
+  {
     "de": "wesentlich",
     "uk": [
       {
