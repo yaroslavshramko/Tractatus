@@ -2800,6 +2800,21 @@
     "pears": "false, incorrectly, incorrect, mistaken, wrongly"
   },
   {
+    "de": "falscher Satz",
+    "uk": [
+      {
+        "term": "хибне речення",
+        "occurrences": [
+          "4.023",
+          "4.062",
+          "5.512"
+        ]
+      }
+    ],
+    "ogden": "false proposition",
+    "pears": "false proposition"
+  },
+  {
     "de": "Falschheit",
     "uk": [
       {
