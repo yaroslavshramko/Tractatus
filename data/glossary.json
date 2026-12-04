@@ -6763,6 +6763,19 @@
     "pears": "proposition"
   },
   {
+    "de": "Satz der Ethik",
+    "uk": [
+      {
+        "term": "речення етики",
+        "occurrences": [
+          "6.42"
+        ]
+      }
+    ],
+    "ogden": "ethical proposition",
+    "pears": "proposition of ethics"
+  },
+  {
     "de": "Satz der Logik",
     "uk": [
       {
