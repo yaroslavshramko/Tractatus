@@ -6718,6 +6718,19 @@
     "pears": "proposition"
   },
   {
+    "de": "Satz-Sinn",
+    "uk": [
+      {
+        "term": "смисл речення",
+        "occurrences": [
+          "3.11"
+        ]
+      }
+    ],
+    "ogden": "sense of proposition",
+    "pears": "sense of proposition"
+  },
+  {
     "de": "Satzvariable",
     "uk": [
       {
