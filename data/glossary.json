@@ -7280,6 +7280,19 @@
     "pears": "subject"
   },
   {
+    "de": "Subjekt-Prädikatsatz",
+    "uk": [
+      {
+        "term": "суб’єктно-предикатне речення",
+        "occurrences": [
+          "4.1274"
+        ]
+      }
+    ],
+    "ogden": "subject-predicate proposition",
+    "pears": "subject-predicate proposition"
+  },
+  {
     "de": "Substanz",
     "uk": [
       {
