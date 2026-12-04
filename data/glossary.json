@@ -8679,11 +8679,12 @@
     "pears": "theory of probability"
   },
   {
-    "de": "Wahrscheinlichkeits-satz",
+    "de": "Wahrscheinlichkeitssatz",
     "uk": [
       {
         "term": "речення ймовірності",
         "occurrences": [
+          "5.1511",
           "5.155",
           "5.156"
         ]
