@@ -7209,6 +7209,24 @@
     "pears": "sense"
   },
   {
+    "de": "Sinn des Satzes",
+    "uk": [
+      {
+        "term": "смисл речення",
+        "occurrences": [
+          "3.1431",
+          "3.31",
+          "4.063",
+          "4.2",
+          "5.2341",
+          "5.25"
+        ]
+      }
+    ],
+    "ogden": "sense of the proposition, sense of a proposition",
+    "pears": "sense of the proposition, sense of a proposition"
+  },
+  {
     "de": "sinnlich wahrnehmbar",
     "uk": [
       {
