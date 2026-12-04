@@ -4395,6 +4395,20 @@
     "pears": "set, class"
   },
   {
+    "de": "Klasse von Sätzen",
+    "uk": [
+      {
+        "term": "клас речень",
+        "occurrences": [
+          "3.311",
+          "3.315"
+        ]
+      }
+    ],
+    "ogden": "class of propositions",
+    "pears": "class of propositions"
+  },
+  {
     "de": "Klassifikation",
     "uk": [
       {
