@@ -5543,6 +5543,19 @@
     "pears": "non-existence"
   },
   {
+    "de": "nichtlogischer Satz",
+    "uk": [
+      {
+        "term": "нелогічне речення",
+        "occurrences": [
+          "6.113"
+        ]
+      }
+    ],
+    "ogden": "non-logical proposition",
+    "pears": "non-logical proposition"
+  },
+  {
     "de": "nicht-psychologisch",
     "uk": [
       {
