@@ -28,6 +28,7 @@
     body.innerHTML = '';
     for (const item of items) {
       const row = document.createElement('tr');
+      if (item.de === 'Wahrheitsbedingung') row.dataset.linkedOccurrences = 'true';
       row.innerHTML = `
         <td><i>${item.de === "sinnlich wahrnehmbar" ? "sinnlich<br>wahrnehmbar" : escapeHtml(item.de)}</i></td>
         <td>${renderUkrainian(item)}<div class="glossary-occurrences" hidden></div></td>
@@ -37,7 +38,31 @@
     }
   };
 
+  // Pilot: navigate to propositions only from Wahrheitsbedingung.
+  const openProposition = async (number) => {
+    await window.tractatusReady;
+    const tree = document.getElementById('tractatus-tree');
+    const proposition = [...(tree?.querySelectorAll('.proposition') || [])]
+      .find(element => element.dataset.number === number);
+    if (!proposition) return;
+    showSection('tractatus');
+    let parent = proposition.parentElement?.closest('.proposition');
+    while (parent) {
+      parent.classList.add('open');
+      parent.querySelector(':scope > .proposition-row')?.setAttribute('aria-expanded', 'true');
+      parent = parent.parentElement?.closest('.proposition');
+    }
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      proposition.querySelector(':scope > .proposition-row')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }));
+  };
+
   body.addEventListener('click', (event) => {
+    const link = event.target.closest('[data-glossary-proposition]');
+    if (link) {
+      openProposition(link.dataset.glossaryProposition);
+      return;
+    }
     const term = event.target.closest('.glossary-uk-term');
     if (!term) return;
 
@@ -52,7 +77,9 @@
 
     panel.dataset.activeTerm = term.textContent;
     panel.innerHTML = occurrences.length
-      ? occurrences.map(number => `<span class="glossary-occurrence">${escapeHtml(number)}</span>`).join(' · ')
+      ? occurrences.map(number => term.closest('tr').dataset.linkedOccurrences === 'true'
+        ? `<button type="button" class="glossary-uk-term glossary-occurrence" data-glossary-proposition="${escapeHtml(number)}">${escapeHtml(number)}</button>`
+        : `<span class="glossary-occurrence">${escapeHtml(number)}</span>`).join(' · ')
       : '<span class="glossary-no-occurrences">Положення ще не вказані.</span>';
     panel.hidden = false;
   });
