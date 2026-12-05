@@ -39,13 +39,27 @@
   };
 
   // Pilot: navigate to propositions only from Wahrheitsbedingung.
-  const openProposition = async (number) => {
+  const openProposition = async (number, fromHistory = false) => {
     await window.tractatusReady;
     const tree = document.getElementById('tractatus-tree');
     const proposition = [...(tree?.querySelectorAll('.proposition') || [])]
       .find(element => element.dataset.number === number);
     if (!proposition) return;
+    const destination = { section: 'tractatus', number };
+    if (!fromHistory) {
+      const source = {
+        section: 'glossary',
+        filter: filter.value,
+        scrollY: window.scrollY,
+        term: body.querySelector('tr[data-linked-occurrences] .glossary-occurrences')?.dataset.activeTerm
+      };
+      history.replaceState({ glossaryPilot: source }, '', '#glossary');
+      history.pushState({ glossaryPilot: destination }, '', '#tractatus');
+    } else if (history.state?.glossaryPilot?.number !== number) {
+      return;
+    }
     showSection('tractatus');
+    history.replaceState({ glossaryPilot: destination }, '', '#tractatus');
     let parent = proposition.parentElement?.closest('.proposition');
     while (parent) {
       parent.classList.add('open');
@@ -56,6 +70,34 @@
       proposition.querySelector(':scope > .proposition-row')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }));
   };
+
+  // Restore only history entries created by the glossary navigation pilot.
+  window.addEventListener('popstate', (event) => {
+    const state = event.state?.glossaryPilot;
+    if (!state || location.hash !== '#' + state.section) return;
+    if (state.section === 'tractatus') {
+      openProposition(state.number, true);
+      return;
+    }
+    if (state.section !== 'glossary') return;
+    showSection('glossary');
+    history.replaceState(event.state, '', '#glossary');
+    if (filter.value !== state.filter) {
+      filter.value = state.filter;
+      filter.dispatchEvent(new Event('input'));
+    }
+    const row = body.querySelector('tr[data-linked-occurrences]');
+    const panel = row?.querySelector('.glossary-occurrences');
+    if (panel && (panel.hidden || panel.dataset.activeTerm !== state.term)) {
+      [...row.querySelectorAll('.glossary-uk-term')]
+        .find(term => term.textContent === state.term)?.click();
+    }
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (location.hash === '#glossary') {
+        window.scrollTo({ top: state.scrollY, behavior: 'instant' });
+      }
+    }));
+  });
 
   body.addEventListener('click', (event) => {
     const link = event.target.closest('[data-glossary-proposition]');
