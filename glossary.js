@@ -28,7 +28,6 @@
     body.innerHTML = '';
     for (const item of items) {
       const row = document.createElement('tr');
-      if (item.de === 'Wahrheitsbedingung') row.dataset.linkedOccurrences = 'true';
       row.innerHTML = `
         <td><i>${item.de === "sinnlich wahrnehmbar" ? "sinnlich<br>wahrnehmbar" : escapeHtml(item.de)}</i></td>
         <td>${renderUkrainian(item)}<div class="glossary-occurrences" hidden></div></td>
@@ -38,8 +37,8 @@
     }
   };
 
-  // Pilot: navigate to propositions only from Wahrheitsbedingung.
-  const openProposition = async (number, fromHistory = false) => {
+  // Navigate to a proposition from any glossary entry.
+  const openProposition = async (number, fromHistory = false, sourceRow = null) => {
     await window.tractatusReady;
     const tree = document.getElementById('tractatus-tree');
     const proposition = [...(tree?.querySelectorAll('.proposition') || [])]
@@ -51,15 +50,16 @@
         section: 'glossary',
         filter: filter.value,
         scrollY: window.scrollY,
-        term: body.querySelector('tr[data-linked-occurrences] .glossary-occurrences')?.dataset.activeTerm
+        rowIndex: Array.from(body.rows).indexOf(sourceRow),
+        term: sourceRow?.querySelector('.glossary-occurrences')?.dataset.activeTerm
       };
-      history.replaceState({ glossaryPilot: source }, '', '#glossary');
-      history.pushState({ glossaryPilot: destination }, '', '#tractatus');
-    } else if (history.state?.glossaryPilot?.number !== number) {
+      history.replaceState({ glossaryNavigation: source }, '', '#glossary');
+      history.pushState({ glossaryNavigation: destination }, '', '#tractatus');
+    } else if (history.state?.glossaryNavigation?.number !== number) {
       return;
     }
     showSection('tractatus');
-    history.replaceState({ glossaryPilot: destination }, '', '#tractatus');
+    history.replaceState({ glossaryNavigation: destination }, '', '#tractatus');
     let parent = proposition.parentElement?.closest('.proposition');
     while (parent) {
       parent.classList.add('open');
@@ -71,9 +71,9 @@
     }));
   };
 
-  // Restore only history entries created by the glossary navigation pilot.
+  // Restore only history entries created by glossary navigation.
   window.addEventListener('popstate', (event) => {
-    const state = event.state?.glossaryPilot;
+    const state = event.state?.glossaryNavigation;
     if (!state || location.hash !== '#' + state.section) return;
     if (state.section === 'tractatus') {
       openProposition(state.number, true);
@@ -86,7 +86,7 @@
       filter.value = state.filter;
       filter.dispatchEvent(new Event('input'));
     }
-    const row = body.querySelector('tr[data-linked-occurrences]');
+    const row = body.rows[state.rowIndex];
     const panel = row?.querySelector('.glossary-occurrences');
     if (panel && (panel.hidden || panel.dataset.activeTerm !== state.term)) {
       [...row.querySelectorAll('.glossary-uk-term')]
@@ -102,7 +102,7 @@
   body.addEventListener('click', (event) => {
     const link = event.target.closest('[data-glossary-proposition]');
     if (link) {
-      openProposition(link.dataset.glossaryProposition);
+      openProposition(link.dataset.glossaryProposition, false, link.closest('tr'));
       return;
     }
     const term = event.target.closest('.glossary-uk-term');
@@ -119,9 +119,7 @@
 
     panel.dataset.activeTerm = term.textContent;
     panel.innerHTML = occurrences.length
-      ? occurrences.map(number => term.closest('tr').dataset.linkedOccurrences === 'true'
-        ? `<button type="button" class="glossary-uk-term glossary-occurrence" data-glossary-proposition="${escapeHtml(number)}">${escapeHtml(number)}</button>`
-        : `<span class="glossary-occurrence">${escapeHtml(number)}</span>`).join(' · ')
+      ? occurrences.map(number => `<button type="button" class="glossary-uk-term glossary-occurrence" data-glossary-proposition="${escapeHtml(number)}">${escapeHtml(number)}</button>`).join(' · ')
       : '<span class="glossary-no-occurrences">Положення ще не вказані.</span>';
     panel.hidden = false;
   });
