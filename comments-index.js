@@ -56,7 +56,7 @@
 (() => {
   const body = document.getElementById("section-comments-index-body");
   if (!body) return;
-  fetch("data/section-commentaries.json")
+  fetch(`data/section-commentaries.json?v=${Date.now()}`, { cache: "no-store" })
     .then(response => { if (!response.ok) throw new Error("Could not load section commentaries"); return response.json(); })
     .then(entries => {
       if (!Array.isArray(entries)) throw new Error("Invalid section commentaries");
