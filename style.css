@@ -140,6 +140,7 @@
 #tractatus-tree > .section-commentary{display:none}
 #tractatus-tree > .proposition.open:has(.proposition[data-number="1.2"].open) + .section-commentary[data-section="1"]{display:block}
 #tractatus-tree > .proposition[data-number="2"].open:has(.proposition[data-number="2.22"].open) + .section-commentary[data-section="2"]{display:block}
+#tractatus-tree > .proposition[data-number="3"].open + .section-commentary[data-section="3"]{display:block}
 body.language-mode-de #tractatus-tree > .section-commentary{display:none!important}
 
 /* Book marker stays to the left of the final nested branch's vertical rule. */
@@ -152,6 +153,9 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 /* Move only chapter 2 book marker one nesting column further left. */
 #tractatus-tree > .proposition[data-number="2"] .section-commentary-icon{left:-170px}
 @media(max-width:650px){#tractatus-tree > .proposition[data-number="2"] .section-commentary-icon{left:-116px}}
+/* Chapter 3 ends at first-level proposition 3.5. */
+#tractatus-tree > .proposition[data-number="3"] .section-commentary-icon{left:-50px}
+@media(max-width:650px){#tractatus-tree > .proposition[data-number="3"] .section-commentary-icon{left:-26px}}
 
 /* Quiet editorial typography for the long chapter commentary. */
 .section-commentary-content{background:var(--paper);padding:16px 19px 18px;border-color:var(--line)}
@@ -185,3 +189,7 @@ body.language-mode-de .section-commentary-icon{display:none!important}
   line-height: 1.4;
   text-align: left;
 }
+
+/* Preserve the source document’s separate quotations and displayed equations. */
+#commentary-3 .section-commentary-body blockquote{margin:0 0 .8em 1.6em;padding:0;font:inherit}
+#commentary-3 .section-commentary-body math[display="block"]{margin:.7em auto 1em;max-width:100%;overflow-x:auto}

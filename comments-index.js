@@ -79,13 +79,6 @@
         row.append(section, topic);
         fragment.appendChild(row);
       });
-      const thirdRow = document.createElement("tr");
-      const thirdSection = document.createElement("td");
-      thirdSection.textContent = "3 (3–3.5)";
-      const thirdTopic = document.createElement("td");
-      thirdTopic.textContent = "Епістемологія «Трактату»: думка і речення";
-      thirdRow.append(thirdSection, thirdTopic);
-      fragment.appendChild(thirdRow);
       const fourthRow = document.createElement("tr");
       const fourthSection = document.createElement("td");
       fourthSection.textContent = "4 (4–4.53)";
