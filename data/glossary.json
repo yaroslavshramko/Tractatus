@@ -7104,16 +7104,23 @@
           "5.1362",
           "5.152"
         ]
-      },
+      }
+    ],
+    "ogden": "inference, conclusion, deduction",
+    "pears": "inference"
+  },
+  {
+    "de": "Schlüsse ziehen",
+    "uk": [
       {
-        "term": "висновок",
+        "term": "робити висновки",
         "occurrences": [
           "4.023"
         ]
       }
     ],
-    "ogden": "inference, conclusion, deduction",
-    "pears": "inference"
+    "ogden": "draw conclusions",
+    "pears": "draw inferences"
   },
   {
     "de": "Schlussgesetz",
