@@ -46403,7 +46403,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "2.0122",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -46415,7 +46415,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 289,
+            "end": 293
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 238,
+            "end": 245
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46483,7 +46500,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.2",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satze"
@@ -46495,7 +46512,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satze",
+            "start": 3,
+            "end": 8
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 2,
+            "end": 9
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46535,7 +46569,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.11",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -46549,13 +46583,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 84,
+            "end": 90
+          },
+          {
+            "text": "Satz",
+            "start": 173,
+            "end": 177
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 44,
+            "end": 51
+          },
+          {
+            "text": "речення",
+            "start": 162,
+            "end": 169
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.12",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -46568,7 +46629,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 91,
+            "end": 95
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 76,
+            "end": 83
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46612,7 +46690,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -46632,7 +46710,64 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "Satze",
+            "start": 71,
+            "end": 76
+          },
+          {
+            "text": "Satz",
+            "start": 222,
+            "end": 226
+          },
+          {
+            "text": "Sätzen",
+            "start": 440,
+            "end": 446
+          },
+          {
+            "text": "Satz",
+            "start": 498,
+            "end": 502
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 73,
+            "end": 80
+          },
+          {
+            "text": "Речення",
+            "start": 206,
+            "end": 213
+          },
+          {
+            "text": "реченнях",
+            "start": 388,
+            "end": 396
+          },
+          {
+            "text": "реченням",
+            "start": 432,
+            "end": 440
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46674,7 +46809,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.34",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -46688,7 +46823,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "Satz",
+            "start": 189,
+            "end": 193
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 174,
+            "end": 181
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46728,7 +46890,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.143",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -46743,13 +46905,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 144,
+            "end": 148
+          },
+          {
+            "text": "Satz",
+            "start": 256,
+            "end": 260
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 116,
+            "end": 123
+          },
+          {
+            "text": "речення",
+            "start": 237,
+            "end": 244
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.144",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -46761,7 +46950,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 74,
+            "end": 79
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 72,
+            "end": 79
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46876,7 +47082,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.313",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -46890,13 +47096,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 72,
+            "end": 77
+          },
+          {
+            "text": "Satz",
+            "start": 178,
+            "end": 182
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 59,
+            "end": 66
+          },
+          {
+            "text": "реченням",
+            "start": 147,
+            "end": 155
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.314",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -46908,7 +47141,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 24,
+            "end": 28
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 36,
+            "end": 43
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -46937,7 +47187,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.317",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -46953,7 +47203,43 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 63,
+            "end": 68
+          },
+          {
+            "text": "Sätze",
+            "start": 160,
+            "end": 165
+          },
+          {
+            "text": "Sätze",
+            "start": 408,
+            "end": 413
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 57,
+            "end": 64
+          },
+          {
+            "text": "речень",
+            "start": 128,
+            "end": 134
+          },
+          {
+            "text": "речень",
+            "start": 356,
+            "end": 362
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -46991,7 +47277,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.332",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47003,7 +47289,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 5,
+            "end": 9
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 6,
+            "end": 13
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47041,7 +47344,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.1431",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satzes"
@@ -47055,7 +47358,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 242,
+            "end": 248
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 225,
+            "end": 232
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47138,7 +47458,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.03",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47155,7 +47475,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "Satz",
+            "start": 68,
+            "end": 72
+          },
+          {
+            "text": "Satz",
+            "start": 228,
+            "end": 232
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "Речення",
+            "start": 69,
+            "end": 76
+          },
+          {
+            "text": "Речення",
+            "start": 232,
+            "end": 239
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47178,7 +47535,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.04",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47190,13 +47547,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 3,
+            "end": 7
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 2,
+            "end": 9
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.4",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz"
@@ -47208,7 +47582,28 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речень",
+            "start": 92,
+            "end": 98
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -47229,7 +47624,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.5",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -47250,7 +47645,43 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 102,
+            "end": 107
+          },
+          {
+            "text": "Satz",
+            "start": 634,
+            "end": 638
+          },
+          {
+            "text": "Satzes",
+            "start": 744,
+            "end": 750
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 80,
+            "end": 86
+          },
+          {
+            "text": "речення",
+            "start": 530,
+            "end": 537
+          },
+          {
+            "text": "речення",
+            "start": 617,
+            "end": 624
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -47348,7 +47779,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.021",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47364,13 +47795,50 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          },
+          {
+            "text": "Satz",
+            "start": 103,
+            "end": 107
+          },
+          {
+            "text": "Satz",
+            "start": 127,
+            "end": 131
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 91,
+            "end": 98
+          },
+          {
+            "text": "речення",
+            "start": 103,
+            "end": 110
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.21",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47382,7 +47850,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 15,
+            "end": 19
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 12,
+            "end": 19
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47430,7 +47915,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.23",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47442,7 +47927,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 18,
+            "end": 22
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 16,
+            "end": 23
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47463,7 +47965,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.025",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47477,7 +47979,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 84,
+            "end": 88
+          },
+          {
+            "text": "Satz",
+            "start": 108,
+            "end": 112
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 57,
+            "end": 64
+          },
+          {
+            "text": "речення",
+            "start": 87,
+            "end": 94
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47528,7 +48057,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.031",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47545,13 +48074,50 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 3,
+            "end": 7
+          },
+          {
+            "text": "Satz",
+            "start": 106,
+            "end": 110
+          },
+          {
+            "text": "Satz",
+            "start": 146,
+            "end": 150
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченні",
+            "start": 2,
+            "end": 9
+          },
+          {
+            "text": "речення",
+            "start": 88,
+            "end": 95
+          },
+          {
+            "text": "речення",
+            "start": 124,
+            "end": 131
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.032",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47565,13 +48131,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 21,
+            "end": 25
+          },
+          {
+            "text": "Satz",
+            "start": 91,
+            "end": 95
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 94,
+            "end": 101
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.41",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze"
@@ -47583,13 +48176,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 99,
+            "end": 104
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 35,
+            "end": 41
+          },
+          {
+            "text": "речень",
+            "start": 72,
+            "end": 78
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.42",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satzes"
@@ -47601,13 +48215,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 61,
+            "end": 67
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 35,
+            "end": 42
+          },
+          {
+            "text": "речень",
+            "start": 86,
+            "end": 92
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.46",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47623,13 +48258,50 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 108,
+            "end": 112
+          },
+          {
+            "text": "Satz",
+            "start": 255,
+            "end": 259
+          },
+          {
+            "text": "Satz",
+            "start": 384,
+            "end": 388
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 76,
+            "end": 83
+          },
+          {
+            "text": "речень",
+            "start": 141,
+            "end": 147
+          },
+          {
+            "text": "речення",
+            "start": 221,
+            "end": 228
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.51",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -47643,13 +48315,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 90,
+            "end": 95
+          },
+          {
+            "text": "Sätze",
+            "start": 141,
+            "end": 146
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 45,
+            "end": 52
+          },
+          {
+            "text": "речення",
+            "start": 86,
+            "end": 93
+          },
+          {
+            "text": "речення",
+            "start": 126,
+            "end": 133
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.52",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -47664,7 +48367,43 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 4,
+            "end": 9
+          },
+          {
+            "text": "Sätze",
+            "start": 181,
+            "end": 186
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речень",
+            "start": 62,
+            "end": 68
+          },
+          {
+            "text": "речення",
+            "start": 172,
+            "end": 179
+          },
+          {
+            "text": "речень",
+            "start": 210,
+            "end": 216
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -47787,7 +48526,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -47805,13 +48544,60 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 88,
+            "end": 92
+          },
+          {
+            "text": "Satz",
+            "start": 154,
+            "end": 158
+          },
+          {
+            "text": "Satzes",
+            "start": 197,
+            "end": 203
+          },
+          {
+            "text": "Satze",
+            "start": 239,
+            "end": 244
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченням",
+            "start": 71,
+            "end": 79
+          },
+          {
+            "text": "реченні",
+            "start": 103,
+            "end": 110
+          },
+          {
+            "text": "речення",
+            "start": 165,
+            "end": 172
+          },
+          {
+            "text": "реченню",
+            "start": 216,
+            "end": 223
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.125",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätzen"
@@ -47823,13 +48609,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätzen",
+            "start": 148,
+            "end": 154
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченнями",
+            "start": 111,
+            "end": 120
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47841,13 +48644,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 383,
+            "end": 387
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченням",
+            "start": 328,
+            "end": 336
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.221",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze"
@@ -47860,13 +48680,39 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 46,
+            "end": 51
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 25,
+            "end": 31
+          },
+          {
+            "text": "речень",
+            "start": 64,
+            "end": 70
+          },
+          {
+            "text": "речення",
+            "start": 183,
+            "end": 190
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.243",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -47878,7 +48724,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 130,
+            "end": 134
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 119,
+            "end": 126
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -47899,7 +48762,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.411",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze"
@@ -47914,13 +48777,44 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 174,
+            "end": 179
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 65,
+            "end": 71
+          },
+          {
+            "text": "речень",
+            "start": 120,
+            "end": 126
+          },
+          {
+            "text": "речень",
+            "start": 157,
+            "end": 163
+          },
+          {
+            "text": "речень",
+            "start": 209,
+            "end": 215
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.431",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -47934,13 +48828,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 144,
+            "end": 150
+          },
+          {
+            "text": "Satz",
+            "start": 161,
+            "end": 165
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 77,
+            "end": 83
+          },
+          {
+            "text": "речення",
+            "start": 109,
+            "end": 116
+          },
+          {
+            "text": "Речення",
+            "start": 119,
+            "end": 126
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.442",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -47958,7 +48883,48 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 190,
+            "end": 195
+          },
+          {
+            "text": "Satzes",
+            "start": 283,
+            "end": 289
+          },
+          {
+            "text": "Satz",
+            "start": 295,
+            "end": 299
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 219,
+            "end": 226
+          },
+          {
+            "text": "речення",
+            "start": 268,
+            "end": 275
+          },
+          {
+            "text": "речення",
+            "start": 307,
+            "end": 314
+          },
+          {
+            "text": "Речення",
+            "start": 316,
+            "end": 323
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48030,7 +48996,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.466",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -48042,7 +49008,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 195,
+            "end": 200
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 188,
+            "end": 195
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -48065,7 +49048,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.0641",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -48089,7 +49072,88 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 93,
+            "end": 97
+          },
+          {
+            "text": "Satz",
+            "start": 125,
+            "end": 129
+          },
+          {
+            "text": "Satz",
+            "start": 203,
+            "end": 207
+          },
+          {
+            "text": "Satzes",
+            "start": 282,
+            "end": 288
+          },
+          {
+            "text": "Satz",
+            "start": 371,
+            "end": 375
+          },
+          {
+            "text": "Satz",
+            "start": 451,
+            "end": 455
+          },
+          {
+            "text": "Satze",
+            "start": 497,
+            "end": 502
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 96,
+            "end": 103
+          },
+          {
+            "text": "Речення",
+            "start": 106,
+            "end": 113
+          },
+          {
+            "text": "речення",
+            "start": 163,
+            "end": 170
+          },
+          {
+            "text": "Речення",
+            "start": 190,
+            "end": 197
+          },
+          {
+            "text": "речення",
+            "start": 266,
+            "end": 273
+          },
+          {
+            "text": "речення",
+            "start": 347,
+            "end": 354
+          },
+          {
+            "text": "реченням",
+            "start": 439,
+            "end": 447
+          },
+          {
+            "text": "речення",
+            "start": 474,
+            "end": 481
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48163,7 +49227,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.1274",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -48175,13 +49239,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 77,
+            "end": 81
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 67,
+            "end": 74
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -48194,13 +49275,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.01",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satzes"
@@ -48212,7 +49310,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 51,
+            "end": 57
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 46,
+            "end": 53
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -48250,7 +49365,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.3",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -48273,13 +49388,89 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 5,
+            "end": 10
+          },
+          {
+            "text": "Satz",
+            "start": 470,
+            "end": 474
+          },
+          {
+            "text": "Satz",
+            "start": 655,
+            "end": 659
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "реченнями",
+            "start": 66,
+            "end": 75
+          },
+          {
+            "text": "речень",
+            "start": 130,
+            "end": 136
+          },
+          {
+            "text": "речень",
+            "start": 235,
+            "end": 241
+          },
+          {
+            "text": "речень",
+            "start": 380,
+            "end": 386
+          },
+          {
+            "text": "речень",
+            "start": 425,
+            "end": 431
+          },
+          {
+            "text": "речення",
+            "start": 434,
+            "end": 441
+          },
+          {
+            "text": "реченнями",
+            "start": 537,
+            "end": 546
+          },
+          {
+            "text": "реченнями",
+            "start": 611,
+            "end": 620
+          },
+          {
+            "text": "речення",
+            "start": 629,
+            "end": 636
+          },
+          {
+            "text": "реченнями",
+            "start": 688,
+            "end": 697
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -48293,7 +49484,38 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 164,
+            "end": 169
+          },
+          {
+            "text": "Sätze",
+            "start": 232,
+            "end": 237
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 116,
+            "end": 122
+          },
+          {
+            "text": "речення",
+            "start": 151,
+            "end": 158
+          },
+          {
+            "text": "речень",
+            "start": 208,
+            "end": 214
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48320,7 +49542,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.12",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satzes"
@@ -48332,7 +49554,28 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 38,
+            "end": 44
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 20,
+            "end": 27
+          },
+          {
+            "text": "речення",
+            "start": 61,
+            "end": 68
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48489,7 +49732,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.47",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -48506,13 +49749,44 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 79,
+            "end": 84
+          },
+          {
+            "text": "Sätze",
+            "start": 434,
+            "end": 439
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 75,
+            "end": 81
+          },
+          {
+            "text": "реченні",
+            "start": 135,
+            "end": 142
+          },
+          {
+            "text": "речення",
+            "start": 372,
+            "end": 379
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.54",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -48527,13 +49801,40 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 38,
+            "end": 42
+          },
+          {
+            "text": "Satze",
+            "start": 46,
+            "end": 51
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 29,
+            "end": 36
+          },
+          {
+            "text": "речення",
+            "start": 47,
+            "end": 54
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.101",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz"
@@ -48545,13 +49846,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 891,
+            "end": 895
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 52,
+            "end": 58
+          },
+          {
+            "text": "речення",
+            "start": 828,
+            "end": 835
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.123",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -48565,7 +49887,38 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 49,
+            "end": 54
+          },
+          {
+            "text": "Satz",
+            "start": 202,
+            "end": 206
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 37,
+            "end": 44
+          },
+          {
+            "text": "речення",
+            "start": 115,
+            "end": 122
+          },
+          {
+            "text": "речення",
+            "start": 201,
+            "end": 208
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48700,7 +50053,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.152",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -48716,7 +50069,48 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "text": "Satz",
+            "start": 194,
+            "end": 198
+          },
+          {
+            "text": "Satz",
+            "start": 207,
+            "end": 211
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 124,
+            "end": 131
+          },
+          {
+            "text": "речення",
+            "start": 194,
+            "end": 201
+          },
+          {
+            "text": "реченню",
+            "start": 212,
+            "end": 219
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48737,7 +50131,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.156",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -48755,7 +50149,38 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 288,
+            "end": 292
+          },
+          {
+            "text": "Sätzen",
+            "start": 467,
+            "end": 473
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 221,
+            "end": 228
+          },
+          {
+            "text": "Речення",
+            "start": 328,
+            "end": 335
+          },
+          {
+            "text": "речень",
+            "start": 382,
+            "end": 388
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -48810,7 +50235,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.471",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satzes",
@@ -48823,7 +50248,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 42,
+            "end": 48
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 36,
+            "end": 43
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -48971,7 +50413,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.525",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -48987,7 +50429,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 22,
+            "end": 26
+          },
+          {
+            "text": "Satz",
+            "start": 192,
+            "end": 196
+          },
+          {
+            "text": "Satz",
+            "start": 277,
+            "end": 281
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 23,
+            "end": 30
+          },
+          {
+            "text": "реченням",
+            "start": 162,
+            "end": 170
+          },
+          {
+            "text": "реченням",
+            "start": 214,
+            "end": 222
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -49008,7 +50487,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.541",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -49026,7 +50505,48 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 47,
+            "end": 51
+          },
+          {
+            "text": "Satz",
+            "start": 268,
+            "end": 272
+          },
+          {
+            "text": "Sätze",
+            "start": 397,
+            "end": 402
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 32,
+            "end": 39
+          },
+          {
+            "text": "речення",
+            "start": 60,
+            "end": 67
+          },
+          {
+            "text": "речення",
+            "start": 230,
+            "end": 237
+          },
+          {
+            "text": "речення",
+            "start": 339,
+            "end": 346
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -49132,7 +50652,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5151",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -49152,7 +50672,68 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 31,
+            "end": 37
+          },
+          {
+            "text": "Satz",
+            "start": 116,
+            "end": 120
+          },
+          {
+            "text": "Satz",
+            "start": 330,
+            "end": 334
+          },
+          {
+            "text": "Satz",
+            "start": 388,
+            "end": 392
+          },
+          {
+            "text": "Satzes",
+            "start": 425,
+            "end": 431
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 27,
+            "end": 34
+          },
+          {
+            "text": "речення",
+            "start": 79,
+            "end": 86
+          },
+          {
+            "text": "речення",
+            "start": 128,
+            "end": 135
+          },
+          {
+            "text": "речення",
+            "start": 293,
+            "end": 300
+          },
+          {
+            "text": "речення",
+            "start": 362,
+            "end": 369
+          },
+          {
+            "text": "речення",
+            "start": 411,
+            "end": 418
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -49177,7 +50758,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5262",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "sätze",
@@ -49193,7 +50774,48 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 48,
+            "end": 54
+          },
+          {
+            "text": "Sätze",
+            "start": 231,
+            "end": 236
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 37,
+            "end": 44
+          },
+          {
+            "text": "речень",
+            "start": 135,
+            "end": 141
+          },
+          {
+            "text": "речення",
+            "start": 224,
+            "end": 231
+          },
+          {
+            "text": "речення",
+            "start": 252,
+            "end": 259
+          },
+          {
+            "text": "речення",
+            "start": 334,
+            "end": 341
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -49273,7 +50895,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5352",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -49286,7 +50908,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 96,
+            "end": 100
+          }
+        ],
+        "uk": [
+          {
+            "text": "реченням",
+            "start": 85,
+            "end": 93
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -49307,7 +50946,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5562",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -49319,7 +50958,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 109,
+            "end": 114
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 114,
+            "end": 121
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -49355,7 +51011,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.001",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz"
@@ -49367,7 +51023,28 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 41,
+            "end": 45
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 30,
+            "end": 37
+          },
+          {
+            "text": "речень",
+            "start": 110,
+            "end": 116
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -49529,7 +51206,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.34",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -49543,7 +51220,38 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 10,
+            "end": 15
+          },
+          {
+            "text": "Satz",
+            "start": 25,
+            "end": 29
+          },
+          {
+            "text": "Sätze",
+            "start": 192,
+            "end": 197
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 7,
+            "end": 14
+          },
+          {
+            "text": "речень",
+            "start": 180,
+            "end": 186
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
@@ -49703,7 +51411,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -49717,7 +51425,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 14,
+            "end": 19
+          },
+          {
+            "text": "Sätze",
+            "start": 809,
+            "end": 814
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 8,
+            "end": 15
+          },
+          {
+            "text": "речення",
+            "start": 752,
+            "end": 759
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Satz",
@@ -49926,7 +51661,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.1231",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "satz",
@@ -49941,7 +51676,33 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 28,
+            "end": 34
+          },
+          {
+            "text": "Satz",
+            "start": 164,
+            "end": 168
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 20,
+            "end": 27
+          },
+          {
+            "text": "речення",
+            "start": 140,
+            "end": 147
+          }
+        ]
+      }
     },
     {
       "de": "Satz",
