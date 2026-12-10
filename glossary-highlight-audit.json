@@ -17525,6 +17525,11 @@
             "text": "з",
             "start": 86,
             "end": 87
+          },
+          {
+            "text": "із",
+            "start": 118,
+            "end": 120
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -54675,11 +54680,6 @@
             "text": "handeln",
             "start": 238,
             "end": 245
-          },
-          {
-            "text": "von",
-            "start": 324,
-            "end": 327
           }
         ],
         "uk": [
@@ -55107,6 +55107,11 @@
             "text": "говорять про",
             "start": 268,
             "end": 280
+          },
+          {
+            "text": "про",
+            "start": 293,
+            "end": 296
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -88915,14 +88920,14 @@
             "end": 83
           },
           {
-            "text": "речень",
-            "start": 141,
-            "end": 147
-          },
-          {
             "text": "речення",
             "start": 221,
             "end": 228
+          },
+          {
+            "text": "речення",
+            "start": 341,
+            "end": 348
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -108060,6 +108065,11 @@
             "text": "stimmt",
             "start": 9,
             "end": 15
+          },
+          {
+            "text": "überein",
+            "start": 37,
+            "end": 44
           }
         ],
         "uk": [
@@ -108093,6 +108103,11 @@
             "text": "stimmen",
             "start": 38,
             "end": 45
+          },
+          {
+            "text": "überein",
+            "start": 52,
+            "end": 59
           }
         ],
         "uk": [
@@ -131963,6 +131978,11 @@
             "text": "показує",
             "start": 230,
             "end": 237
+          },
+          {
+            "text": "показує",
+            "start": 300,
+            "end": 307
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
