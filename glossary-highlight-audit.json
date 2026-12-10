@@ -32190,12 +32190,18 @@
           },
           {
             "text": "знати",
+            "start": 36,
+            "end": 41
+          },
+          {
+            "text": "знати",
             "start": 67,
             "end": 72
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      },
+      "contextNote": "Repeat audit: restored additional explicit Ukrainian occurrence corresponding to German ellipsis."
     },
     {
       "de": "kennen",
@@ -38952,10 +38958,16 @@
             "text": "метод",
             "start": 353,
             "end": 358
+          },
+          {
+            "text": "метод",
+            "start": 481,
+            "end": 486
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      },
+      "contextNote": "Repeat audit: restored additional explicit Ukrainian occurrence corresponding to German ellipsis."
     },
     {
       "de": "Minimum-Gesetze",
@@ -76104,5 +76116,49 @@
       },
       "flags": []
     }
-  ]
+  ],
+  "repeatAudit": {
+    "date": "2026-12-10",
+    "scope": "All glossary links: structural and exact-range checks; literal occurrence count comparison, contextual review of flagged count differences. Not full contextual validation of candidate-only records.",
+    "articles": 508,
+    "links": 3554,
+    "duplicateLinks": 0,
+    "missingAuditLinks": 0,
+    "obsoleteAuditLinks": 0,
+    "invalidRanges": 0,
+    "literalCountFlagged": 43,
+    "correctedSelections": [
+      [
+        "kennen",
+        "2.01231"
+      ],
+      [
+        "Methode",
+        "6.53"
+      ]
+    ],
+    "remainingEditorial": [
+      [
+        "wahr",
+        "4.431"
+      ]
+    ],
+    "sourceBlobs": {
+      "data/glossary.json": "c37a4ac3d80bcbaa7cd3f463b9bbdf6fa6b45edf",
+      "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
+      "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
+      "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
+      "data/tractatus2_de.json": "0bd81c965be45042b64292fc8fc987100322f321",
+      "data/tractatus3.json": "a4bb06012f831a173e6eb6f18676718b19fa8386",
+      "data/tractatus3_de.json": "61297d151ab261f6bc73ee832616b5fe2c8fcb1a",
+      "data/tractatus4.json": "9b070ca871ff73ad270afd0689e1b69362da8eb3",
+      "data/tractatus4_de.json": "f911385de7d325dc2b6e8d5cd284f18627adb0ba",
+      "data/tractatus5.json": "c626a52e8b5dccec6d7b090b3ecc25d2e5d25c2a",
+      "data/tractatus5_de.json": "62d4ed896758f30f1d87d41eeb3616c804b698c1",
+      "data/tractatus6.json": "427e946b81c0789b5854eeac20e5a3a500c6916f",
+      "data/tractatus6_de.json": "79ffeb38d55eb4c7386c842c854cf0e221b1e7e2",
+      "data/tractatus7.json": "04af6a6e3d81480457c007f883b4e7311eb69e53",
+      "data/tractatus7_de.json": "0cd7f4e854001ef0ba82261ba208a77ba4e28b55"
+    }
+  }
 }
