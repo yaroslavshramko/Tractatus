@@ -14,7 +14,7 @@
       "de": "a priori",
       "uk": "a priori",
       "proposition": "5.133",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -23,13 +23,30 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 24,
+            "end": 32
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 32,
+            "end": 40
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "a priori",
       "proposition": "5.4541",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -38,13 +55,30 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 198,
+            "end": 206
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 170,
+            "end": 178
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "a priori",
       "proposition": "5.4731",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -53,13 +87,30 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 175,
+            "end": 183
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 165,
+            "end": 173
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "a priori",
       "proposition": "5.634",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori",
@@ -70,13 +121,40 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 64,
+            "end": 72
+          },
+          {
+            "text": "a priori",
+            "start": 230,
+            "end": 238
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 63,
+            "end": 71
+          },
+          {
+            "text": "a priori",
+            "start": 205,
+            "end": 213
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "a priori",
       "proposition": "6.31",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -85,13 +163,30 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 159,
+            "end": 167
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 155,
+            "end": 163
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "a priori",
       "proposition": "6.33",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori",
@@ -102,13 +197,40 @@
           "a priori"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 18,
+            "end": 26
+          },
+          {
+            "text": "a priori",
+            "start": 71,
+            "end": 79
+          }
+        ],
+        "uk": [
+          {
+            "text": "a priori",
+            "start": 13,
+            "end": 21
+          },
+          {
+            "text": "a priori",
+            "start": 55,
+            "end": 63
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "2.225",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -117,13 +239,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 4,
+            "end": 12
+          }
+        ],
+        "uk": [
+          {
+            "text": "Апріорно",
+            "start": 0,
+            "end": 8
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "3.04",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -132,13 +271,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 4,
+            "end": 12
+          }
+        ],
+        "uk": [
+          {
+            "text": "Апріорно",
+            "start": 0,
+            "end": 8
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "3.05",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -147,13 +303,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 19,
+            "end": 27
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 21,
+            "end": 29
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "5.55",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -162,13 +335,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 72,
+            "end": 80
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 16,
+            "end": 24
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "5.5541",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -177,13 +367,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 13,
+            "end": 21
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 18,
+            "end": 26
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "5.5571",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -192,13 +399,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 34,
+            "end": 42
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 15,
+            "end": 23
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "6.3211",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -207,13 +431,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 170,
+            "end": 178
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 150,
+            "end": 158
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорно",
       "proposition": "6.35",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -222,13 +463,30 @@
           "апріорно"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 230,
+            "end": 238
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорно",
+            "start": 207,
+            "end": 215
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "a priori",
       "uk": "апріорні",
       "proposition": "6.34",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "a priori"
@@ -237,7 +495,24 @@
           "апріорні"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "a priori",
+            "start": 150,
+            "end": 158
+          }
+        ],
+        "uk": [
+          {
+            "text": "апріорні",
+            "start": 135,
+            "end": 143
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abbilden",
@@ -287,7 +562,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.171",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden"
@@ -304,6 +579,23 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 32,
+            "end": 40
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 11,
+            "end": 22
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -354,7 +646,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.18",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden"
@@ -371,13 +663,30 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 117,
+            "end": 125
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 134,
+            "end": 145
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.19",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden"
@@ -394,6 +703,23 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 32,
+            "end": 40
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 20,
+            "end": 31
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -489,7 +815,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "4.041",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden",
@@ -509,13 +835,30 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 76,
+            "end": 84
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 56,
+            "end": 67
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "abbildende Beziehung",
       "uk": "відображувальний стосунок",
       "proposition": "2.1513",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildende beziehung"
@@ -524,13 +867,30 @@
           "відображувальний стосунок"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abbildende Beziehung",
+            "start": 59,
+            "end": 79
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображувальний стосунок",
+            "start": 43,
+            "end": 68
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abbildende Beziehung",
       "uk": "відображувальний стосунок",
       "proposition": "2.1514",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildende beziehung"
@@ -539,13 +899,30 @@
           "відображувальний стосунок"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abbildende Beziehung",
+            "start": 4,
+            "end": 24
+          }
+        ],
+        "uk": [
+          {
+            "text": "Відображувальний стосунок",
+            "start": 0,
+            "end": 25
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abbildende Beziehung",
       "uk": "відображувальний стосунок",
       "proposition": "4.014",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildenden internen Beziehung"
@@ -554,13 +931,30 @@
           "відображувальному внутрішньому стосунку"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abbildenden internen Beziehung",
+            "start": 105,
+            "end": 135
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображувальному внутрішньому стосунку",
+            "start": 99,
+            "end": 138
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.15",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -577,13 +971,30 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 246,
+            "end": 255
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 220,
+            "end": 232
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.151",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -600,6 +1011,23 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 13,
+            "end": 22
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 6,
+            "end": 18
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -694,7 +1122,7 @@
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.181",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -711,13 +1139,30 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 17,
+            "end": 26
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 11,
+            "end": 23
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.2",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -734,13 +1179,30 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 56,
+            "end": 65
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 49,
+            "end": 61
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.22",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -757,13 +1219,30 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 103,
+            "end": 112
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 98,
+            "end": 110
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "4.015",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung"
@@ -780,6 +1259,23 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 107,
+            "end": 116
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 86,
+            "end": 98
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -830,7 +1326,7 @@
       "de": "Aberglaube",
       "uk": "забобон",
       "proposition": "5.1361",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "aberglaube"
@@ -839,13 +1335,30 @@
           "забобон"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Aberglaube",
+            "start": 118,
+            "end": 128
+          }
+        ],
+        "uk": [
+          {
+            "text": "Забобон",
+            "start": 54,
+            "end": 61
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Abgebildetes",
       "uk": "відображуване",
       "proposition": "2.16",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgebildeten"
@@ -854,13 +1367,30 @@
           "відображуваним"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Abgebildeten",
+            "start": 50,
+            "end": 62
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображуваним",
+            "start": 51,
+            "end": 65
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Abgebildetes",
       "uk": "відображуване",
       "proposition": "2.161",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgebildetem"
@@ -869,13 +1399,30 @@
           "відображуваному"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Abgebildetem",
+            "start": 12,
+            "end": 24
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображуваному",
+            "start": 13,
+            "end": 28
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Abgebildetes",
       "uk": "відображуване",
       "proposition": "2.2",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgebildeten"
@@ -884,13 +1431,30 @@
           "відображуваним"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Abgebildeten",
+            "start": 21,
+            "end": 33
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображуваним",
+            "start": 12,
+            "end": 26
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abgeleitet",
       "uk": "виведений",
       "proposition": "4.243",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgeleitete"
@@ -899,13 +1463,30 @@
           "виведені"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abgeleitete",
+            "start": 514,
+            "end": 525
+          }
+        ],
+        "uk": [
+          {
+            "text": "виведені",
+            "start": 431,
+            "end": 439
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abgeleitet",
       "uk": "виведений",
       "proposition": "6.127",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgeleitete"
@@ -914,13 +1495,30 @@
           "виведених"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abgeleitete",
+            "start": 98,
+            "end": 109
+          }
+        ],
+        "uk": [
+          {
+            "text": "виведених",
+            "start": 75,
+            "end": 84
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abgeleiteter Satz",
       "uk": "виведене речення",
       "proposition": "6.127",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgeleitete sätze"
@@ -929,13 +1527,30 @@
           "виведених речень"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abgeleitete Sätze",
+            "start": 98,
+            "end": 115
+          }
+        ],
+        "uk": [
+          {
+            "text": "виведених речень",
+            "start": 75,
+            "end": 91
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abgrenzen",
       "uk": "розмежовувати",
       "proposition": "4.112",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgrenzen"
@@ -944,13 +1559,30 @@
           "розмежовувати"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abgrenzen",
+            "start": 396,
+            "end": 405
+          }
+        ],
+        "uk": [
+          {
+            "text": "розмежовувати",
+            "start": 260,
+            "end": 273
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "abgrenzen",
       "uk": "розмежовувати",
       "proposition": "4.114",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abgrenzen"
@@ -959,7 +1591,24 @@
           "розмежовувати"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abgrenzen",
+            "start": 22,
+            "end": 31
+          }
+        ],
+        "uk": [
+          {
+            "text": "розмежовувати",
+            "start": 9,
+            "end": 22
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ableiten",
@@ -1005,7 +1654,7 @@
       "de": "ableiten",
       "uk": "виводити",
       "proposition": "6.1271",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ableiten"
@@ -1014,13 +1663,30 @@
           "вивести"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "ableiten",
+            "start": 126,
+            "end": 134
+          }
+        ],
+        "uk": [
+          {
+            "text": "вивести",
+            "start": 90,
+            "end": 97
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "absprechen",
       "uk": "заперечувати",
       "proposition": "4.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abzusprechen"
@@ -1029,13 +1695,30 @@
           "заперечувати"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "abzusprechen",
+            "start": 296,
+            "end": 308
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечувати",
+            "start": 253,
+            "end": 265
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "3.312",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form"
@@ -1044,13 +1727,30 @@
           "загальну форму"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 35,
+            "end": 50
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальну форму",
+            "start": 32,
+            "end": 46
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "4.1273",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form"
@@ -1059,13 +1759,30 @@
           "загальну форму"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 662,
+            "end": 677
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальну форму",
+            "start": 564,
+            "end": 578
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "4.5",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form"
@@ -1074,13 +1791,30 @@
           "загальна форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 724,
+            "end": 739
+          }
+        ],
+        "uk": [
+          {
+            "text": "Загальна форма",
+            "start": 602,
+            "end": 616
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "5.46",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinste form"
@@ -1089,13 +1823,30 @@
           "найзагальніша форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinste Form",
+            "start": 419,
+            "end": 436
+          }
+        ],
+        "uk": [
+          {
+            "text": "найзагальніша форма",
+            "start": 298,
+            "end": 317
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "6",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form",
@@ -1106,13 +1857,40 @@
           "загальна форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 4,
+            "end": 19
+          },
+          {
+            "text": "allgemeine Form",
+            "start": 78,
+            "end": 93
+          }
+        ],
+        "uk": [
+          {
+            "text": "Загальна форма",
+            "start": 0,
+            "end": 14
+          },
+          {
+            "text": "загальна форма",
+            "start": 62,
+            "end": 76
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "6.002",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form",
@@ -1123,7 +1901,34 @@
           "загальну форму"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 8,
+            "end": 23
+          },
+          {
+            "text": "allgemeine Form",
+            "start": 86,
+            "end": 101
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальну форму",
+            "start": 10,
+            "end": 24
+          },
+          {
+            "text": "загальну форму",
+            "start": 78,
+            "end": 92
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
@@ -1174,7 +1979,7 @@
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "6.022",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form",
@@ -1185,13 +1990,40 @@
           "загальна форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 72,
+            "end": 87
+          },
+          {
+            "text": "allgemeine Form",
+            "start": 184,
+            "end": 199
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальна форма",
+            "start": 55,
+            "end": 69
+          },
+          {
+            "text": "загальна форма",
+            "start": 136,
+            "end": 150
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Form",
       "uk": "загальна форма",
       "proposition": "6.03",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine form"
@@ -1200,7 +2032,24 @@
           "загальна форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Form",
+            "start": 4,
+            "end": 19
+          }
+        ],
+        "uk": [
+          {
+            "text": "Загальна форма",
+            "start": 0,
+            "end": 14
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Satzform",
@@ -1262,7 +2111,7 @@
       "de": "allgemeine Satzform",
       "uk": "загальна реченнєва форма",
       "proposition": "4.53",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine satzform"
@@ -1271,13 +2120,30 @@
           "загальна реченнєва форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Satzform",
+            "start": 4,
+            "end": 23
+          }
+        ],
+        "uk": [
+          {
+            "text": "Загальна реченнєва форма",
+            "start": 0,
+            "end": 24
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Satzform",
       "uk": "загальна реченнєва форма",
       "proposition": "5.47",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine satzform"
@@ -1286,13 +2152,30 @@
           "загальна реченнєва форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Satzform",
+            "start": 504,
+            "end": 523
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальна реченнєва форма",
+            "start": 435,
+            "end": 459
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Satzform",
       "uk": "загальна реченнєва форма",
       "proposition": "5.471",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeine satzform"
@@ -1301,13 +2184,30 @@
           "загальна реченнєва форма"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeine Satzform",
+            "start": 4,
+            "end": 23
+          }
+        ],
+        "uk": [
+          {
+            "text": "Загальна реченнєва форма",
+            "start": 0,
+            "end": 24
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Satzform",
       "uk": "загальна реченнєва форма",
       "proposition": "5.472",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinsten satzform"
@@ -1316,13 +2216,30 @@
           "найзагальнішої реченнєвої форми"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinsten Satzform",
+            "start": 21,
+            "end": 43
+          }
+        ],
+        "uk": [
+          {
+            "text": "найзагальнішої реченнєвої форми",
+            "start": 5,
+            "end": 36
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeine Satzform",
       "uk": "загальна реченнєва форма",
       "proposition": "5.54",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinen satzform"
@@ -1331,13 +2248,30 @@
           "загальній реченнєвій формі"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinen Satzform",
+            "start": 7,
+            "end": 27
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальній реченнєвій формі",
+            "start": 2,
+            "end": 28
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeiner Satz",
       "uk": "загальне речення",
       "proposition": "4.1273",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinen satz",
@@ -1348,13 +2282,40 @@
           "загальні речення"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinen Satz",
+            "start": 15,
+            "end": 31
+          },
+          {
+            "text": "allgemeine Sätze",
+            "start": 452,
+            "end": 468
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальне речення",
+            "start": 38,
+            "end": 54
+          },
+          {
+            "text": "загальні речення",
+            "start": 394,
+            "end": 410
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeiner Satz",
       "uk": "загальне речення",
       "proposition": "4.411",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinen sätze"
@@ -1363,13 +2324,30 @@
           "загальних речень"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinen Sätze",
+            "start": 162,
+            "end": 179
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальних речень",
+            "start": 147,
+            "end": 163
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeiner Satz",
       "uk": "загальне речення",
       "proposition": "5.5262",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "allgemeinen sätze"
@@ -1378,7 +2356,24 @@
           "загальні речення"
         ]
       },
-      "flags": []
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "allgemeinen Sätze",
+            "start": 219,
+            "end": 236
+          }
+        ],
+        "uk": [
+          {
+            "text": "загальні речення",
+            "start": 215,
+            "end": 231
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "allgemeines Glied",
