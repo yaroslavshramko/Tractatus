@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "c37a4ac3d80bcbaa7cd3f463b9bbdf6fa6b45edf",
+  "glossaryBlob": "9965d333964863c5535c8442df3bb467e6c3122a",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -68605,29 +68605,6 @@
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
-    },
-    {
-      "de": "wahr",
-      "uk": "істинний",
-      "proposition": "4.431",
-      "status": "editorial_review_required",
-      "candidates": {
-        "de": [
-          "wahre"
-        ],
-        "uk": [
-          "істинне",
-          "істини",
-          "істинності",
-          "істинності",
-          "істиннісними"
-        ]
-      },
-      "flags": [
-        "count_mismatch",
-        "shared_candidate"
-      ],
-      "contextNote": "Only substantivized das Wahre — Істинне, not adjectival wahr; recommend removing this proposition from wahr."
     },
     {
       "de": "wahr",
