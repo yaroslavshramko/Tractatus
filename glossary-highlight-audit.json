@@ -5,7 +5,8 @@
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
-    "context_verified": "Reserved for fully verified exact occurrence ranges"
+    "context_verified": "Reserved for fully verified exact occurrence ranges",
+    "editorial_review_required": "Context checked; glossary decision required before selection can be approved."
   },
   "contextNotes": "Occurrence indexes are not yet recorded except where explicitly described in notes. No candidate is production-approved.",
   "entries": [
@@ -30964,7 +30965,7 @@
       "de": "handeln (von etwas)",
       "uk": "говорити про",
       "proposition": "4.011",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "handelt"
@@ -31003,13 +31004,40 @@
             "end": 122
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "von",
+            "start": 120,
+            "end": 123
+          },
+          {
+            "text": "handelt",
+            "start": 131,
+            "end": 138
+          }
+        ],
+        "uk": [
+          {
+            "text": "про",
+            "start": 101,
+            "end": 104
+          },
+          {
+            "text": "говорить",
+            "start": 114,
+            "end": 122
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "handeln (von etwas)",
       "uk": "говорити про",
       "proposition": "4.122",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "handeln"
@@ -31042,13 +31070,35 @@
             "end": 663
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "von",
+            "start": 716,
+            "end": 719
+          },
+          {
+            "text": "handeln",
+            "start": 739,
+            "end": 746
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорять про",
+            "start": 651,
+            "end": 663
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "handeln (von etwas)",
       "uk": "говорити про",
       "proposition": "5.44",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "handelt",
@@ -31111,7 +31161,60 @@
             "end": 499
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "handelt",
+            "start": 272,
+            "end": 279
+          },
+          {
+            "text": "von",
+            "start": 286,
+            "end": 289
+          },
+          {
+            "text": "von",
+            "start": 309,
+            "end": 312
+          },
+          {
+            "text": "von",
+            "start": 540,
+            "end": 543
+          },
+          {
+            "text": "handeln",
+            "start": 546,
+            "end": 553
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорить про",
+            "start": 260,
+            "end": 272
+          },
+          {
+            "text": "про",
+            "start": 288,
+            "end": 291
+          },
+          {
+            "text": "говорило",
+            "start": 480,
+            "end": 488
+          },
+          {
+            "text": "про",
+            "start": 496,
+            "end": 499
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Repeated preposition belongs to comparative construction."
     },
     {
       "de": "handeln (von etwas)",
@@ -31132,7 +31235,7 @@
       "de": "handeln (von etwas)",
       "uk": "говорити про",
       "proposition": "6.124",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "handeln"
@@ -31170,6 +31273,33 @@
             "end": 102
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "handeln",
+            "start": 93,
+            "end": 100
+          },
+          {
+            "text": "von",
+            "start": 102,
+            "end": 105
+          }
+        ],
+        "uk": [
+          {
+            "text": "про",
+            "start": 83,
+            "end": 86
+          },
+          {
+            "text": "говорять",
+            "start": 94,
+            "end": 102
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -48764,7 +48894,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "3.317",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -48816,6 +48946,43 @@
             "end": 362
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 63,
+            "end": 68
+          },
+          {
+            "text": "Sätze",
+            "start": 160,
+            "end": 165
+          },
+          {
+            "text": "Sätze",
+            "start": 408,
+            "end": 413
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 57,
+            "end": 64
+          },
+          {
+            "text": "речень",
+            "start": 128,
+            "end": 134
+          },
+          {
+            "text": "речень",
+            "start": 356,
+            "end": 362
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -49147,7 +49314,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.4",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -49180,6 +49347,23 @@
             "end": 98
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 4,
+            "end": 8
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -49201,7 +49385,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.5",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -49258,6 +49442,43 @@
             "end": 624
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 102,
+            "end": 107
+          },
+          {
+            "text": "Satz",
+            "start": 634,
+            "end": 638
+          },
+          {
+            "text": "Satzes",
+            "start": 744,
+            "end": 750
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 80,
+            "end": 86
+          },
+          {
+            "text": "речення",
+            "start": 530,
+            "end": 537
+          },
+          {
+            "text": "речення",
+            "start": 617,
+            "end": 624
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -49741,7 +49962,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.41",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -49774,13 +49995,30 @@
             "end": 78
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 99,
+            "end": 104
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 72,
+            "end": 78
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.42",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satzes"
@@ -49813,6 +50051,23 @@
             "end": 92
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 61,
+            "end": 67
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 35,
+            "end": 42
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -49878,7 +50133,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.51",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -49923,13 +50178,40 @@
             "end": 133
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 90,
+            "end": 95
+          },
+          {
+            "text": "Sätze",
+            "start": 141,
+            "end": 146
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 86,
+            "end": 93
+          },
+          {
+            "text": "речення",
+            "start": 126,
+            "end": 133
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.52",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -49980,6 +50262,33 @@
             "end": 216
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 4,
+            "end": 9
+          },
+          {
+            "text": "Sätze",
+            "start": 181,
+            "end": 186
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 172,
+            "end": 179
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -50244,7 +50553,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.221",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -50283,6 +50592,23 @@
             "end": 190
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 46,
+            "end": 51
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 25,
+            "end": 31
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -50339,7 +50665,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.411",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze"
@@ -50385,13 +50711,30 @@
             "end": 215
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 174,
+            "end": 179
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 157,
+            "end": 163
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.431",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -50436,13 +50779,40 @@
             "end": 126
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 144,
+            "end": 150
+          },
+          {
+            "text": "Satz",
+            "start": 161,
+            "end": 165
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 109,
+            "end": 116
+          },
+          {
+            "text": "Речення",
+            "start": 119,
+            "end": 126
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.442",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -50501,6 +50871,43 @@
             "end": 323
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 190,
+            "end": 195
+          },
+          {
+            "text": "Satzes",
+            "start": 283,
+            "end": 289
+          },
+          {
+            "text": "Satz",
+            "start": 295,
+            "end": 299
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 219,
+            "end": 226
+          },
+          {
+            "text": "речення",
+            "start": 307,
+            "end": 314
+          },
+          {
+            "text": "Речення",
+            "start": 316,
+            "end": 323
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -50625,7 +51032,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "4.0641",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -50730,7 +51137,90 @@
             "end": 481
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 93,
+            "end": 97
+          },
+          {
+            "text": "Satz",
+            "start": 125,
+            "end": 129
+          },
+          {
+            "text": "Satz",
+            "start": 203,
+            "end": 207
+          },
+          {
+            "text": "Satzes",
+            "start": 282,
+            "end": 288
+          },
+          {
+            "text": "Satz",
+            "start": 371,
+            "end": 375
+          },
+          {
+            "text": "Satz",
+            "start": 451,
+            "end": 455
+          },
+          {
+            "text": "Satze",
+            "start": 497,
+            "end": 502
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 96,
+            "end": 103
+          },
+          {
+            "text": "Речення",
+            "start": 106,
+            "end": 113
+          },
+          {
+            "text": "речення",
+            "start": 163,
+            "end": 170
+          },
+          {
+            "text": "Речення",
+            "start": 190,
+            "end": 197
+          },
+          {
+            "text": "речення",
+            "start": 266,
+            "end": 273
+          },
+          {
+            "text": "речення",
+            "start": 347,
+            "end": 354
+          },
+          {
+            "text": "реченням",
+            "start": 439,
+            "end": 447
+          },
+          {
+            "text": "речення",
+            "start": 474,
+            "end": 481
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Ukrainian restores Satz in the elliptical der verneinte."
     },
     {
       "de": "Satz",
@@ -50942,7 +51432,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.3",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -51041,13 +51531,50 @@
             "end": 697
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 5,
+            "end": 10
+          },
+          {
+            "text": "Satz",
+            "start": 470,
+            "end": 474
+          },
+          {
+            "text": "Satz",
+            "start": 655,
+            "end": 659
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 4,
+            "end": 11
+          },
+          {
+            "text": "речення",
+            "start": 434,
+            "end": 441
+          },
+          {
+            "text": "речення",
+            "start": 629,
+            "end": 636
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -51092,6 +51619,33 @@
             "end": 214
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 164,
+            "end": 169
+          },
+          {
+            "text": "Sätze",
+            "start": 232,
+            "end": 237
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 151,
+            "end": 158
+          },
+          {
+            "text": "речень",
+            "start": 208,
+            "end": 214
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -51119,7 +51673,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.12",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satzes"
@@ -51152,7 +51706,30 @@
             "end": 68
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 38,
+            "end": 44
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 20,
+            "end": 27
+          },
+          {
+            "text": "речення",
+            "start": 61,
+            "end": 68
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Second noun restored in Ukrainian (eines anderen)."
     },
     {
       "de": "Satz",
@@ -51309,7 +51886,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.47",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -51357,6 +51934,33 @@
             "end": 379
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 79,
+            "end": 84
+          },
+          {
+            "text": "Sätze",
+            "start": 434,
+            "end": 439
+          }
+        ],
+        "uk": [
+          {
+            "text": "речень",
+            "start": 75,
+            "end": 81
+          },
+          {
+            "text": "речення",
+            "start": 372,
+            "end": 379
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -51411,7 +52015,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.101",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -51444,13 +52048,30 @@
             "end": 835
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 891,
+            "end": 895
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 828,
+            "end": 835
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.123",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -51495,6 +52116,33 @@
             "end": 208
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 49,
+            "end": 54
+          },
+          {
+            "text": "Satz",
+            "start": 202,
+            "end": 206
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 37,
+            "end": 44
+          },
+          {
+            "text": "речення",
+            "start": 201,
+            "end": 208
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -51630,7 +52278,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.152",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -51687,6 +52335,43 @@
             "end": 219
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 0,
+            "end": 5
+          },
+          {
+            "text": "Satz",
+            "start": 194,
+            "end": 198
+          },
+          {
+            "text": "Satz",
+            "start": 207,
+            "end": 211
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 0,
+            "end": 7
+          },
+          {
+            "text": "речення",
+            "start": 194,
+            "end": 201
+          },
+          {
+            "text": "реченню",
+            "start": 212,
+            "end": 219
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -51708,7 +52393,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.156",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -51757,6 +52442,33 @@
             "end": 388
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 288,
+            "end": 292
+          },
+          {
+            "text": "Sätzen",
+            "start": 467,
+            "end": 473
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення",
+            "start": 221,
+            "end": 228
+          },
+          {
+            "text": "речень",
+            "start": 382,
+            "end": 388
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -52064,7 +52776,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.541",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -52123,7 +52835,50 @@
             "end": 346
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 47,
+            "end": 51
+          },
+          {
+            "text": "Satz",
+            "start": 268,
+            "end": 272
+          },
+          {
+            "text": "Sätze",
+            "start": 397,
+            "end": 402
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 32,
+            "end": 39
+          },
+          {
+            "text": "речення",
+            "start": 60,
+            "end": 67
+          },
+          {
+            "text": "речення",
+            "start": 230,
+            "end": 237
+          },
+          {
+            "text": "речення",
+            "start": 339,
+            "end": 346
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Second Satz implicit in einem anderen."
     },
     {
       "de": "Satz",
@@ -52229,7 +52984,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5151",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -52310,7 +53065,70 @@
             "end": 418
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 31,
+            "end": 37
+          },
+          {
+            "text": "Satz",
+            "start": 116,
+            "end": 120
+          },
+          {
+            "text": "Satz",
+            "start": 330,
+            "end": 334
+          },
+          {
+            "text": "Satz",
+            "start": 388,
+            "end": 392
+          },
+          {
+            "text": "Satzes",
+            "start": 425,
+            "end": 431
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 27,
+            "end": 34
+          },
+          {
+            "text": "речення",
+            "start": 79,
+            "end": 86
+          },
+          {
+            "text": "речення",
+            "start": 128,
+            "end": 135
+          },
+          {
+            "text": "речення",
+            "start": 293,
+            "end": 300
+          },
+          {
+            "text": "речення",
+            "start": 362,
+            "end": 369
+          },
+          {
+            "text": "речення",
+            "start": 411,
+            "end": 418
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Second Satz implicit in des positiven."
     },
     {
       "de": "Satz",
@@ -52335,7 +53153,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "5.5262",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sätze",
@@ -52392,6 +53210,33 @@
             "end": 341
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 48,
+            "end": 54
+          },
+          {
+            "text": "Sätze",
+            "start": 231,
+            "end": 236
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 37,
+            "end": 44
+          },
+          {
+            "text": "речення",
+            "start": 224,
+            "end": 231
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -52588,7 +53433,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.001",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz"
@@ -52621,6 +53466,23 @@
             "end": 116
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satz",
+            "start": 41,
+            "end": 45
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 30,
+            "end": 37
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -52783,7 +53645,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.34",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -52828,7 +53690,35 @@
             "end": 186
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sätze",
+            "start": 10,
+            "end": 15
+          },
+          {
+            "text": "Sätze",
+            "start": 192,
+            "end": 197
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 7,
+            "end": 14
+          },
+          {
+            "text": "речень",
+            "start": 180,
+            "end": 186
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Satz vom Grunde is a separate expression."
     },
     {
       "de": "Satz",
@@ -53238,7 +54128,7 @@
       "de": "Satz",
       "uk": "речення",
       "proposition": "6.1231",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "satz",
@@ -53279,6 +54169,33 @@
             "end": 147
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Satzes",
+            "start": 28,
+            "end": 34
+          },
+          {
+            "text": "Satz",
+            "start": 164,
+            "end": 168
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення",
+            "start": 20,
+            "end": 27
+          },
+          {
+            "text": "речення",
+            "start": 140,
+            "end": 147
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -55667,7 +56584,7 @@
       "de": "Sinn",
       "uk": "смисл",
       "proposition": "5.515",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sinn",
@@ -55736,7 +56653,55 @@
             "end": 438
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sinn",
+            "start": 319,
+            "end": 323
+          },
+          {
+            "text": "Sinn",
+            "start": 418,
+            "end": 422
+          },
+          {
+            "text": "Sinn",
+            "start": 455,
+            "end": 459
+          },
+          {
+            "text": "Sinn",
+            "start": 495,
+            "end": 499
+          }
+        ],
+        "uk": [
+          {
+            "text": "смислу",
+            "start": 277,
+            "end": 283
+          },
+          {
+            "text": "смислу",
+            "start": 372,
+            "end": 378
+          },
+          {
+            "text": "смислу",
+            "start": 400,
+            "end": 406
+          },
+          {
+            "text": "смислу",
+            "start": 432,
+            "end": 438
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "gleichsinnigen corresponds to the separate same-sense expression."
     },
     {
       "de": "Sinn",
@@ -56766,7 +57731,7 @@
       "de": "spiegeln, sich",
       "uk": "віддзеркалюватися",
       "proposition": "4.121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "spiegelt sich"
@@ -56814,6 +57779,43 @@
             "end": 101
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "spiegelt",
+            "start": 54,
+            "end": 62
+          },
+          {
+            "text": "sich",
+            "start": 63,
+            "end": 67
+          },
+          {
+            "text": "sich",
+            "start": 81,
+            "end": 85
+          },
+          {
+            "text": "spiegelt",
+            "start": 101,
+            "end": 109
+          }
+        ],
+        "uk": [
+          {
+            "text": "віддзеркалюється",
+            "start": 51,
+            "end": 67
+          },
+          {
+            "text": "віддзеркалюється",
+            "start": 85,
+            "end": 101
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -56951,7 +57953,7 @@
       "de": "Sprache",
       "uk": "мова",
       "proposition": "4.002",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sprache",
@@ -56995,6 +57997,33 @@
             "end": 344
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Sprachen",
+            "start": 33,
+            "end": 41
+          },
+          {
+            "text": "Sprache",
+            "start": 430,
+            "end": 437
+          }
+        ],
+        "uk": [
+          {
+            "text": "мови",
+            "start": 34,
+            "end": 38
+          },
+          {
+            "text": "Мова",
+            "start": 340,
+            "end": 344
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -57232,7 +58261,7 @@
       "de": "Sprachlogik",
       "uk": "логіка мови",
       "proposition": "4.002",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sprachlogik",
@@ -57246,7 +58275,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Sprachlogik",
+            "start": 379,
+            "end": 390
+          }
+        ],
+        "uk": [
+          {
+            "text": "логіку мови",
+            "start": 326,
+            "end": 337
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Sprachlogik",
@@ -57282,7 +58328,7 @@
       "de": "sprechen",
       "uk": "мовити",
       "proposition": "4.002",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "spricht"
@@ -57298,7 +58344,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "spricht",
+            "start": 173,
+            "end": 180
+          }
+        ],
+        "uk": [
+          {
+            "text": "мовлять",
+            "start": 149,
+            "end": 156
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sprechen",
@@ -57319,7 +58382,7 @@
       "de": "sprechen",
       "uk": "мовити",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sprechen"
@@ -57331,7 +58394,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sprechen",
+            "start": 56,
+            "end": 64
+          }
+        ],
+        "uk": [
+          {
+            "text": "мовимо",
+            "start": 25,
+            "end": 31
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sprechen",
@@ -57352,7 +58432,7 @@
       "de": "sprechen",
       "uk": "мовити",
       "proposition": "5.4731",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sprach"
@@ -57365,7 +58445,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sprach",
+            "start": 41,
+            "end": 47
+          }
+        ],
+        "uk": [
+          {
+            "text": "мовив",
+            "start": 36,
+            "end": 41
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sprechen",
@@ -60379,7 +61476,7 @@
       "de": "unrichtig",
       "uk": "неправильний",
       "proposition": "5.5351",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "unrichtige"
@@ -60391,7 +61488,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "unrichtige",
+            "start": 669,
+            "end": 679
+          }
+        ],
+        "uk": [
+          {
+            "text": "неправильний",
+            "start": 594,
+            "end": 606
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "unrichtig",
@@ -61582,7 +62696,7 @@
       "de": "verallgemeinern",
       "uk": "узагальнювати",
       "proposition": "6.1231",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verallgemeinerter"
@@ -61593,7 +62707,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verallgemeinerter",
+            "start": 214,
+            "end": 231
+          }
+        ],
+        "uk": [
+          {
+            "text": "узагальнене",
+            "start": 187,
+            "end": 198
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verallgemeinerter Satz",
@@ -61629,7 +62760,7 @@
       "de": "verallgemeinerter Satz",
       "uk": "узагальнене речення",
       "proposition": "6.1231",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verallgemeinerter"
@@ -61640,7 +62771,25 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verallgemeinerter",
+            "start": 214,
+            "end": 231
+          }
+        ],
+        "uk": [
+          {
+            "text": "узагальнене",
+            "start": 187,
+            "end": 198
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Both nouns are implicit in this elliptical phrase."
     },
     {
       "de": "Verallgemeinerung",
@@ -61834,7 +62983,7 @@
       "de": "Verbindung",
       "uk": "сполучення",
       "proposition": "5.451",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verbindung",
@@ -61874,6 +63023,33 @@
             "end": 243
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Verbindungen",
+            "start": 126,
+            "end": 138
+          },
+          {
+            "text": "Verbindung",
+            "start": 225,
+            "end": 235
+          }
+        ],
+        "uk": [
+          {
+            "text": "сполученнях",
+            "start": 143,
+            "end": 154
+          },
+          {
+            "text": "сполучення",
+            "start": 233,
+            "end": 243
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -62273,7 +63449,7 @@
       "de": "verneinen",
       "uk": "заперечувати",
       "proposition": "4.0641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneinen",
@@ -62300,7 +63476,35 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneinen",
+            "start": 383,
+            "end": 392
+          },
+          {
+            "text": "verneint",
+            "start": 426,
+            "end": 434
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечити",
+            "start": 385,
+            "end": 395
+          },
+          {
+            "text": "заперечують",
+            "start": 420,
+            "end": 431
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Only finite/infinitive verb senses, not participial phrases."
     },
     {
       "de": "verneinen",
@@ -62321,7 +63525,7 @@
       "de": "verneinen",
       "uk": "заперечувати",
       "proposition": "5.44",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneint",
@@ -62337,13 +63541,30 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Verneint",
+            "start": 206,
+            "end": 214
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечує",
+            "start": 184,
+            "end": 193
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verneinen",
       "uk": "заперечувати",
       "proposition": "5.5",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneint"
@@ -62354,13 +63575,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneint",
+            "start": 145,
+            "end": 153
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечує",
+            "start": 137,
+            "end": 146
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verneinen",
       "uk": "заперечувати",
       "proposition": "5.512",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneinen",
@@ -62375,7 +63613,34 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneint",
+            "start": 184,
+            "end": 192
+          },
+          {
+            "text": "verneinen",
+            "start": 281,
+            "end": 290
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечує",
+            "start": 173,
+            "end": 182
+          },
+          {
+            "text": "заперечують",
+            "start": 268,
+            "end": 279
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verneinen",
@@ -62396,7 +63661,7 @@
       "de": "verneinender Satz",
       "uk": "речення, яке заперечує",
       "proposition": "4.0641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneinende satz",
@@ -62415,13 +63680,40 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneinende Satz",
+            "start": 113,
+            "end": 129
+          },
+          {
+            "text": "verneinende Satz",
+            "start": 191,
+            "end": 207
+          }
+        ],
+        "uk": [
+          {
+            "text": "Речення, яке заперечує",
+            "start": 106,
+            "end": 128
+          },
+          {
+            "text": "Речення, яке заперечує",
+            "start": 190,
+            "end": 212
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verneinter Satz",
       "uk": "заперечуване речення",
       "proposition": "4.0641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneinte satz",
@@ -62438,13 +63730,30 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneinte Satz",
+            "start": 83,
+            "end": 97
+          }
+        ],
+        "uk": [
+          {
+            "text": "заперечуване речення",
+            "start": 83,
+            "end": 103
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "verneinter Satz",
       "uk": "речення, яке заперечують",
       "proposition": "4.0641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "verneinte satz",
@@ -62463,7 +63772,44 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "verneinte",
+            "start": 175,
+            "end": 184
+          },
+          {
+            "text": "verneinten Satzes",
+            "start": 271,
+            "end": 288
+          },
+          {
+            "text": "verneinten Satz",
+            "start": 360,
+            "end": 375
+          }
+        ],
+        "uk": [
+          {
+            "text": "речення, яке заперечують",
+            "start": 163,
+            "end": 187
+          },
+          {
+            "text": "речення, яке заперечують",
+            "start": 266,
+            "end": 290
+          },
+          {
+            "text": "речення, яке заперечують",
+            "start": 347,
+            "end": 371
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Verneinung",
@@ -63911,7 +65257,7 @@
       "de": "wahr",
       "uk": "істинний",
       "proposition": "4.431",
-      "status": "candidate_only",
+      "status": "editorial_review_required",
       "candidates": {
         "de": [
           "wahre"
@@ -63927,7 +65273,8 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "contextNote": "Only substantivized das Wahre — Істинне, not adjectival wahr; recommend removing this proposition from wahr."
     },
     {
       "de": "wahr",
@@ -64345,7 +65692,7 @@
       "de": "wahrer Satz",
       "uk": "істинне речення",
       "proposition": "4.062",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "wahren",
@@ -64389,6 +65736,38 @@
             "end": 179
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "wahren",
+            "start": 56,
+            "end": 62
+          },
+          {
+            "text": "wahr",
+            "start": 142,
+            "end": 146
+          },
+          {
+            "text": "Satz",
+            "start": 155,
+            "end": 159
+          }
+        ],
+        "uk": [
+          {
+            "text": "істинних",
+            "start": 87,
+            "end": 95
+          },
+          {
+            "text": "речення є істинним",
+            "start": 161,
+            "end": 179
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -66478,7 +67857,7 @@
       "de": "Weise",
       "uk": "спосіб",
       "proposition": "3.323",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "weise",
@@ -66529,6 +67908,43 @@
             "end": 223
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Weise",
+            "start": 96,
+            "end": 101
+          },
+          {
+            "text": "Weise",
+            "start": 208,
+            "end": 213
+          },
+          {
+            "text": "Weise",
+            "start": 252,
+            "end": 257
+          }
+        ],
+        "uk": [
+          {
+            "text": "спосіб",
+            "start": 82,
+            "end": 88
+          },
+          {
+            "text": "спосіб",
+            "start": 167,
+            "end": 173
+          },
+          {
+            "text": "способом",
+            "start": 215,
+            "end": 223
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -67780,7 +69196,7 @@
       "de": "Welt",
       "uk": "світ",
       "proposition": "6.43",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "welt",
@@ -67849,7 +69265,60 @@
             "end": 276
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Welt",
+            "start": 35,
+            "end": 39
+          },
+          {
+            "text": "Welt",
+            "start": 79,
+            "end": 83
+          },
+          {
+            "text": "Welt",
+            "start": 182,
+            "end": 186
+          },
+          {
+            "text": "Welt",
+            "start": 294,
+            "end": 298
+          }
+        ],
+        "uk": [
+          {
+            "text": "світ",
+            "start": 33,
+            "end": 37
+          },
+          {
+            "text": "світу",
+            "start": 72,
+            "end": 77
+          },
+          {
+            "text": "світ",
+            "start": 144,
+            "end": 148
+          },
+          {
+            "text": "Світ",
+            "start": 244,
+            "end": 248
+          },
+          {
+            "text": "світ",
+            "start": 272,
+            "end": 276
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Last Ukrainian noun restored from die des Unglücklichen."
     },
     {
       "de": "Welt",
@@ -68117,7 +69586,7 @@
       "de": "Wert",
       "uk": "значення",
       "proposition": "4.1271",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "werte",
@@ -68152,6 +69621,33 @@
             "end": 117
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Werte",
+            "start": 125,
+            "end": 130
+          },
+          {
+            "text": "Werte",
+            "start": 180,
+            "end": 185
+          }
+        ],
+        "uk": [
+          {
+            "text": "значення",
+            "start": 109,
+            "end": 117
+          },
+          {
+            "text": "значень",
+            "start": 169,
+            "end": 176
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -68814,7 +70310,7 @@
       "de": "widerspiegeln, sich",
       "uk": "віддзеркалюватися",
       "proposition": "5.514",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "spiegelt sich ihr Sinn wieder"
@@ -68851,6 +70347,33 @@
             "end": 303
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "spiegelt",
+            "start": 307,
+            "end": 315
+          },
+          {
+            "text": "sich",
+            "start": 316,
+            "end": 320
+          },
+          {
+            "text": "wieder",
+            "start": 330,
+            "end": 336
+          }
+        ],
+        "uk": [
+          {
+            "text": "віддзеркалюється",
+            "start": 287,
+            "end": 303
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -70326,7 +71849,7 @@
       "de": "Wort",
       "uk": "слово",
       "proposition": "4.123",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "worte",
@@ -70359,6 +71882,33 @@
             "end": 339
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Worte",
+            "start": 315,
+            "end": 320
+          },
+          {
+            "text": "Wortes",
+            "start": 379,
+            "end": 385
+          }
+        ],
+        "uk": [
+          {
+            "text": "слів",
+            "start": 267,
+            "end": 271
+          },
+          {
+            "text": "слова",
+            "start": 334,
+            "end": 339
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -70399,7 +71949,7 @@
       "de": "Wort",
       "uk": "слово",
       "proposition": "5.452",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "worte",
@@ -70432,6 +71982,33 @@
             "end": 332
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Worten",
+            "start": 345,
+            "end": 351
+          },
+          {
+            "text": "Worte",
+            "start": 378,
+            "end": 383
+          }
+        ],
+        "uk": [
+          {
+            "text": "словесній формі",
+            "start": 294,
+            "end": 309
+          },
+          {
+            "text": "слова",
+            "start": 327,
+            "end": 332
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -70806,7 +72383,7 @@
       "de": "zahllos",
       "uk": "не мати числа",
       "proposition": "4.128",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "zahllos",
@@ -70819,7 +72396,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "zahllos",
+            "start": 26,
+            "end": 33
+          }
+        ],
+        "uk": [
+          {
+            "text": "не мають числа",
+            "start": 14,
+            "end": 28
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Zeichen",
@@ -73365,7 +74959,7 @@
       "de": "Zeit",
       "uk": "час",
       "proposition": "6.3751",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "zeit",
@@ -73410,7 +75004,55 @@
             "end": 390
           }
         ]
-      }
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Zeit",
+            "start": 300,
+            "end": 304
+          },
+          {
+            "text": "Zeit",
+            "start": 377,
+            "end": 381
+          },
+          {
+            "text": "Zeit",
+            "start": 464,
+            "end": 468
+          },
+          {
+            "text": "Zeit",
+            "start": 677,
+            "end": 681
+          }
+        ],
+        "uk": [
+          {
+            "text": "водночас",
+            "start": 254,
+            "end": 262
+          },
+          {
+            "text": "водночас",
+            "start": 302,
+            "end": 310
+          },
+          {
+            "text": "час",
+            "start": 387,
+            "end": 390
+          },
+          {
+            "text": "водночас",
+            "start": 562,
+            "end": 570
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Three zu gleicher Zeit and one zu Einer Zeit; Ukrainian renders three as водночас."
     },
     {
       "de": "Zeit",
