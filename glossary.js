@@ -136,7 +136,7 @@
     ].some(value => String(value || '').toLocaleLowerCase('uk').includes(q))));
   });
 
-  fetch('data/glossary.json?v=20261007-2')
+  fetch('data/glossary.json?v=20261210-reviewed', {cache:'no-store'})
     .then(response => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();

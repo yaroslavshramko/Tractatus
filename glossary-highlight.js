@@ -1,72 +1,109 @@
 (() => {
   const root = document.getElementById('tractatus-tree');
-  const configReady = fetch('data/glossary-highlights.json?v=20261210-test', {cache:'no-store'})
-    .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
-    .catch(error => { console.warn('Glossary highlighting unavailable:', error); return {}; });
-  let generation = 0;
   const name = 'glossary-term-match';
+  let generation = 0;
+  let indexPromise;
+  const loadIndex = () => indexPromise ??= fetch('data/glossary-highlights.json?v=20261210-reviewed', {cache:'no-store'})
+    .then(response => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then(index => {
+      if (index.schemaVersion !== 2 || !index.propositions) throw new Error('Invalid highlight index');
+      return index.propositions;
+    })
+    .catch(error => { indexPromise = undefined; console.warn('Glossary highlighting unavailable:', error); return null; });
+
   function clear() {
     generation++;
     if (window.CSS?.highlights) CSS.highlights.delete(name);
     root?.querySelectorAll('span.glossary-term-match').forEach(span => span.replaceWith(...span.childNodes));
   }
-  // Match complete Unicode words; optional capture groups mark only the separated components.
-  function matches(text, pattern, groups) {
-    if (!pattern) return [];
-    const regex = new RegExp('(?<![\\p{L}\\p{M}])(?:' + pattern + ')(?![\\p{L}\\p{M}])', 'gidu');
-    return [...text.matchAll(regex)].flatMap(match =>
-      (groups || [0]).map(group => match.indices[group]).filter(Boolean));
-  }
-  function rangesFor(container, pattern, groups) {
+
+  // Reconstruct the audited plain text, retaining a mapping to the rendered text nodes.
+  // A paragraph-gap replaces two <br>s; aligned columns contain the same paragraphs
+  // in separate containers. Buttons and the added footnote asterisk are not source text.
+  function mapText(containers, source, addedAsterisk = false) {
     const nodes = [];
     let text = '';
-    const walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT, {
-      acceptNode(node) {
-        if (node.nodeType === Node.ELEMENT_NODE) {
-          if (node.matches('button, svg, math, mjx-container, script, style, table, .truth-scheme, .comment, [aria-hidden="true"]')) return NodeFilter.FILTER_REJECT;
-          if (node.matches('br, .paragraph-gap')) return NodeFilter.FILTER_ACCEPT;
-          return NodeFilter.FILTER_SKIP;
+    function walk(node) {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const start = text.length;
+        text += node.nodeValue;
+        nodes.push({node, start, end:text.length});
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        if (node.matches('button, script, style')) return;
+        if (node.matches('br')) { text += '\n'; return; }
+        if (node.matches('.paragraph-gap')) { text += '\n\n'; return; }
+        // MathJax may replace an inline source formula. No approved glossary range
+        // lies inside those formulas; retain their coordinate length, not the generated glyphs.
+        if (node.matches('mjx-container')) {
+          const formula = source.slice(text.length).match(/^\\\([\s\S]*?\\\)/);
+          if (formula) text += formula[0];
+          else text += '\u0000'; // mismatch: fail closed below
+          return;
         }
-        return NodeFilter.FILTER_ACCEPT;
+        for (const child of node.childNodes) walk(child);
       }
-    });
-    let node;
-    while ((node = walker.nextNode())) {
-      if (node.nodeType === Node.ELEMENT_NODE) { text += '\n'; continue; }
-      const start = text.length;
-      text += node.nodeValue;
-      nodes.push({node, start, end:text.length});
     }
-    return matches(text, pattern, groups).flatMap(([start,end]) => nodes
-      .filter(n => n.start < end && n.end > start)
-      .map(n => ({node:n.node,start:Math.max(start,n.start)-n.start,end:Math.min(end,n.end)-n.start})));
+    containers.forEach((container, i) => {
+      if (i) text += '\n\n';
+      walk(container);
+    });
+    // Rendering appends spacing for commentary controls; proposition 1 has an extra
+    // German footnote marker in the single-language view. Never guess at shifted text.
+    if (!text.startsWith(source) || !(addedAsterisk ? /^\*? *$/ : /^ *$/).test(text.slice(source.length))) return null;
+    return nodes;
   }
+
+  function rangesFor(containers, source, spans, addedAsterisk = false) {
+    if (!containers.length) return [];
+    const nodes = mapText(containers, source, addedAsterisk);
+    if (!nodes) return null;
+    const ranges = [];
+    for (const [start,end] of spans) {
+      const pieces = nodes.filter(n => n.start < end && n.end > start)
+        .map(n => ({node:n.node,start:Math.max(start,n.start)-n.start,end:Math.min(end,n.end)-n.start}));
+      if (pieces.map(p => p.node.nodeValue.slice(p.start,p.end)).join('') !== source.slice(start,end)) return null;
+      ranges.push(...pieces);
+    }
+    return ranges;
+  }
+
   async function apply(proposition, context) {
     clear();
     const current = generation;
-    if (!context?.de || !context?.uk) return;
-    const config = await configReady;
-    if (current !== generation || !document.getElementById('tractatus')?.classList.contains('active-section')) return;
-    const entry = Object.hasOwn(config, context.de) ? config[context.de] : null;
-    if (!entry || !Object.hasOwn(entry.uk,context.uk)) return;
-    const exception = entry.exceptions?.[proposition.dataset.number] || {};
+    if (!context?.de || !context?.uk || !proposition) return;
+    const index = await loadIndex();
+    if (current !== generation || !index || !document.getElementById('tractatus')?.classList.contains('active-section')) return;
+    const number = proposition.dataset.number;
+    const data = index[number];
+    const entry = data?.entries.find(e => e.de === context.de && e.uk === context.uk);
     const row = proposition.querySelector(':scope > .proposition-row');
-    if (!row) return;
+    if (!entry || !row) return;
     const ranges = [];
-    for (const [selector, pattern, groups] of [
-      [':scope > .text, :scope > .aligned-paragraphs > .aligned-uk', exception.uk ?? entry.uk[context.uk], exception.groupsUk],
-      [':scope > .german-text, :scope > .aligned-paragraphs > .aligned-de', exception.de ?? entry.de, exception.groupsDe]
+    for (const [lang, single, aligned] of [
+      ['uk', '.text', '.aligned-uk'], ['de', '.german-text', '.aligned-de']
     ]) {
-      for (const container of row.querySelectorAll(selector)) ranges.push(...rangesFor(container,pattern,groups));
+      const views = [
+        [...row.querySelectorAll(':scope > ' + single)],
+        [...row.querySelectorAll(':scope > .aligned-paragraphs > ' + aligned)]
+      ];
+      views.forEach((containers, i) => {
+        const mapped = rangesFor(containers, data[lang], entry.ranges[lang], number === '1' && lang === 'de' && i === 0);
+        if (mapped) ranges.push(...mapped);
+        else console.warn(`Glossary highlight: text changed or could not be mapped (${number}, ${lang}, ${i ? 'parallel' : 'single'}).`);
+      });
     }
     if (window.CSS?.highlights && typeof Highlight === 'function') {
       CSS.highlights.set(name, new Highlight(...ranges.map(({node,start,end}) => {
         const range = document.createRange(); range.setStart(node,start); range.setEnd(node,end); return range;
       })));
     } else {
-      // Insert only text spans, never replace HTML or elements with event listeners.
+      // Older browsers: mark only text fragments without replacing existing elements.
+      // Process right to left within each text node, preserving node offsets.
       for (const {node,start,end} of ranges.reverse()) {
-        const tail = node.splitText(end);
+        node.splitText(end);
         const selected = node.splitText(start);
         const span = document.createElement('span');
         span.className = name;
@@ -81,5 +118,5 @@
   if (section) new MutationObserver(() => {
     if (!section.classList.contains('active-section')) clear();
   }).observe(section, {attributes:true, attributeFilter:['class']});
-  window.glossaryHighlight = {apply, clear, matches};
+  window.glossaryHighlight = {apply, clear};
 })();
