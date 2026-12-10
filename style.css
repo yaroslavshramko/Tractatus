@@ -193,3 +193,7 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 /* Preserve the source document’s separate quotations and displayed equations. */
 #commentary-3 .section-commentary-body blockquote{margin:0 0 .8em 1.6em;padding:0;font:inherit}
 #commentary-3 .section-commentary-body math[display="block"]{margin:.7em auto 1em;max-width:100%;overflow-x:auto}
+
+/* Glossary test: color only, preserving typography. */
+::highlight(glossary-term-match) { color: #B22222; }
+.glossary-term-match { color: #B22222; }
