@@ -18469,7 +18469,7 @@
       "de": "Eintreffen",
       "uk": "настання",
       "proposition": "6.3611",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "eintreffens",
@@ -18485,7 +18485,7 @@
         "count_mismatch",
         "shared_candidate"
       ],
-      "proposedSelection": {
+      "selection": {
         "de": [
           {
             "text": "Eintreffens",
@@ -18499,14 +18499,15 @@
             "start": 608,
             "end": 616
           }
-        ]
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "eintreffen",
       "uk": "наставати",
       "proposition": "5.153",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "trifft ein, oder es trifft nicht ein, ein"
@@ -18520,7 +18521,7 @@
         "count_mismatch",
         "long_span"
       ],
-      "proposedSelection": {
+      "selection": {
         "de": [
           {
             "text": "trifft",
@@ -18554,7 +18555,8 @@
             "start": 81,
             "end": 87
           }
-        ]
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -21752,7 +21754,7 @@
       "de": "Fall",
       "uk": "випадок",
       "proposition": "4.46",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "fall",
@@ -21773,7 +21775,7 @@
         "count_mismatch",
         "shared_candidate"
       ],
-      "proposedSelection": {
+      "selection": {
         "de": [
           {
             "text": "Fälle",
@@ -21822,8 +21824,10 @@
             "start": 320,
             "end": 327
           }
-        ]
-      }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Last Fall rendered elliptically as у другому."
     },
     {
       "de": "Fall",
@@ -29332,7 +29336,7 @@
       "de": "Gesetz",
       "uk": "закон",
       "proposition": "6.32",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "gesetz",
@@ -29372,13 +29376,40 @@
             "end": 45
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Gesetz",
+            "start": 31,
+            "end": 37
+          },
+          {
+            "text": "Gesetzes",
+            "start": 62,
+            "end": 70
+          }
+        ],
+        "uk": [
+          {
+            "text": "закон",
+            "start": 24,
+            "end": 29
+          },
+          {
+            "text": "закону",
+            "start": 39,
+            "end": 45
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Gesetz",
       "uk": "закон",
       "proposition": "6.321",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "gesetze",
@@ -29425,6 +29456,33 @@
             "end": 162
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Gesetze",
+            "start": 94,
+            "end": 101
+          },
+          {
+            "text": "Gesetze",
+            "start": 183,
+            "end": 190
+          }
+        ],
+        "uk": [
+          {
+            "text": "закони",
+            "start": 68,
+            "end": 74
+          },
+          {
+            "text": "закони",
+            "start": 156,
+            "end": 162
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -31038,8 +31096,18 @@
             "end": 272
           },
           {
-            "text": "говорило б саме про",
+            "text": "про",
+            "start": 288,
+            "end": 291
+          },
+          {
+            "text": "говорило",
             "start": 480,
+            "end": 488
+          },
+          {
+            "text": "про",
+            "start": 496,
             "end": 499
           }
         ]
@@ -31301,7 +31369,7 @@
       "de": "Index",
       "uk": "індекс",
       "proposition": "5.02",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "index",
@@ -31325,7 +31393,7 @@
       "flags": [
         "count_mismatch"
       ],
-      "proposedSelection": {
+      "selection": {
         "de": [
           {
             "text": "Indices",
@@ -31409,7 +31477,8 @@
             "start": 830,
             "end": 839
           }
-        ]
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -31955,7 +32024,7 @@
       "de": "kennen",
       "uk": "знати",
       "proposition": "2.01231",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "kennen",
@@ -31969,7 +32038,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "kennen",
+            "start": 23,
+            "end": 29
+          },
+          {
+            "text": "kennen",
+            "start": 116,
+            "end": 122
+          }
+        ],
+        "uk": [
+          {
+            "text": "знати",
+            "start": 4,
+            "end": 9
+          },
+          {
+            "text": "знати",
+            "start": 67,
+            "end": 72
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "kennen",
@@ -32058,7 +32154,7 @@
       "de": "kennen",
       "uk": "знати",
       "proposition": "5.156",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "kennen"
@@ -32071,7 +32167,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "kennen",
+            "start": 235,
+            "end": 241
+          }
+        ],
+        "uk": [
+          {
+            "text": "знаємо",
+            "start": 158,
+            "end": 164
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "kennen",
@@ -32114,7 +32227,7 @@
       "de": "kennen",
       "uk": "знати",
       "proposition": "6.2322",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "kennen",
@@ -32129,7 +32242,34 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "kennen",
+            "start": 153,
+            "end": 159
+          },
+          {
+            "text": "kenne",
+            "start": 190,
+            "end": 195
+          }
+        ],
+        "uk": [
+          {
+            "text": "знати",
+            "start": 133,
+            "end": 138
+          },
+          {
+            "text": "знаючи",
+            "start": 166,
+            "end": 172
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Kennzeichen",
@@ -32304,7 +32444,7 @@
       "de": "Klammer",
       "uk": "дужка",
       "proposition": "5.501",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "klammer",
@@ -32321,7 +32461,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Klammer",
+            "start": 102,
+            "end": 109
+          },
+          {
+            "text": "Klammer",
+            "start": 328,
+            "end": 335
+          }
+        ],
+        "uk": [
+          {
+            "text": "дужках",
+            "start": 76,
+            "end": 82
+          },
+          {
+            "text": "дужках",
+            "start": 230,
+            "end": 236
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Klammer",
@@ -32342,7 +32509,7 @@
       "de": "Klammerausdruck",
       "uk": "вираз у дужках",
       "proposition": "5.2522",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "klammerausdruck",
@@ -32354,13 +32521,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Klammerausdruck",
+            "start": 107,
+            "end": 122
+          },
+          {
+            "text": "Klammerausdruckes",
+            "start": 162,
+            "end": 179
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираз у дужках",
+            "start": 95,
+            "end": 109
+          },
+          {
+            "text": "виразу в дужках",
+            "start": 133,
+            "end": 148
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Klammerausdruck",
       "uk": "вираз у дужках",
       "proposition": "5.501",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "klammerausdruck",
@@ -32374,7 +32568,54 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Klammerausdruck",
+            "start": 6,
+            "end": 21
+          },
+          {
+            "text": "Klammerausdruckes",
+            "start": 221,
+            "end": 238
+          },
+          {
+            "text": "Klammerausdruckes",
+            "start": 572,
+            "end": 589
+          },
+          {
+            "text": "Klammerausdrucks",
+            "start": 1000,
+            "end": 1016
+          }
+        ],
+        "uk": [
+          {
+            "text": "Вираз у дужках",
+            "start": 0,
+            "end": 14
+          },
+          {
+            "text": "виразу в дужках",
+            "start": 161,
+            "end": 176
+          },
+          {
+            "text": "виразу в дужках",
+            "start": 455,
+            "end": 470
+          },
+          {
+            "text": "виразу в дужках",
+            "start": 806,
+            "end": 821
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Klasse",
@@ -41792,7 +42033,7 @@
       "de": "Notwendigkeit",
       "uk": "необхідність",
       "proposition": "5.1362",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "notwendigkeit",
@@ -41835,6 +42076,33 @@
             "end": 267
           }
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Notwendigkeit",
+            "start": 162,
+            "end": 175
+          },
+          {
+            "text": "Notwendigkeit",
+            "start": 281,
+            "end": 294
+          }
+        ],
+        "uk": [
+          {
+            "text": "необхідністю",
+            "start": 140,
+            "end": 152
+          },
+          {
+            "text": "необхідності",
+            "start": 255,
+            "end": 267
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -44542,7 +44810,7 @@
       "de": "Reihe",
       "uk": "ряд",
       "proposition": "4.1252",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "reihe",
@@ -44557,7 +44825,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Reihen",
+            "start": 0,
+            "end": 6
+          },
+          {
+            "text": "Reihe",
+            "start": 186,
+            "end": 191
+          }
+        ],
+        "uk": [
+          {
+            "text": "Ряди",
+            "start": 0,
+            "end": 4
+          },
+          {
+            "text": "ряд",
+            "start": 161,
+            "end": 164
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Reihe",
@@ -44623,7 +44918,7 @@
       "de": "Reihe",
       "uk": "ряд",
       "proposition": "5.2522",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "reihe",
@@ -44638,7 +44933,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Reihe",
+            "start": 263,
+            "end": 268
+          },
+          {
+            "text": "Reihe",
+            "start": 316,
+            "end": 321
+          }
+        ],
+        "uk": [
+          {
+            "text": "ряду",
+            "start": 217,
+            "end": 221
+          },
+          {
+            "text": "ряду",
+            "start": 251,
+            "end": 255
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Reihe",
@@ -46517,7 +46839,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "4.063",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -46531,7 +46853,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagen",
+            "start": 497,
+            "end": 502
+          },
+          {
+            "text": "sagen",
+            "start": 633,
+            "end": 638
+          }
+        ],
+        "uk": [
+          {
+            "text": "сказати",
+            "start": 429,
+            "end": 436
+          },
+          {
+            "text": "сказати",
+            "start": 550,
+            "end": 557
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -46597,7 +46946,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "4.1272",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -46616,7 +46965,59 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagen",
+            "start": 447,
+            "end": 452
+          },
+          {
+            "text": "sagt",
+            "start": 489,
+            "end": 493
+          },
+          {
+            "text": "sagen",
+            "start": 1026,
+            "end": 1031
+          },
+          {
+            "text": "sagen",
+            "start": 1080,
+            "end": 1085
+          }
+        ],
+        "uk": [
+          {
+            "text": "сказати",
+            "start": 388,
+            "end": 395
+          },
+          {
+            "text": "кажуть",
+            "start": 413,
+            "end": 419
+          },
+          {
+            "text": "сказати",
+            "start": 461,
+            "end": 468
+          },
+          {
+            "text": "казати",
+            "start": 872,
+            "end": 878
+          },
+          {
+            "text": "сказати",
+            "start": 921,
+            "end": 928
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -46789,7 +47190,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "5.451",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "gesagt"
@@ -46801,7 +47202,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "gesagt",
+            "start": 876,
+            "end": 882
+          }
+        ],
+        "uk": [
+          {
+            "text": "сказав",
+            "start": 821,
+            "end": 827
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -46828,7 +47246,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "5.4733",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sage",
@@ -46842,7 +47260,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagt",
+            "start": 6,
+            "end": 10
+          },
+          {
+            "text": "sage",
+            "start": 75,
+            "end": 79
+          }
+        ],
+        "uk": [
+          {
+            "text": "каже",
+            "start": 6,
+            "end": 10
+          },
+          {
+            "text": "кажу",
+            "start": 68,
+            "end": 72
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -46884,7 +47329,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "5.5301",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -46896,7 +47341,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagen",
+            "start": 340,
+            "end": 345
+          }
+        ],
+        "uk": [
+          {
+            "text": "сказати",
+            "start": 329,
+            "end": 336
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -47060,7 +47522,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "6.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagt",
@@ -47072,7 +47534,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagten",
+            "start": 433,
+            "end": 439
+          }
+        ],
+        "uk": [
+          {
+            "text": "казали",
+            "start": 413,
+            "end": 419
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -47234,7 +47713,7 @@
       "de": "sagen",
       "uk": "(с)казати",
       "proposition": "6.53",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -47248,7 +47727,34 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagen",
+            "start": 88,
+            "end": 93
+          },
+          {
+            "text": "sagen",
+            "start": 244,
+            "end": 249
+          }
+        ],
+        "uk": [
+          {
+            "text": "сказати",
+            "start": 90,
+            "end": 97
+          },
+          {
+            "text": "сказати",
+            "start": 229,
+            "end": 236
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -47286,7 +47792,7 @@
       "de": "sagen",
       "uk": "говорити",
       "proposition": "5.4733",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sage",
@@ -47299,13 +47805,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagt",
+            "start": 302,
+            "end": 306
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорить",
+            "start": 315,
+            "end": 323
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
       "uk": "говорити",
       "proposition": "5.5301",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -47317,7 +47840,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagt",
+            "start": 163,
+            "end": 167
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорить",
+            "start": 139,
+            "end": 147
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
@@ -47353,7 +47893,7 @@
       "de": "sagen",
       "uk": "говорити",
       "proposition": "6.342",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagt",
@@ -47366,13 +47906,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagt",
+            "start": 680,
+            "end": 684
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорить",
+            "start": 657,
+            "end": 665
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
       "uk": "говорити",
       "proposition": "6.53",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "sagen",
@@ -47385,7 +47942,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "sagen",
+            "start": 68,
+            "end": 73
+          }
+        ],
+        "uk": [
+          {
+            "text": "говорити",
+            "start": 53,
+            "end": 61
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "sagen",
