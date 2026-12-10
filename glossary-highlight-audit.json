@@ -32151,7 +32151,7 @@
       "de": "komplex",
       "uk": "складний",
       "proposition": "4.2211",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "komplex"
@@ -32164,7 +32164,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "komplex",
+            "start": 29,
+            "end": 36
+          }
+        ],
+        "uk": [
+          {
+            "text": "складний",
+            "start": 29,
+            "end": 37
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "komplex",
@@ -32202,7 +32219,7 @@
       "de": "Komplex",
       "uk": "комплекс",
       "proposition": "3.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "komplex",
@@ -32222,7 +32239,64 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Komplex",
+            "start": 22,
+            "end": 29
+          },
+          {
+            "text": "Komplex",
+            "start": 119,
+            "end": 126
+          },
+          {
+            "text": "Komplex",
+            "start": 249,
+            "end": 256
+          },
+          {
+            "text": "Komplex",
+            "start": 379,
+            "end": 386
+          },
+          {
+            "text": "Komplexes",
+            "start": 628,
+            "end": 637
+          }
+        ],
+        "uk": [
+          {
+            "text": "комплекс",
+            "start": 26,
+            "end": 34
+          },
+          {
+            "text": "Комплекс",
+            "start": 115,
+            "end": 123
+          },
+          {
+            "text": "комплекс",
+            "start": 235,
+            "end": 243
+          },
+          {
+            "text": "комплекс",
+            "start": 344,
+            "end": 352
+          },
+          {
+            "text": "комплексу",
+            "start": 528,
+            "end": 537
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Komplex",
@@ -32367,7 +32441,7 @@
       "de": "konstant",
       "uk": "сталий",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "konstant"
@@ -32379,7 +32453,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "konstant",
+            "start": 1105,
+            "end": 1113
+          }
+        ],
+        "uk": [
+          {
+            "text": "сталою",
+            "start": 909,
+            "end": 915
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "konstant",
@@ -37572,7 +37663,7 @@
       "de": "Merkmal",
       "uk": "ознака",
       "proposition": "3.317",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "merkmal"
@@ -37584,7 +37675,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Merkmal",
+            "start": 88,
+            "end": 95
+          }
+        ],
+        "uk": [
+          {
+            "text": "ознакою",
+            "start": 75,
+            "end": 82
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Merkmal",
@@ -37742,7 +37850,7 @@
       "de": "Methode",
       "uk": "метод",
       "proposition": "6.121",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "methode"
@@ -37754,7 +37862,23 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Methode",
+            "start": 130,
+            "end": 137
+          }
+        ],
+        "uk": [
+          {
+            "text": "метод",
+            "start": 108,
+            "end": 113
+          }
+        ]
+      }
     },
     {
       "de": "Methode",
@@ -37807,7 +37931,7 @@
       "de": "Methode",
       "uk": "метод",
       "proposition": "6.24",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "methode"
@@ -37819,13 +37943,29 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Methode",
+            "start": 4,
+            "end": 11
+          }
+        ],
+        "uk": [
+          {
+            "text": "Метод",
+            "start": 0,
+            "end": 5
+          }
+        ]
+      }
     },
     {
       "de": "Methode",
       "uk": "метод",
       "proposition": "6.53",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "methode",
@@ -37839,7 +37979,33 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "Methode",
+            "start": 13,
+            "end": 20
+          },
+          {
+            "text": "Methode",
+            "start": 353,
+            "end": 360
+          }
+        ],
+        "uk": [
+          {
+            "text": "метод",
+            "start": 11,
+            "end": 16
+          },
+          {
+            "text": "метод",
+            "start": 353,
+            "end": 358
+          }
+        ]
+      }
     },
     {
       "de": "Minimum-Gesetze",
@@ -37920,7 +38086,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "2.0121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglich",
@@ -37939,7 +38105,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "möglich",
+            "start": 248,
+            "end": 255
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливим",
+            "start": 231,
+            "end": 239
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38005,7 +38188,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "3.02",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglich",
@@ -38018,7 +38201,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "möglich",
+            "start": 90,
+            "end": 97
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливим",
+            "start": 89,
+            "end": 97
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38054,7 +38254,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "3.3421",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "mögliche",
@@ -38067,7 +38267,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "mögliche",
+            "start": 96,
+            "end": 104
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливим",
+            "start": 80,
+            "end": 88
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38118,7 +38335,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "4.45",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "mögliche"
@@ -38130,13 +38347,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "mögliche",
+            "start": 32,
+            "end": 40
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливих",
+            "start": 31,
+            "end": 39
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
       "uk": "можливий",
       "proposition": "4.46",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichen"
@@ -38149,7 +38383,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "möglichen",
+            "start": 10,
+            "end": 19
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливих",
+            "start": 6,
+            "end": 14
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38206,7 +38457,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "5.252",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglich",
@@ -38219,7 +38470,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "möglich",
+            "start": 131,
+            "end": 138
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливе",
+            "start": 9,
+            "end": 16
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38272,7 +38540,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "5.525",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglich",
@@ -38285,7 +38553,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "möglich",
+            "start": 86,
+            "end": 93
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливим",
+            "start": 85,
+            "end": 93
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "möglich",
@@ -38306,7 +38591,7 @@
       "de": "möglich",
       "uk": "можливий",
       "proposition": "5.555",
-      "status": "candidate_only",
+      "status": "morphology_screened",
       "candidates": {
         "de": [
           "möglich",
@@ -38318,7 +38603,29 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "proposedSelection": {
+        "de": [
+          {
+            "text": "möglich",
+            "start": 255,
+            "end": 262
+          },
+          {
+            "text": "möglich",
+            "start": 390,
+            "end": 397
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливо",
+            "start": 232,
+            "end": 239
+          }
+        ]
+      },
+      "contextNote": "Second German occurrence rendered as дає мені змогу; additional Ukrainian span needs review."
     },
     {
       "de": "möglich",
@@ -38444,7 +38751,7 @@
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "2.0121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38463,13 +38770,60 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeit",
+            "start": 290,
+            "end": 301
+          },
+          {
+            "text": "Möglichkeiten",
+            "start": 311,
+            "end": 324
+          },
+          {
+            "text": "Möglichkeit",
+            "start": 520,
+            "end": 531
+          },
+          {
+            "text": "Möglichkeit",
+            "start": 677,
+            "end": 688
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливість",
+            "start": 267,
+            "end": 277
+          },
+          {
+            "text": "можливості",
+            "start": 285,
+            "end": 295
+          },
+          {
+            "text": "можливістю",
+            "start": 453,
+            "end": 463
+          },
+          {
+            "text": "можливістю",
+            "start": 572,
+            "end": 582
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "2.0123",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38483,7 +38837,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeiten",
+            "start": 59,
+            "end": 72
+          },
+          {
+            "text": "Möglichkeit",
+            "start": 123,
+            "end": 134
+          },
+          {
+            "text": "Möglichkeit",
+            "start": 217,
+            "end": 228
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливості",
+            "start": 39,
+            "end": 49
+          },
+          {
+            "text": "можливість",
+            "start": 93,
+            "end": 103
+          },
+          {
+            "text": "можливість",
+            "start": 181,
+            "end": 191
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
@@ -38594,7 +38985,7 @@
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "3.02",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38607,7 +38998,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeit",
+            "start": 24,
+            "end": 35
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливість",
+            "start": 14,
+            "end": 24
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
@@ -38660,7 +39068,7 @@
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "3.3421",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38673,7 +39081,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeit",
+            "start": 244,
+            "end": 255
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливість",
+            "start": 196,
+            "end": 206
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
@@ -38769,7 +39194,7 @@
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "4.3",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeiten"
@@ -38781,13 +39206,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeiten",
+            "start": 59,
+            "end": 72
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливості",
+            "start": 52,
+            "end": 62
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "4.42",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeiten"
@@ -38799,13 +39241,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeiten",
+            "start": 191,
+            "end": 204
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливостей",
+            "start": 157,
+            "end": 168
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "5.252",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38818,7 +39277,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeit",
+            "start": 173,
+            "end": 184
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливості",
+            "start": 148,
+            "end": 158
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
@@ -38854,7 +39330,7 @@
       "de": "Möglichkeit",
       "uk": "можливість",
       "proposition": "5.525",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "möglichkeit",
@@ -38867,7 +39343,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Möglichkeit",
+            "start": 123,
+            "end": 134
+          }
+        ],
+        "uk": [
+          {
+            "text": "можливість",
+            "start": 107,
+            "end": 117
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Möglichkeit",
@@ -41134,7 +41627,7 @@
       "de": "Philosoph",
       "uk": "філософ",
       "proposition": "4.003",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophen",
@@ -41147,13 +41640,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Philosophen",
+            "start": 265,
+            "end": 276
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософів",
+            "start": 230,
+            "end": 239
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Philosoph",
       "uk": "філософ",
       "proposition": "4.1121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophie",
@@ -41170,7 +41680,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Philosophen",
+            "start": 242,
+            "end": 253
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософи",
+            "start": 208,
+            "end": 216
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Philosoph",
@@ -41253,7 +41780,7 @@
       "de": "Philosophie",
       "uk": "філософія",
       "proposition": "4.112",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophie",
@@ -41274,13 +41801,60 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Philosophie",
+            "start": 14,
+            "end": 25
+          },
+          {
+            "text": "Philosophie",
+            "start": 70,
+            "end": 81
+          },
+          {
+            "text": "Philosophie",
+            "start": 204,
+            "end": 215
+          },
+          {
+            "text": "Philosophie",
+            "start": 291,
+            "end": 302
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософії",
+            "start": 5,
+            "end": 14
+          },
+          {
+            "text": "Філософія",
+            "start": 44,
+            "end": 53
+          },
+          {
+            "text": "філософії",
+            "start": 153,
+            "end": 162
+          },
+          {
+            "text": "Філософія",
+            "start": 224,
+            "end": 233
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Philosophie",
       "uk": "філософія",
       "proposition": "4.1121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophie",
@@ -41297,7 +41871,44 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Philosophie",
+            "start": 24,
+            "end": 35
+          },
+          {
+            "text": "Philosophie",
+            "start": 121,
+            "end": 132
+          },
+          {
+            "text": "Philosophie",
+            "start": 262,
+            "end": 273
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософією",
+            "start": 24,
+            "end": 34
+          },
+          {
+            "text": "філософія",
+            "start": 101,
+            "end": 110
+          },
+          {
+            "text": "філософії",
+            "start": 244,
+            "end": 253
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Philosophie",
@@ -41333,7 +41944,7 @@
       "de": "Philosophie",
       "uk": "філософія",
       "proposition": "5.641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophie",
@@ -41348,7 +41959,34 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Philosophie",
+            "start": 52,
+            "end": 63
+          },
+          {
+            "text": "Philosophie",
+            "start": 134,
+            "end": 145
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософії",
+            "start": 33,
+            "end": 42
+          },
+          {
+            "text": "філософії",
+            "start": 89,
+            "end": 98
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Philosophie",
@@ -41448,7 +42086,7 @@
       "de": "philosophisch",
       "uk": "філософський",
       "proposition": "4.003",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophische",
@@ -41461,13 +42099,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "philosophische",
+            "start": 42,
+            "end": 56
+          }
+        ],
+        "uk": [
+          {
+            "text": "філософські",
+            "start": 51,
+            "end": 62
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "philosophisch",
       "uk": "філософський",
       "proposition": "4.112",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophische",
@@ -41488,7 +42143,34 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "philosophisches",
+            "start": 127,
+            "end": 142
+          },
+          {
+            "text": "philosophische",
+            "start": 228,
+            "end": 242
+          }
+        ],
+        "uk": [
+          {
+            "text": "Філософська",
+            "start": 81,
+            "end": 92
+          },
+          {
+            "text": "філософські",
+            "start": 169,
+            "end": 180
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "philosophisch",
@@ -41509,7 +42191,7 @@
       "de": "philosophisch",
       "uk": "філософський",
       "proposition": "5.641",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "philosophische",
@@ -41524,7 +42206,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "philosophische",
+            "start": 196,
+            "end": 210
+          }
+        ],
+        "uk": [
+          {
+            "text": "Філософське",
+            "start": 139,
+            "end": 150
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "philosophischer Satz",
@@ -41798,7 +42497,7 @@
       "de": "Psychologie",
       "uk": "психологія",
       "proposition": "4.1121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "psychologie",
@@ -41813,7 +42512,34 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Psychologie",
+            "start": 4,
+            "end": 15
+          },
+          {
+            "text": "Psychologie",
+            "start": 137,
+            "end": 148
+          }
+        ],
+        "uk": [
+          {
+            "text": "Психологія",
+            "start": 0,
+            "end": 10
+          },
+          {
+            "text": "психології",
+            "start": 111,
+            "end": 121
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Psychologie",
@@ -41881,7 +42607,7 @@
       "de": "psychologisch",
       "uk": "психологічний",
       "proposition": "4.1121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "psychologische",
@@ -41896,7 +42622,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "psychologische",
+            "start": 363,
+            "end": 377
+          }
+        ],
+        "uk": [
+          {
+            "text": "психологічних",
+            "start": 315,
+            "end": 328
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "psychologisch",
@@ -41932,7 +42675,7 @@
       "de": "Raum",
       "uk": "простір",
       "proposition": "2.0121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "raumes"
@@ -41945,7 +42688,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Raumes",
+            "start": 412,
+            "end": 418
+          }
+        ],
+        "uk": [
+          {
+            "text": "простором",
+            "start": 369,
+            "end": 378
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Raum",
@@ -41970,7 +42730,7 @@
       "de": "Raum",
       "uk": "простір",
       "proposition": "2.0131",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "raume"
@@ -41984,7 +42744,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Raume",
+            "start": 45,
+            "end": 50
+          }
+        ],
+        "uk": [
+          {
+            "text": "просторі",
+            "start": 50,
+            "end": 58
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Raum",
@@ -42086,7 +42863,7 @@
       "de": "Raum",
       "uk": "простір",
       "proposition": "4.463",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "raum",
@@ -42102,7 +42879,44 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Raum",
+            "start": 287,
+            "end": 291
+          },
+          {
+            "text": "Raum",
+            "start": 398,
+            "end": 402
+          },
+          {
+            "text": "Raum",
+            "start": 451,
+            "end": 455
+          }
+        ],
+        "uk": [
+          {
+            "text": "простору",
+            "start": 236,
+            "end": 244
+          },
+          {
+            "text": "простір",
+            "start": 335,
+            "end": 342
+          },
+          {
+            "text": "простір",
+            "start": 380,
+            "end": 387
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Raum",
@@ -42174,7 +42988,7 @@
       "de": "räumlich",
       "uk": "просторовий",
       "proposition": "2.0121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "räumliche",
@@ -42187,13 +43001,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "räumliche",
+            "start": 360,
+            "end": 369
+          }
+        ],
+        "uk": [
+          {
+            "text": "просторові",
+            "start": 344,
+            "end": 354
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "räumlich",
       "uk": "просторовий",
       "proposition": "2.0131",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "räumliche",
@@ -42208,13 +43039,30 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "räumliche",
+            "start": 4,
+            "end": 13
+          }
+        ],
+        "uk": [
+          {
+            "text": "Просторовий",
+            "start": 0,
+            "end": 11
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "räumlich",
       "uk": "просторовий",
       "proposition": "2.171",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "räumliche",
@@ -42227,7 +43075,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "räumliche",
+            "start": 66,
+            "end": 75
+          }
+        ],
+        "uk": [
+          {
+            "text": "Просторовий",
+            "start": 64,
+            "end": 75
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "räumlich",
@@ -42280,7 +43145,7 @@
       "de": "räumlich",
       "uk": "просторовий",
       "proposition": "4.0412",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "räumlichen"
@@ -42292,13 +43157,30 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "räumlichen",
+            "start": 71,
+            "end": 81
+          }
+        ],
+        "uk": [
+          {
+            "text": "просторових",
+            "start": 64,
+            "end": 75
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Räumliche",
       "uk": "просторове",
       "proposition": "2.171",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "räumliche",
@@ -42311,7 +43193,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Räumliche",
+            "start": 87,
+            "end": 96
+          }
+        ],
+        "uk": [
+          {
+            "text": "просторове",
+            "start": 88,
+            "end": 98
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Raumpunkt",
@@ -42332,7 +43231,7 @@
       "de": "Realität",
       "uk": "реальність",
       "proposition": "5.5561",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "realität",
@@ -42344,13 +43243,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Realität",
+            "start": 15,
+            "end": 23
+          },
+          {
+            "text": "Realität",
+            "start": 195,
+            "end": 203
+          }
+        ],
+        "uk": [
+          {
+            "text": "реальність",
+            "start": 10,
+            "end": 20
+          },
+          {
+            "text": "реальності",
+            "start": 151,
+            "end": 161
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Realität",
       "uk": "реальність",
       "proposition": "5.64",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "realität",
@@ -42362,7 +43288,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Realität",
+            "start": 205,
+            "end": 213
+          }
+        ],
+        "uk": [
+          {
+            "text": "реальність",
+            "start": 168,
+            "end": 178
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "rechtfertigen",
