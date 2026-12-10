@@ -6181,7 +6181,7 @@
       "de": "aussagen",
       "uk": "висловлювати",
       "proposition": "6.124",
-      "status": "context_verified",
+      "status": "candidate_only",
       "candidates": {
         "de": [
           "sagt die Natur der naturnotwendigen Zeichen selbst aus"
@@ -6192,29 +6192,7 @@
       },
       "flags": [
         "long_span"
-      ],
-      "selection": {
-        "de": [
-          {
-            "text": "sagt",
-            "start": 666,
-            "end": 670
-          },
-          {
-            "text": "aus",
-            "start": 717,
-            "end": 720
-          }
-        ],
-        "uk": [
-          {
-            "text": "висловлює",
-            "start": 608,
-            "end": 617
-          }
-        ],
-        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      ]
     },
     {
       "de": "aussagen",
@@ -6254,11 +6232,6 @@
       "selection": {
         "de": [
           {
-            "text": "aus",
-            "start": 130,
-            "end": 133
-          },
-          {
             "text": "sagt",
             "start": 275,
             "end": 279
@@ -6272,6 +6245,11 @@
             "text": "sagt",
             "start": 488,
             "end": 492
+          },
+          {
+            "text": "aus",
+            "start": 517,
+            "end": 520
           }
         ],
         "uk": [
@@ -6292,7 +6270,8 @@
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      },
+      "contextNote": "Two explicit aussagen constructions; third Ukrainian висловлює renders elliptical wohl aber, with no repeated German verb."
     },
     {
       "de": "aussprechen",
