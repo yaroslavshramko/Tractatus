@@ -20,7 +20,7 @@
     const terms = ukrainianTerms(item);
     return terms.map((entry, index) => {
       const occurrences = Array.isArray(entry.occurrences) ? entry.occurrences : [];
-      return `<button type="button" class="glossary-uk-term" data-occurrences="${escapeHtml(JSON.stringify(occurrences))}">${escapeHtml(entry.term)}${index < terms.length - 1 ? ',' : ''}</button>${index < terms.length - 1 ? ' ' : ''}`;
+      return `<button type="button" class="glossary-uk-term" data-de="${escapeHtml(item.de)}" data-uk="${escapeHtml(entry.term)}" data-occurrences="${escapeHtml(JSON.stringify(occurrences))}">${escapeHtml(entry.term)}${index < terms.length - 1 ? ',' : ''}</button>${index < terms.length - 1 ? ' ' : ''}`;
     }).join('');
   };
 
@@ -38,13 +38,13 @@
   };
 
   // Navigate to a proposition from any glossary entry.
-  const openProposition = async (number, fromHistory = false, sourceRow = null) => {
+  const openProposition = async (number, fromHistory = false, sourceRow = null, context = null) => {
     await window.tractatusReady;
     const tree = document.getElementById('tractatus-tree');
     const proposition = [...(tree?.querySelectorAll('.proposition') || [])]
       .find(element => element.dataset.number === number);
     if (!proposition) return;
-    const destination = { section: 'tractatus', number };
+    const destination = { section: 'tractatus', number, context };
     if (!fromHistory) {
       const source = {
         section: 'glossary',
@@ -59,6 +59,7 @@
       return;
     }
     showSection('tractatus');
+    window.glossaryHighlight?.apply(proposition, context);
     history.replaceState({ glossaryNavigation: destination }, '', '#tractatus');
     let parent = proposition.parentElement?.closest('.proposition');
     while (parent) {
@@ -76,7 +77,7 @@
     const state = event.state?.glossaryNavigation;
     if (!state || location.hash !== '#' + state.section) return;
     if (state.section === 'tractatus') {
-      openProposition(state.number, true);
+      openProposition(state.number, true, null, state.context);
       return;
     }
     if (state.section !== 'glossary') return;
@@ -102,7 +103,7 @@
   body.addEventListener('click', (event) => {
     const link = event.target.closest('[data-glossary-proposition]');
     if (link) {
-      openProposition(link.dataset.glossaryProposition, false, link.closest('tr'));
+      openProposition(link.dataset.glossaryProposition, false, link.closest('tr'), {de:link.dataset.de, uk:link.dataset.uk});
       return;
     }
     const term = event.target.closest('.glossary-uk-term');
@@ -119,7 +120,7 @@
 
     panel.dataset.activeTerm = term.textContent;
     panel.innerHTML = occurrences.length
-      ? occurrences.map(number => `<button type="button" class="glossary-uk-term glossary-occurrence" data-glossary-proposition="${escapeHtml(number)}">${escapeHtml(number)}</button>`).join(' · ')
+      ? occurrences.map(number => `<button type="button" class="glossary-uk-term glossary-occurrence" data-glossary-proposition="${escapeHtml(number)}" data-de="${escapeHtml(term.dataset.de)}" data-uk="${escapeHtml(term.dataset.uk)}">${escapeHtml(number)}</button>`).join(' · ')
       : '<span class="glossary-no-occurrences">Положення ще не вказані.</span>';
     panel.hidden = false;
   });
