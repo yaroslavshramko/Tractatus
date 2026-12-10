@@ -46,5 +46,9 @@ for (const e of audit.entries) {
 }
 if (expected.size) throw Error(`Missing glossary records: ${expected.size}`);
 const output = { schemaVersion: 2, auditBlob: blob(read('glossary-highlight-audit.json')), links: audit.entries.length, ranges: rangeCount, propositions };
-fs.writeFileSync(path.join(root, 'data/glossary-highlights.json'), JSON.stringify(output)+'\n');
+// Keep the old endpoint available for tabs already running the earlier full-index script.
+const serialized = JSON.stringify(output)+'\n';
+for (const filename of ['glossary-highlights-v2.json', 'glossary-highlights.json']) {
+  fs.writeFileSync(path.join(root, 'data', filename), serialized);
+}
 console.log(`${output.links} links, ${output.ranges} exact ranges, ${Object.keys(propositions).length} propositions`);

@@ -3,7 +3,7 @@
   const name = 'glossary-term-match';
   let generation = 0;
   let indexPromise;
-  const loadIndex = () => indexPromise ??= fetch('data/glossary-highlights.json?v=20261210-compatible', {cache:'no-store'})
+  const loadIndex = () => indexPromise ??= fetch('data/glossary-highlights-v2.json', {cache:'no-store'})
     .then(response => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
@@ -79,7 +79,8 @@
     clear();
     const current = generation;
     if (!context?.de || !context?.uk || !proposition) return;
-    const index = await loadIndex();
+    // Retry once if the initial preload failed; do not abandon the first click.
+    const index = await loadIndex() || await loadIndex();
     if (current !== generation || !index || !document.getElementById('tractatus')?.classList.contains('active-section')) return;
     const number = proposition.dataset.number;
     const data = index[number];
@@ -120,4 +121,6 @@
     if (!section.classList.contains('active-section')) clear();
   }).observe(section, {attributes:true, attributeFilter:['class']});
   window.glossaryHighlight = {apply, clear};
+  // Begin loading as soon as the page opens, as in the original working test.
+  loadIndex();
 })();
