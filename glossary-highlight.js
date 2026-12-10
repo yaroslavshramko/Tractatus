@@ -3,7 +3,7 @@
   const name = 'glossary-term-match';
   let generation = 0;
   let indexPromise;
-  const loadIndex = () => indexPromise ??= fetch('data/glossary-highlights.json?v=20261210-reviewed', {cache:'no-store'})
+  const loadIndex = () => indexPromise ??= fetch('data/glossary-highlights.json?v=20261210-compatible', {cache:'no-store'})
     .then(response => {
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       return response.json();
@@ -16,8 +16,13 @@
 
   function clear() {
     generation++;
-    if (window.CSS?.highlights) CSS.highlights.delete(name);
-    root?.querySelectorAll('span.glossary-term-match').forEach(span => span.replaceWith(...span.childNodes));
+    // Restore the original text nodes without disturbing inline markup or controls.
+    const parents = new Set();
+    root?.querySelectorAll('span.glossary-term-match').forEach(span => {
+      parents.add(span.parentNode);
+      span.replaceWith(...span.childNodes);
+    });
+    parents.forEach(parent => parent.normalize());
   }
 
   // Reconstruct the audited plain text, retaining a mapping to the rendered text nodes.
@@ -95,21 +100,17 @@
         else console.warn(`Glossary highlight: text changed or could not be mapped (${number}, ${lang}, ${i ? 'parallel' : 'single'}).`);
       });
     }
-    if (window.CSS?.highlights && typeof Highlight === 'function') {
-      CSS.highlights.set(name, new Highlight(...ranges.map(({node,start,end}) => {
-        const range = document.createRange(); range.setStart(node,start); range.setEnd(node,end); return range;
-      })));
-    } else {
-      // Older browsers: mark only text fragments without replacing existing elements.
-      // Process right to left within each text node, preserving node offsets.
-      for (const {node,start,end} of ranges.reverse()) {
-        node.splitText(end);
-        const selected = node.splitText(start);
-        const span = document.createElement('span');
-        span.className = name;
-        selected.replaceWith(span);
-        span.append(selected);
-      }
+    // Use ordinary DOM spans in every browser, including Safari. Do not rely on
+    // CSS Custom Highlight support or rendering of ranges in hidden reading modes.
+    // Process right to left within each text node, preserving audited offsets.
+    for (const {node,start,end} of ranges.reverse()) {
+      node.splitText(end);
+      const selected = node.splitText(start);
+      const span = document.createElement('span');
+      span.className = name;
+      span.style.color = '#B22222';
+      selected.replaceWith(span);
+      span.append(selected);
     }
   }
   document.querySelectorAll('.nav-link, .site-title').forEach(link => link.addEventListener('click', clear));
