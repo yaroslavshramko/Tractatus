@@ -242,7 +242,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.17",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden",
@@ -263,6 +263,23 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 108,
+            "end": 116
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 111,
+            "end": 122
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -292,7 +309,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.172",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbilden",
@@ -313,6 +330,23 @@
         "uk": [
           "відображати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbilden",
+            "start": 51,
+            "end": 59
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображати",
+            "start": 47,
+            "end": 58
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -365,7 +399,7 @@
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "2.201",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "Bild bildet die Wirklichkeit ab"
@@ -382,13 +416,35 @@
         "uk": [
           "відображає"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "bildet",
+            "start": 9,
+            "end": 15
+          },
+          {
+            "text": "ab",
+            "start": 33,
+            "end": 35
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображає",
+            "start": 6,
+            "end": 16
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "abbilden",
       "uk": "відображати",
       "proposition": "4.016",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildet",
@@ -409,6 +465,23 @@
         "uk": [
           "відображає"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "abbildet",
+            "start": 117,
+            "end": 125
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображає",
+            "start": 65,
+            "end": 75
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -532,7 +605,7 @@
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.17",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung",
@@ -553,13 +626,30 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 147,
+            "end": 156
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 138,
+            "end": 150
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "2.172",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung",
@@ -580,6 +670,23 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 15,
+            "end": 24
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 11,
+            "end": 23
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -678,7 +785,7 @@
       "de": "Abbildung",
       "uk": "відображення",
       "proposition": "4.016",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "abbildung",
@@ -699,6 +806,23 @@
         "uk": [
           "відображення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Abbildung",
+            "start": 194,
+            "end": 203
+          }
+        ],
+        "uk": [
+          {
+            "text": "відображення",
+            "start": 153,
+            "end": 165
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -2417,7 +2541,7 @@
       "de": "Argument",
       "uk": "аргумент",
       "proposition": "5.5351",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "argument",
@@ -2451,13 +2575,60 @@
           "аргументів"
         ]
       },
-      "contextNote": "Exclude Argumentstellen and аргументні місця."
+      "contextNote": "Exclude Argumentstellen and аргументні місця.",
+      "selection": {
+        "de": [
+          {
+            "text": "Argumente",
+            "start": 503,
+            "end": 512
+          },
+          {
+            "text": "Argument",
+            "start": 588,
+            "end": 596
+          },
+          {
+            "text": "Argumenten",
+            "start": 692,
+            "end": 702
+          },
+          {
+            "text": "Argumenten",
+            "start": 783,
+            "end": 793
+          }
+        ],
+        "uk": [
+          {
+            "text": "аргументи",
+            "start": 434,
+            "end": 443
+          },
+          {
+            "text": "аргументу",
+            "start": 523,
+            "end": 532
+          },
+          {
+            "text": "аргументів",
+            "start": 611,
+            "end": 621
+          },
+          {
+            "text": "аргументів",
+            "start": 678,
+            "end": 688
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Argument",
       "uk": "аргумент",
       "proposition": "6.1203",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "argumentes"
@@ -2479,7 +2650,24 @@
           "аргументів"
         ]
       },
-      "contextNote": "Exclude істиннісних аргументів; select аргументу only."
+      "contextNote": "Exclude істиннісних аргументів; select аргументу only.",
+      "selection": {
+        "de": [
+          {
+            "text": "Argumentes",
+            "start": 953,
+            "end": 963
+          }
+        ],
+        "uk": [
+          {
+            "text": "аргументу",
+            "start": 899,
+            "end": 908
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Argumentstelle",
@@ -2531,7 +2719,7 @@
       "de": "Argumentstelle",
       "uk": "аргументне місце",
       "proposition": "5.5351",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "argumentstellen",
@@ -2555,6 +2743,23 @@
         "uk": [
           "аргументні місця"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Argumentstellen",
+            "start": 367,
+            "end": 382
+          }
+        ],
+        "uk": [
+          {
+            "text": "аргументні місця",
+            "start": 322,
+            "end": 338
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -4954,7 +5159,7 @@
       "de": "bedeuten",
       "uk": "означати",
       "proposition": "3.203",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutet",
@@ -4975,6 +5180,23 @@
         "uk": [
           "означає"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "bedeutet",
+            "start": 9,
+            "end": 17
+          }
+        ],
+        "uk": [
+          {
+            "text": "означає",
+            "start": 5,
+            "end": 12
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5048,7 +5270,7 @@
       "de": "bedeuten",
       "uk": "означати",
       "proposition": "4.243",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeuten",
@@ -5069,6 +5291,23 @@
         "uk": [
           "означають"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "bedeuten",
+            "start": 226,
+            "end": 234
+          }
+        ],
+        "uk": [
+          {
+            "text": "означають",
+            "start": 170,
+            "end": 179
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5217,7 +5456,7 @@
       "de": "bedeuten",
       "uk": "означати",
       "proposition": "6.2322",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeuten",
@@ -5241,6 +5480,23 @@
         "uk": [
           "означають"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "bedeuten",
+            "start": 242,
+            "end": 250
+          }
+        ],
+        "uk": [
+          {
+            "text": "означають",
+            "start": 209,
+            "end": 218
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5270,7 +5526,7 @@
       "de": "Bedeutung",
       "uk": "предметне значення",
       "proposition": "3.203",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutung",
@@ -5291,6 +5547,23 @@
         "uk": [
           "предметним значенням"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Bedeutung",
+            "start": 59,
+            "end": 68
+          }
+        ],
+        "uk": [
+          {
+            "text": "предметним значенням",
+            "start": 37,
+            "end": 57
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5462,7 +5735,7 @@
       "de": "Bedeutung",
       "uk": "предметне значення",
       "proposition": "3.328",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutung",
@@ -5489,7 +5762,34 @@
           "предметного значення"
         ]
       },
-      "contextNote": "Exclude first Ukrainian phrase (part of bedeutungslos); select second and third occurrences."
+      "contextNote": "Exclude first Ukrainian phrase (part of bedeutungslos); select second and third occurrences.",
+      "selection": {
+        "de": [
+          {
+            "text": "Bedeutung",
+            "start": 146,
+            "end": 155
+          },
+          {
+            "text": "Bedeutung",
+            "start": 174,
+            "end": 183
+          }
+        ],
+        "uk": [
+          {
+            "text": "предметне значення",
+            "start": 131,
+            "end": 149
+          },
+          {
+            "text": "предметне значення",
+            "start": 164,
+            "end": 182
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Bedeutung",
@@ -5660,7 +5960,7 @@
       "de": "Bedeutung",
       "uk": "предметне значення",
       "proposition": "4.243",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutung",
@@ -5681,6 +5981,23 @@
         "uk": [
           "предметне значення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Bedeutung",
+            "start": 256,
+            "end": 265
+          }
+        ],
+        "uk": [
+          {
+            "text": "предметне значення",
+            "start": 226,
+            "end": 244
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5806,7 +6123,7 @@
       "de": "Bedeutung",
       "uk": "предметне значення",
       "proposition": "5.461",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutung",
@@ -5826,6 +6143,23 @@
         "uk": [
           "предметне значення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Bedeutung",
+            "start": 384,
+            "end": 393
+          }
+        ],
+        "uk": [
+          {
+            "text": "предметне значення",
+            "start": 328,
+            "end": 346
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -5978,7 +6312,7 @@
       "de": "Bedeutung",
       "uk": "предметне значення",
       "proposition": "6.2322",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bedeutung",
@@ -6011,6 +6345,53 @@
           "предметні значення",
           "предметних значень"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Bedeutung",
+            "start": 18,
+            "end": 27
+          },
+          {
+            "text": "Bedeutung",
+            "start": 98,
+            "end": 107
+          },
+          {
+            "text": "Bedeutung",
+            "start": 143,
+            "end": 152
+          },
+          {
+            "text": "Bedeutung",
+            "start": 180,
+            "end": 189
+          }
+        ],
+        "uk": [
+          {
+            "text": "предметних значень",
+            "start": 11,
+            "end": 29
+          },
+          {
+            "text": "предметні значення",
+            "start": 106,
+            "end": 124
+          },
+          {
+            "text": "предметні значення",
+            "start": 144,
+            "end": 162
+          },
+          {
+            "text": "предметні значення",
+            "start": 178,
+            "end": 196
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -6317,7 +6698,7 @@
       "de": "Begriff",
       "uk": "поняття",
       "proposition": "4.1272",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriffe",
@@ -6341,13 +6722,30 @@
         "uk": [
           "поняття"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriffe",
+            "start": 764,
+            "end": 772
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняття",
+            "start": 661,
+            "end": 668
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Begriff",
       "uk": "поняття",
       "proposition": "4.12721",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriff",
@@ -6386,13 +6784,70 @@
           "поняття",
           "поняття"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriff",
+            "start": 12,
+            "end": 19
+          },
+          {
+            "text": "Begriffes",
+            "start": 131,
+            "end": 140
+          },
+          {
+            "text": "Begriff",
+            "start": 158,
+            "end": 165
+          },
+          {
+            "text": "Begriff",
+            "start": 232,
+            "end": 239
+          },
+          {
+            "text": "Begriff",
+            "start": 336,
+            "end": 343
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняття",
+            "start": 10,
+            "end": 17
+          },
+          {
+            "text": "поняття",
+            "start": 135,
+            "end": 142
+          },
+          {
+            "text": "поняття",
+            "start": 161,
+            "end": 168
+          },
+          {
+            "text": "поняття",
+            "start": 224,
+            "end": 231
+          },
+          {
+            "text": "поняття",
+            "start": 274,
+            "end": 281
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Begriff",
       "uk": "поняття",
       "proposition": "4.1273",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriff",
@@ -6417,6 +6872,33 @@
           "поняття",
           "поняттям"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriff",
+            "start": 323,
+            "end": 330
+          },
+          {
+            "text": "Begriff",
+            "start": 375,
+            "end": 382
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняття",
+            "start": 257,
+            "end": 264
+          },
+          {
+            "text": "поняттям",
+            "start": 308,
+            "end": 316
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -6519,7 +7001,7 @@
       "de": "Begriff",
       "uk": "поняття",
       "proposition": "6.022",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriff"
@@ -6543,7 +7025,24 @@
           "поняття"
         ]
       },
-      "contextNote": "Select third Ukrainian поняття only; exclude first two corresponding to Zahlbegriff."
+      "contextNote": "Select third Ukrainian поняття only; exclude first two corresponding to Zahlbegriff.",
+      "selection": {
+        "de": [
+          {
+            "text": "Begriff",
+            "start": 147,
+            "end": 154
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняття",
+            "start": 111,
+            "end": 118
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Begriffsschrift",
@@ -6572,7 +7071,7 @@
       "de": "Begriffsschrift",
       "uk": "поняттєпис",
       "proposition": "4.1272",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriffsschrift",
@@ -6598,13 +7097,40 @@
           "поняттєписі",
           "поняттєписі"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriffsschrift",
+            "start": 180,
+            "end": 195
+          },
+          {
+            "text": "Begriffsschrift",
+            "start": 791,
+            "end": 806
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняттєписі",
+            "start": 140,
+            "end": 151
+          },
+          {
+            "text": "поняттєписі",
+            "start": 689,
+            "end": 700
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Begriffsschrift",
       "uk": "поняттєпис",
       "proposition": "4.1273",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriffsschrift"
@@ -6626,13 +7152,30 @@
         "uk": [
           "поняттєписі"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriffsschrift",
+            "start": 69,
+            "end": 84
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняттєписі",
+            "start": 26,
+            "end": 37
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Begriffsschrift",
       "uk": "поняттєпис",
       "proposition": "4.431",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriffsschrift"
@@ -6652,6 +7195,23 @@
         "uk": [
           "поняттєпису"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriffsschrift",
+            "start": 280,
+            "end": 295
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняттєпису",
+            "start": 234,
+            "end": 245
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -6704,7 +7264,7 @@
       "de": "Begriffswort",
       "uk": "поняттєве слово",
       "proposition": "4.1272",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "begriffswort",
@@ -6725,6 +7285,23 @@
         "uk": [
           "поняттєве слово"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Begriffswort",
+            "start": 360,
+            "end": 372
+          }
+        ],
+        "uk": [
+          {
+            "text": "поняттєве слово",
+            "start": 309,
+            "end": 324
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7087,7 +7664,7 @@
       "de": "beschreiben",
       "uk": "описувати",
       "proposition": "4.023",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibt",
@@ -7111,6 +7688,38 @@
           "описує",
           "описує"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "beschrieben",
+            "start": 105,
+            "end": 116
+          },
+          {
+            "text": "beschreibt",
+            "start": 255,
+            "end": 265
+          }
+        ],
+        "uk": [
+          {
+            "text": "описана",
+            "start": 108,
+            "end": 115
+          },
+          {
+            "text": "описує",
+            "start": 157,
+            "end": 163
+          },
+          {
+            "text": "описує",
+            "start": 218,
+            "end": 224
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7184,7 +7793,7 @@
       "de": "beschreiben",
       "uk": "описувати",
       "proposition": "4.5",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung",
@@ -7206,7 +7815,24 @@
           "описувати"
         ]
       },
-      "contextNote": "German described form beschrieben; select описувати."
+      "contextNote": "German described form beschrieben; select описувати.",
+      "selection": {
+        "de": [
+          {
+            "text": "beschrieben",
+            "start": 482,
+            "end": 493
+          }
+        ],
+        "uk": [
+          {
+            "text": "описувати",
+            "start": 384,
+            "end": 393
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "beschreiben",
@@ -7281,7 +7907,7 @@
       "de": "beschreiben",
       "uk": "описувати",
       "proposition": "6.341",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreiben",
@@ -7304,6 +7930,23 @@
           "beschreiben"
         ],
         "uk": []
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "beschreiben",
+            "start": 822,
+            "end": 833
+          }
+        ],
+        "uk": [
+          {
+            "text": "описати",
+            "start": 634,
+            "end": 641
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7372,7 +8015,7 @@
       "de": "beschreiben",
       "uk": "описувати",
       "proposition": "6.3611",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreiben",
@@ -7393,6 +8036,23 @@
         "uk": [
           "описати"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "beschreiben",
+            "start": 594,
+            "end": 605
+          }
+        ],
+        "uk": [
+          {
+            "text": "описати",
+            "start": 501,
+            "end": 508
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7449,7 +8109,7 @@
       "de": "Beschreibung",
       "uk": "опис",
       "proposition": "3.24",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung"
@@ -7470,6 +8130,28 @@
           "опис",
           "опис"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beschreibung",
+            "start": 148,
+            "end": 160
+          }
+        ],
+        "uk": [
+          {
+            "text": "опис",
+            "start": 156,
+            "end": 160
+          },
+          {
+            "text": "опис",
+            "start": 168,
+            "end": 172
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7530,7 +8212,7 @@
       "de": "Beschreibung",
       "uk": "опис",
       "proposition": "4.023",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung",
@@ -7558,13 +8240,40 @@
           "опис",
           "описом"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beschreibung",
+            "start": 143,
+            "end": 155
+          },
+          {
+            "text": "Beschreibung",
+            "start": 186,
+            "end": 198
+          }
+        ],
+        "uk": [
+          {
+            "text": "описом",
+            "start": 128,
+            "end": 134
+          },
+          {
+            "text": "опис",
+            "start": 152,
+            "end": 156
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Beschreibung",
       "uk": "опис",
       "proposition": "4.5",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung",
@@ -7595,6 +8304,53 @@
           "опис",
           "описі"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beschreibung",
+            "start": 85,
+            "end": 97
+          },
+          {
+            "text": "Beschreibung",
+            "start": 207,
+            "end": 219
+          },
+          {
+            "text": "Beschreibung",
+            "start": 286,
+            "end": 298
+          },
+          {
+            "text": "Beschreibung",
+            "start": 421,
+            "end": 433
+          }
+        ],
+        "uk": [
+          {
+            "text": "опис",
+            "start": 75,
+            "end": 79
+          },
+          {
+            "text": "опис",
+            "start": 194,
+            "end": 198
+          },
+          {
+            "text": "опис",
+            "start": 244,
+            "end": 248
+          },
+          {
+            "text": "описі",
+            "start": 340,
+            "end": 345
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -7754,7 +8510,7 @@
       "de": "Beschreibung",
       "uk": "опис",
       "proposition": "6.341",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung",
@@ -7792,13 +8548,50 @@
           "опису",
           "опису"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beschreibung",
+            "start": 246,
+            "end": 258
+          },
+          {
+            "text": "Beschreibung",
+            "start": 456,
+            "end": 468
+          },
+          {
+            "text": "Beschreibung",
+            "start": 680,
+            "end": 692
+          }
+        ],
+        "uk": [
+          {
+            "text": "опису",
+            "start": 249,
+            "end": 254
+          },
+          {
+            "text": "опис",
+            "start": 392,
+            "end": 396
+          },
+          {
+            "text": "опис",
+            "start": 557,
+            "end": 561
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "Beschreibung",
       "uk": "опис",
       "proposition": "6.3611",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beschreibung",
@@ -7819,6 +8612,23 @@
         "uk": [
           "опис"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beschreibung",
+            "start": 181,
+            "end": 193
+          }
+        ],
+        "uk": [
+          {
+            "text": "опис",
+            "start": 138,
+            "end": 142
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -9409,7 +10219,7 @@
       "de": "Beweis",
       "uk": "доведення",
       "proposition": "6.126",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beweis",
@@ -9439,6 +10249,43 @@
           "доведення",
           "доведення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beweis",
+            "start": 308,
+            "end": 314
+          },
+          {
+            "text": "Beweis",
+            "start": 716,
+            "end": 722
+          },
+          {
+            "text": "Beweis",
+            "start": 740,
+            "end": 746
+          }
+        ],
+        "uk": [
+          {
+            "text": "Доведення",
+            "start": 256,
+            "end": 265
+          },
+          {
+            "text": "доведення",
+            "start": 631,
+            "end": 640
+          },
+          {
+            "text": "доведення",
+            "start": 653,
+            "end": 662
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -9468,7 +10315,7 @@
       "de": "Beweis",
       "uk": "доведення",
       "proposition": "6.1263",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beweis",
@@ -9494,6 +10341,33 @@
           "доведення",
           "доведення"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "Beweis",
+            "start": 176,
+            "end": 182
+          },
+          {
+            "text": "Beweis",
+            "start": 215,
+            "end": 221
+          }
+        ],
+        "uk": [
+          {
+            "text": "доведення",
+            "start": 146,
+            "end": 155
+          },
+          {
+            "text": "доведення",
+            "start": 178,
+            "end": 187
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
@@ -9596,7 +10470,7 @@
       "de": "beweisen",
       "uk": "доводити",
       "proposition": "6.126",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beweisen",
@@ -9619,13 +10493,30 @@
         "uk": [
           "доводимо"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "beweisen",
+            "start": 163,
+            "end": 171
+          }
+        ],
+        "uk": [
+          {
+            "text": "доводимо",
+            "start": 111,
+            "end": 119
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
       "de": "beweisen",
       "uk": "доводити",
       "proposition": "6.1263",
-      "status": "morphology_screened",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "beweisen",
@@ -9648,6 +10539,23 @@
         "uk": [
           "довести"
         ]
+      },
+      "selection": {
+        "de": [
+          {
+            "text": "beweisen",
+            "start": 82,
+            "end": 90
+          }
+        ],
+        "uk": [
+          {
+            "text": "довести",
+            "start": 49,
+            "end": 56
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
       }
     },
     {
