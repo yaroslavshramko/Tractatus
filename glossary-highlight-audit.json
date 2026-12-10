@@ -3362,7 +3362,7 @@
       "de": "Ausdruck",
       "uk": "вираження",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3377,7 +3377,34 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 789,
+            "end": 797
+          },
+          {
+            "text": "Ausdruck",
+            "start": 1004,
+            "end": 1012
+          }
+        ],
+        "uk": [
+          {
+            "text": "Вираження",
+            "start": 634,
+            "end": 643
+          },
+          {
+            "text": "Вираження",
+            "start": 821,
+            "end": 830
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3398,7 +3425,7 @@
       "de": "Ausdruck",
       "uk": "вираження",
       "proposition": "4.431",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3411,7 +3438,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 174,
+            "end": 182
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираженням",
+            "start": 129,
+            "end": 139
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3447,7 +3491,7 @@
       "de": "Ausdruck",
       "uk": "вираження",
       "proposition": "5.503",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3460,7 +3504,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 172,
+            "end": 180
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираження",
+            "start": 187,
+            "end": 196
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3626,7 +3687,7 @@
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3641,13 +3702,30 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 135,
+            "end": 143
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираз",
+            "start": 127,
+            "end": 132
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "4.1272",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücke"
@@ -3658,13 +3736,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdrücke",
+            "start": 907,
+            "end": 916
+          }
+        ],
+        "uk": [
+          {
+            "text": "вирази",
+            "start": 773,
+            "end": 779
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "4.1273",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3681,7 +3776,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 126,
+            "end": 134
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираз",
+            "start": 103,
+            "end": 108
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3717,7 +3829,7 @@
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "4.431",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3730,7 +3842,24 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 4,
+            "end": 12
+          }
+        ],
+        "uk": [
+          {
+            "text": "Вираз",
+            "start": 0,
+            "end": 5
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3751,7 +3880,7 @@
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "5.525",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck"
@@ -3762,13 +3891,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 236,
+            "end": 244
+          }
+        ],
+        "uk": [
+          {
+            "text": "вираз",
+            "start": 182,
+            "end": 187
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "5.526",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck",
@@ -3781,7 +3927,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 260,
+            "end": 268
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразу",
+            "start": 221,
+            "end": 227
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
@@ -3870,7 +4033,7 @@
       "de": "Ausdruck",
       "uk": "вираз",
       "proposition": "6.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücke",
@@ -3883,13 +4046,40 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdrücke",
+            "start": 145,
+            "end": 154
+          },
+          {
+            "text": "Ausdrücke",
+            "start": 277,
+            "end": 286
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразів",
+            "start": 141,
+            "end": 148
+          },
+          {
+            "text": "вирази",
+            "start": 254,
+            "end": 260
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdruck",
       "uk": "виражати",
       "proposition": "5.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck"
@@ -3900,13 +4090,31 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 165,
+            "end": 173
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає",
+            "start": 104,
+            "end": 111
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Noun occurs in idiom zum Ausdruck bringen; Ukrainian is a verb."
     },
     {
       "de": "Ausdruck",
       "uk": "виражати",
       "proposition": "5.242",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdruck"
@@ -3919,7 +4127,25 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdruck",
+            "start": 193,
+            "end": 201
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражають",
+            "start": 143,
+            "end": 152
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      },
+      "contextNote": "Noun occurs in idiom zum Ausdruck bringen; Ukrainian is a verb."
     },
     {
       "de": "ausdrücken (sich)",
@@ -3970,7 +4196,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "3.1431",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt dann den Sinn des Satzes aus"
@@ -3981,7 +4207,29 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 217,
+            "end": 223
+          },
+          {
+            "text": "aus",
+            "start": 249,
+            "end": 252
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає",
+            "start": 211,
+            "end": 218
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4017,7 +4265,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "3.251",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt auf bestimmte, klar angebbare Weise aus",
@@ -4030,7 +4278,39 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 9,
+            "end": 15
+          },
+          {
+            "text": "aus",
+            "start": 52,
+            "end": 55
+          },
+          {
+            "text": "ausdrückt",
+            "start": 64,
+            "end": 73
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає",
+            "start": 46,
+            "end": 53
+          },
+          {
+            "text": "виражає",
+            "start": 66,
+            "end": 73
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4111,7 +4391,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.0411",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücken",
@@ -4123,13 +4403,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausdrücken",
+            "start": 45,
+            "end": 55
+          },
+          {
+            "text": "ausdrücken",
+            "start": 96,
+            "end": 106
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражаємо",
+            "start": 25,
+            "end": 34
+          },
+          {
+            "text": "виразити",
+            "start": 59,
+            "end": 67
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.121",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrückt",
@@ -4141,13 +4448,31 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "contextNote": "Active form only; reflexive first occurrence is distinct. Glossary grouping may need review.",
+      "selection": {
+        "de": [
+          {
+            "text": "ausdrücken",
+            "start": 201,
+            "end": 211
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразити",
+            "start": 179,
+            "end": 187
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt",
@@ -4160,13 +4485,30 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausgedrückt",
+            "start": 93,
+            "end": 104
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 56,
+            "end": 67
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.126",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt",
@@ -4183,13 +4525,40 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausgedrückt",
+            "start": 388,
+            "end": 399
+          },
+          {
+            "text": "ausgedrückt",
+            "start": 771,
+            "end": 782
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражене",
+            "start": 319,
+            "end": 327
+          },
+          {
+            "text": "виражаються",
+            "start": 610,
+            "end": 621
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.1272",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt",
@@ -4202,13 +4571,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausgedrückt",
+            "start": 222,
+            "end": 233
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 157,
+            "end": 168
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.1273",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücken",
@@ -4222,7 +4608,44 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausdrücken",
+            "start": 85,
+            "end": 95
+          },
+          {
+            "text": "ausdrücken",
+            "start": 302,
+            "end": 312
+          },
+          {
+            "text": "ausdrücken",
+            "start": 484,
+            "end": 494
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразити",
+            "start": 15,
+            "end": 23
+          },
+          {
+            "text": "виразити",
+            "start": 229,
+            "end": 237
+          },
+          {
+            "text": "виразити",
+            "start": 385,
+            "end": 393
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4258,7 +4681,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "4.431",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt die Wahrheitsbedingungen des Satzes aus"
@@ -4273,7 +4696,29 @@
         "count_mismatch",
         "shared_candidate",
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 108,
+            "end": 114
+          },
+          {
+            "text": "aus",
+            "start": 151,
+            "end": 154
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає",
+            "start": 84,
+            "end": 91
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4311,7 +4756,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "5.242",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt"
@@ -4324,7 +4769,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausgedrückt",
+            "start": 90,
+            "end": 101
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражене",
+            "start": 78,
+            "end": 86
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4345,7 +4807,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "5.503",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücken"
@@ -4356,13 +4818,30 @@
       },
       "flags": [
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausdrücken",
+            "start": 24,
+            "end": 34
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразити",
+            "start": 32,
+            "end": 40
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "5.5151",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrücken",
@@ -4374,13 +4853,40 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausdrücken",
+            "start": 156,
+            "end": 166
+          },
+          {
+            "text": "ausdrücken",
+            "start": 252,
+            "end": 262
+          }
+        ],
+        "uk": [
+          {
+            "text": "виразити",
+            "start": 109,
+            "end": 117
+          },
+          {
+            "text": "виражати",
+            "start": 240,
+            "end": 248
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "5.525",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt"
@@ -4393,13 +4899,30 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "ausgedrückt",
+            "start": 197,
+            "end": 208
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 147,
+            "end": 158
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "5.53",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drücke ich durch Gleichheit des Zeichens aus"
@@ -4410,7 +4933,29 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drücke",
+            "start": 28,
+            "end": 34
+          },
+          {
+            "text": "aus",
+            "start": 69,
+            "end": 72
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражаю",
+            "start": 20,
+            "end": 27
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4461,7 +5006,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "6.1203",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drücke ich durch Klammern aus"
@@ -4472,13 +5017,35 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drücke",
+            "start": 276,
+            "end": 282
+          },
+          {
+            "text": "aus",
+            "start": 302,
+            "end": 305
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражаю",
+            "start": 227,
+            "end": 234
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "6.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt nur dieses aus: Das heißt aber, in der Logik drücken nicht wir mit Hilfe der Zeichen aus"
@@ -4491,7 +5058,44 @@
       "flags": [
         "count_mismatch",
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 532,
+            "end": 538
+          },
+          {
+            "text": "aus",
+            "start": 550,
+            "end": 553
+          },
+          {
+            "text": "drücken",
+            "start": 584,
+            "end": 591
+          },
+          {
+            "text": "aus",
+            "start": 624,
+            "end": 627
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає",
+            "start": 501,
+            "end": 508
+          },
+          {
+            "text": "виражаємо",
+            "start": 564,
+            "end": 573
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4542,7 +5146,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражати",
       "proposition": "6.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drücken die Ersetzbarkeit zweier Ausdrücke aus",
@@ -4558,7 +5162,29 @@
         "count_mismatch",
         "shared_candidate",
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drücken",
+            "start": 112,
+            "end": 119
+          },
+          {
+            "text": "aus",
+            "start": 155,
+            "end": 158
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражають",
+            "start": 109,
+            "end": 118
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4594,7 +5220,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражатися",
       "proposition": "3.1",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt sich der Gedanke sinnlich wahrnehmbar aus"
@@ -4605,7 +5231,34 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 8,
+            "end": 14
+          },
+          {
+            "text": "sich",
+            "start": 15,
+            "end": 19
+          },
+          {
+            "text": "aus",
+            "start": 53,
+            "end": 56
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 16,
+            "end": 27
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
@@ -4628,7 +5281,7 @@
       "de": "ausdrücken (sich)",
       "uk": "виражатися",
       "proposition": "4.124",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausgedrückt",
@@ -4641,13 +5294,40 @@
       "flags": [
         "count_mismatch",
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 117,
+            "end": 123
+          },
+          {
+            "text": "sich",
+            "start": 124,
+            "end": 128
+          },
+          {
+            "text": "aus",
+            "start": 204,
+            "end": 207
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражає себе",
+            "start": 88,
+            "end": 100
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражатися",
       "proposition": "4.125",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt sich sprachlich durch eine interne Relation zwischen den sie darstellenden Sätzen aus"
@@ -4658,13 +5338,40 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 66,
+            "end": 72
+          },
+          {
+            "text": "sich",
+            "start": 73,
+            "end": 77
+          },
+          {
+            "text": "aus",
+            "start": 155,
+            "end": 158
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 62,
+            "end": 73
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "ausdrücken (sich)",
       "uk": "виражатися",
       "proposition": "5.131",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "drückt sich dies durch Beziehungen aus"
@@ -4675,7 +5382,34 @@
       },
       "flags": [
         "long_span"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "drückt",
+            "start": 61,
+            "end": 67
+          },
+          {
+            "text": "sich",
+            "start": 68,
+            "end": 72
+          },
+          {
+            "text": "aus",
+            "start": 96,
+            "end": 99
+          }
+        ],
+        "uk": [
+          {
+            "text": "виражається",
+            "start": 66,
+            "end": 77
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdrucksform",
@@ -4726,7 +5460,7 @@
       "de": "Ausdrucksweise",
       "uk": "спосіб вираження",
       "proposition": "5.526",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "ausdrucksweise",
@@ -4739,7 +5473,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Ausdrucksweise",
+            "start": 206,
+            "end": 220
+          }
+        ],
+        "uk": [
+          {
+            "text": "способу вираження",
+            "start": 183,
+            "end": 200
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Ausdrucksweise",
@@ -10585,7 +11336,7 @@
       "de": "bezeichnen",
       "uk": "позначати",
       "proposition": "3.24",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bezeichnet"
@@ -10597,7 +11348,24 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "bezeichnet",
+            "start": 387,
+            "end": 397
+          }
+        ],
+        "uk": [
+          {
+            "text": "позначає",
+            "start": 335,
+            "end": 343
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "bezeichnen",
@@ -10635,7 +11403,7 @@
       "de": "bezeichnen",
       "uk": "позначати",
       "proposition": "3.322",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bezeichnen",
@@ -10650,7 +11418,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "bezeichnen",
+            "start": 148,
+            "end": 158
+          }
+        ],
+        "uk": [
+          {
+            "text": "позначаємо",
+            "start": 71,
+            "end": 81
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "bezeichnen",
@@ -10748,7 +11533,7 @@
       "de": "bezeichnen",
       "uk": "позначати",
       "proposition": "4.061",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bezeichnet",
@@ -10762,7 +11547,29 @@
       },
       "flags": [
         "count_mismatch"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "bezeichnet",
+            "start": 252,
+            "end": 262
+          }
+        ],
+        "uk": [
+          {
+            "text": "позначає",
+            "start": 213,
+            "end": 221
+          },
+          {
+            "text": "позначає",
+            "start": 252,
+            "end": 260
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "bezeichnen",
@@ -10967,7 +11774,7 @@
       "de": "Bezeichnung",
       "uk": "позначення",
       "proposition": "3.322",
-      "status": "candidate_only",
+      "status": "context_verified",
       "candidates": {
         "de": [
           "bezeichnung",
@@ -10982,7 +11789,24 @@
       "flags": [
         "count_mismatch",
         "shared_candidate"
-      ]
+      ],
+      "selection": {
+        "de": [
+          {
+            "text": "Bezeichnung",
+            "start": 293,
+            "end": 304
+          }
+        ],
+        "uk": [
+          {
+            "text": "позначенні",
+            "start": 247,
+            "end": 257
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
     },
     {
       "de": "Bezeichnung",
