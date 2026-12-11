@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "c98985a04e51d983d50b43fc611d259d8af3fbcb",
+  "glossaryBlob": "2bf54354b5c79d41b14839f5e6283741518944ec",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -101359,6 +101359,38 @@
       }
     },
     {
+      "de": "sinnlos",
+      "uk": "безсмислений",
+      "proposition": "5.5351",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "sinnlose"
+        ],
+        "uk": [
+          "безсмислена"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "sinnlose",
+            "start": 837,
+            "end": 845
+          }
+        ],
+        "uk": [
+          {
+            "text": "безсмислена",
+            "start": 750,
+            "end": 761
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
       "de": "sinnvoll",
       "uk": "осмислений",
       "proposition": "3.13",
@@ -134850,10 +134882,10 @@
     }
   ],
   "repeatAudit": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "scope": "All glossary records processed; structural comparison to current glossary and exact-range validation against loaded bilingual corpus. Runtime highlighting not tested.",
     "articles": 508,
-    "links": 3553,
+    "links": 3554,
     "duplicateLinks": 0,
     "missingAuditLinks": 0,
     "obsoleteAuditLinks": 0,
@@ -134871,7 +134903,7 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "c98985a04e51d983d50b43fc611d259d8af3fbcb",
+      "data/glossary.json": "2bf54354b5c79d41b14839f5e6283741518944ec",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
       "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
@@ -134880,7 +134912,7 @@
       "data/tractatus3_de.json": "61297d151ab261f6bc73ee832616b5fe2c8fcb1a",
       "data/tractatus4.json": "9b070ca871ff73ad270afd0689e1b69362da8eb3",
       "data/tractatus4_de.json": "f911385de7d325dc2b6e8d5cd284f18627adb0ba",
-      "data/tractatus5.json": "c626a52e8b5dccec6d7b090b3ecc25d2e5d25c2a",
+      "data/tractatus5.json": "e89c4297a8b720384573ce5718bbda9aee839aa8",
       "data/tractatus5_de.json": "62d4ed896758f30f1d87d41eeb3616c804b698c1",
       "data/tractatus6.json": "427e946b81c0789b5854eeac20e5a3a500c6916f",
       "data/tractatus6_de.json": "79ffeb38d55eb4c7386c842c854cf0e221b1e7e2",
