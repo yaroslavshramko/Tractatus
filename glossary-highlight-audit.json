@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "5f885caf5f70dcb15daee1ab5fd040a8bbb3ea45",
+  "glossaryBlob": "38fe283a9f006937f6d3491db07e674dcbc2ddb0",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -103010,6 +103010,38 @@
       }
     },
     {
+      "de": "sprachlich",
+      "uk": "мовно",
+      "proposition": "4.125",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "sprachlich"
+        ],
+        "uk": [
+          "мовно"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "sprachlich",
+            "start": 78,
+            "end": 88
+          }
+        ],
+        "uk": [
+          {
+            "text": "мовно",
+            "start": 74,
+            "end": 79
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
       "de": "Sprachlogik",
       "uk": "логіка мови",
       "proposition": "4.002",
@@ -134992,8 +135024,8 @@
   "repeatAudit": {
     "date": "2026-12-11",
     "scope": "All glossary records processed; structural comparison to current glossary and exact-range validation against loaded bilingual corpus. Runtime highlighting not tested.",
-    "articles": 511,
-    "links": 3557,
+    "articles": 512,
+    "links": 3558,
     "duplicateLinks": 0,
     "missingAuditLinks": 0,
     "obsoleteAuditLinks": 0,
@@ -135011,7 +135043,7 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "5f885caf5f70dcb15daee1ab5fd040a8bbb3ea45",
+      "data/glossary.json": "38fe283a9f006937f6d3491db07e674dcbc2ddb0",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
       "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
