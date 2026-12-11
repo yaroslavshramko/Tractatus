@@ -4559,6 +4559,19 @@
     "pears": "contradiction"
   },
   {
+    "de": "Lautsprache",
+    "uk": [
+      {
+        "term": "усна мова",
+        "occurrences": [
+          "4.011"
+        ]
+      }
+    ],
+    "ogden": "spoken language",
+    "pears": "speech"
+  },
+  {
     "de": "Leben",
     "uk": [
       {

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "c9cef3b9aff26997da32a437a1f217f54ff1f74c",
+  "glossaryBlob": "5974f8f78fc33614985ae795d104a917012b3027",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -59213,6 +59213,38 @@
             "text": "суперечністю",
             "start": 596,
             "end": 608
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Lautsprache",
+      "uk": "усна мова",
+      "proposition": "4.011",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "lautsprache"
+        ],
+        "uk": [
+          "усної мови"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Lautsprache",
+            "start": 287,
+            "end": 298
+          }
+        ],
+        "uk": [
+          {
+            "text": "усної мови",
+            "start": 260,
+            "end": 270
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -134916,8 +134948,8 @@
   "repeatAudit": {
     "date": "2026-12-11",
     "scope": "All glossary records processed; structural comparison to current glossary and exact-range validation against loaded bilingual corpus. Runtime highlighting not tested.",
-    "articles": 509,
-    "links": 3555,
+    "articles": 510,
+    "links": 3556,
     "duplicateLinks": 0,
     "missingAuditLinks": 0,
     "obsoleteAuditLinks": 0,
@@ -134935,7 +134967,7 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "c9cef3b9aff26997da32a437a1f217f54ff1f74c",
+      "data/glossary.json": "5974f8f78fc33614985ae795d104a917012b3027",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
       "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
