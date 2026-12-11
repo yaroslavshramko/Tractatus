@@ -3906,6 +3906,20 @@
     "pears": "limit"
   },
   {
+    "de": "Grenzen der Sprache",
+    "uk": [
+      {
+        "term": "межі мови",
+        "occurrences": [
+          "5.6",
+          "5.62"
+        ]
+      }
+    ],
+    "ogden": "limits of language",
+    "pears": "limits of language"
+  },
+  {
     "de": "Grenzfall",
     "uk": [
       {

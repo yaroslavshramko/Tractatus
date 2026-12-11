@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "38fe283a9f006937f6d3491db07e674dcbc2ddb0",
+  "glossaryBlob": "1ad49330311d2a9af7bf9e6cbcdc998380062e95",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -53649,6 +53649,70 @@
             "text": "межі",
             "start": 67,
             "end": 71
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Grenzen der Sprache",
+      "uk": "межі мови",
+      "proposition": "5.6",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "Grenzen meiner Sprache"
+        ],
+        "uk": [
+          "Межі моєї мови"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Grenzen meiner Sprache",
+            "start": 4,
+            "end": 26
+          }
+        ],
+        "uk": [
+          {
+            "text": "Межі моєї мови",
+            "start": 0,
+            "end": 14
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Grenzen der Sprache",
+      "uk": "межі мови",
+      "proposition": "5.62",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "Grenzen der Sprache"
+        ],
+        "uk": [
+          "межі цієї мови"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Grenzen der Sprache",
+            "start": 278,
+            "end": 297
+          }
+        ],
+        "uk": [
+          {
+            "text": "межі цієї мови",
+            "start": 246,
+            "end": 260
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -135024,8 +135088,8 @@
   "repeatAudit": {
     "date": "2026-12-11",
     "scope": "All glossary records processed; structural comparison to current glossary and exact-range validation against loaded bilingual corpus. Runtime highlighting not tested.",
-    "articles": 512,
-    "links": 3558,
+    "articles": 513,
+    "links": 3560,
     "duplicateLinks": 0,
     "missingAuditLinks": 0,
     "obsoleteAuditLinks": 0,
@@ -135043,7 +135107,7 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "38fe283a9f006937f6d3491db07e674dcbc2ddb0",
+      "data/glossary.json": "1ad49330311d2a9af7bf9e6cbcdc998380062e95",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
       "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
