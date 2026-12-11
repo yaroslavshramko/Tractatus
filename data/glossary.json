@@ -5699,6 +5699,19 @@
     "pears": "notation"
   },
   {
+    "de": "Notensprache",
+    "uk": [
+      {
+        "term": "нотна мова",
+        "occurrences": [
+          "4.0141"
+        ]
+      }
+    ],
+    "ogden": "language of the musical score",
+    "pears": "language of musical notation"
+  },
+  {
     "de": "notwendig",
     "uk": [
       {
