@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "affc4ed2fa819cf3e599bbdccc5b7801d98b5787",
+  "glossaryBlob": "9d1806ea6aa2fe30239cebbc3bef930ce4ee7685",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -228,7 +228,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "2.225",
       "status": "context_verified",
       "candidates": {
@@ -236,7 +236,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -250,7 +250,7 @@
         ],
         "uk": [
           {
-            "text": "Апріорно",
+            "text": "A priori",
             "start": 0,
             "end": 8
           }
@@ -260,7 +260,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "3.04",
       "status": "context_verified",
       "candidates": {
@@ -268,7 +268,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -282,7 +282,7 @@
         ],
         "uk": [
           {
-            "text": "Апріорно",
+            "text": "A priori",
             "start": 0,
             "end": 8
           }
@@ -292,7 +292,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "3.05",
       "status": "context_verified",
       "candidates": {
@@ -300,7 +300,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -314,7 +314,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 21,
             "end": 29
           }
@@ -324,7 +324,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "5.55",
       "status": "context_verified",
       "candidates": {
@@ -332,7 +332,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -346,7 +346,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 16,
             "end": 24
           }
@@ -356,7 +356,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "5.5541",
       "status": "context_verified",
       "candidates": {
@@ -364,7 +364,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -378,7 +378,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 18,
             "end": 26
           }
@@ -388,7 +388,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "5.5571",
       "status": "context_verified",
       "candidates": {
@@ -396,7 +396,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -410,7 +410,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 15,
             "end": 23
           }
@@ -420,7 +420,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "6.3211",
       "status": "context_verified",
       "candidates": {
@@ -428,7 +428,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -442,7 +442,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 150,
             "end": 158
           }
@@ -452,7 +452,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорно",
+      "uk": "a priori",
       "proposition": "6.35",
       "status": "context_verified",
       "candidates": {
@@ -460,7 +460,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорно"
+          "a priori"
         ]
       },
       "flags": [],
@@ -474,7 +474,7 @@
         ],
         "uk": [
           {
-            "text": "апріорно",
+            "text": "a priori",
             "start": 207,
             "end": 215
           }
@@ -484,7 +484,7 @@
     },
     {
       "de": "a priori",
-      "uk": "апріорні",
+      "uk": "a priori",
       "proposition": "6.34",
       "status": "context_verified",
       "candidates": {
@@ -492,7 +492,7 @@
           "a priori"
         ],
         "uk": [
-          "апріорні"
+          "a priori"
         ]
       },
       "flags": [],
@@ -506,9 +506,9 @@
         ],
         "uk": [
           {
-            "text": "апріорні",
-            "start": 135,
-            "end": 143
+            "text": "a priori",
+            "start": 145,
+            "end": 153
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -31045,8 +31045,8 @@
         "uk": [
           {
             "text": "прозріння",
-            "start": 144,
-            "end": 153
+            "start": 135,
+            "end": 144
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -135271,18 +135271,18 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "affc4ed2fa819cf3e599bbdccc5b7801d98b5787",
+      "data/glossary.json": "9d1806ea6aa2fe30239cebbc3bef930ce4ee7685",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
-      "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
+      "data/tractatus2.json": "8728a487bcd7951066ab7ade4b31ac35ebd7a32f",
       "data/tractatus2_de.json": "0bd81c965be45042b64292fc8fc987100322f321",
-      "data/tractatus3.json": "a4bb06012f831a173e6eb6f18676718b19fa8386",
+      "data/tractatus3.json": "1ce33326431ead754ab36c8d99249911bcacedb6",
       "data/tractatus3_de.json": "61297d151ab261f6bc73ee832616b5fe2c8fcb1a",
       "data/tractatus4.json": "9b070ca871ff73ad270afd0689e1b69362da8eb3",
       "data/tractatus4_de.json": "f911385de7d325dc2b6e8d5cd284f18627adb0ba",
-      "data/tractatus5.json": "e89c4297a8b720384573ce5718bbda9aee839aa8",
+      "data/tractatus5.json": "cb8e5a257aaf10e44f3f781c3d8c643f632807ad",
       "data/tractatus5_de.json": "62d4ed896758f30f1d87d41eeb3616c804b698c1",
-      "data/tractatus6.json": "427e946b81c0789b5854eeac20e5a3a500c6916f",
+      "data/tractatus6.json": "79e0792e235b93e34815be77f0ebdde7808d1b95",
       "data/tractatus6_de.json": "79ffeb38d55eb4c7386c842c854cf0e221b1e7e2",
       "data/tractatus7.json": "04af6a6e3d81480457c007f883b4e7311eb69e53",
       "data/tractatus7_de.json": "0cd7f4e854001ef0ba82261ba208a77ba4e28b55"
