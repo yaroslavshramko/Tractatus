@@ -1941,6 +1941,20 @@
     "pears": "property"
   },
   {
+    "de": "Eigenschaft der Struktur",
+    "uk": [
+      {
+        "term": "властивість структури",
+        "occurrences": [
+          "4.122",
+          "6.12"
+        ]
+      }
+    ],
+    "ogden": "property of the structure",
+    "pears": "structural property"
+  },
+  {
     "de": "Eigenschaftswort",
     "uk": [
       {
@@ -4844,6 +4858,19 @@
     "pears": "logical operation"
   },
   {
+    "de": "logische Struktur",
+    "uk": [
+      {
+        "term": "логічна структура",
+        "occurrences": [
+          "6.3751"
+        ]
+      }
+    ],
+    "ogden": "logical structure",
+    "pears": "logical structure"
+  },
+  {
     "de": "logische Summe",
     "uk": [
       {
@@ -6305,6 +6332,19 @@
     ],
     "ogden": "relation",
     "pears": "relation"
+  },
+  {
+    "de": "Relation der Strukturen",
+    "uk": [
+      {
+        "term": "відношення структур",
+        "occurrences": [
+          "4.122"
+        ]
+      }
+    ],
+    "ogden": "relation of structures",
+    "pears": "structural relation"
   },
   {
     "de": "Resultat",

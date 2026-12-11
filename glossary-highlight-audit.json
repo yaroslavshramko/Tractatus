@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "f2a4c06c2ab8575e86168ae71e629a9088a696ff",
+  "glossaryBlob": "affc4ed2fa819cf3e599bbdccc5b7801d98b5787",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -29505,6 +29505,94 @@
             "text": "властивості",
             "start": 181,
             "end": 192
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Eigenschaft der Struktur",
+      "uk": "властивість структури",
+      "proposition": "4.122",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "Eigenschaften der Struktur",
+          "Eigenschaft der Struktur"
+        ],
+        "uk": [
+          "властивості структури",
+          "властивості структури"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Eigenschaften der Struktur",
+            "start": 99,
+            "end": 125
+          },
+          {
+            "text": "Eigenschaft der Struktur",
+            "start": 233,
+            "end": 257
+          }
+        ],
+        "uk": [
+          {
+            "text": "властивості структури",
+            "start": 95,
+            "end": 116
+          },
+          {
+            "text": "властивості структури",
+            "start": 208,
+            "end": 229
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Eigenschaft der Struktur",
+      "uk": "властивість структури",
+      "proposition": "6.12",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "Eigenschaften der Struktur",
+          "Eigenschaften der Struktur"
+        ],
+        "uk": [
+          "властивості структури",
+          "властивостями структури"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Eigenschaften der Struktur",
+            "start": 333,
+            "end": 359
+          },
+          {
+            "text": "Eigenschaften der Struktur",
+            "start": 441,
+            "end": 467
+          }
+        ],
+        "uk": [
+          {
+            "text": "властивості структури",
+            "start": 319,
+            "end": 340
+          },
+          {
+            "text": "властивостями структури",
+            "start": 446,
+            "end": 469
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -65608,6 +65696,38 @@
       }
     },
     {
+      "de": "logische Struktur",
+      "uk": "логічна структура",
+      "proposition": "6.3751",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "logische Struktur"
+        ],
+        "uk": [
+          "логічною структурою"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "logische Struktur",
+            "start": 135,
+            "end": 152
+          }
+        ],
+        "uk": [
+          {
+            "text": "логічною структурою",
+            "start": 134,
+            "end": 153
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
       "de": "logische Summe",
       "uk": "логічна сума",
       "proposition": "3.42",
@@ -80452,6 +80572,50 @@
             "text": "відношення",
             "start": 136,
             "end": 146
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Relation der Strukturen",
+      "uk": "відношення структур",
+      "proposition": "4.122",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "Relationen von Strukturen",
+          "Relation der Strukturen"
+        ],
+        "uk": [
+          "відношення структур",
+          "відношення структур"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Relationen von Strukturen",
+            "start": 198,
+            "end": 223
+          },
+          {
+            "text": "Relation der Strukturen",
+            "start": 301,
+            "end": 324
+          }
+        ],
+        "uk": [
+          {
+            "text": "відношення структур",
+            "start": 177,
+            "end": 196
+          },
+          {
+            "text": "відношення структур",
+            "start": 276,
+            "end": 295
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -135088,8 +135252,8 @@
   "repeatAudit": {
     "date": "2026-12-11",
     "scope": "All glossary records processed; structural comparison to current glossary and exact-range validation against loaded bilingual corpus. Runtime highlighting not tested.",
-    "articles": 513,
-    "links": 3560,
+    "articles": 516,
+    "links": 3564,
     "duplicateLinks": 0,
     "missingAuditLinks": 0,
     "obsoleteAuditLinks": 0,
@@ -135107,7 +135271,7 @@
     ],
     "remainingEditorial": [],
     "sourceBlobs": {
-      "data/glossary.json": "f2a4c06c2ab8575e86168ae71e629a9088a696ff",
+      "data/glossary.json": "affc4ed2fa819cf3e599bbdccc5b7801d98b5787",
       "data/tractatus1.json": "11dd68f37ec98795747b9426b06e4f0f80f57817",
       "data/tractatus1_de.json": "dc3f0948900ca88c488fcb3389c7867818a40cf8",
       "data/tractatus2.json": "6be18b058bfd41423198d296e38a9d86565434a3",
