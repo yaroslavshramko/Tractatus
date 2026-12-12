@@ -321,6 +321,85 @@ async function loadTractatus() {
   } catch(error) { console.error("Не вдалося завантажити основний текст Трактату:",error); tree.textContent="Не вдалося завантажити текст. Будь ласка, оновіть сторінку."; }
 }
 window.tractatusReady = loadTractatus();
+// General commentaries are attached to the author's note, outside the proposition tree.
+window.generalCommentariesReady = fetchJson("data/general-commentaries.json");
+const generalCommentaryBlocks = new Map();
+const generalCommentariesMounted = window.generalCommentariesReady.then(entries => {
+  const note = document.querySelector("#tractatus > .author-note");
+  if (!note || !Array.isArray(entries)) return;
+  const container = document.createElement("div");
+  container.className = "general-commentaries";
+  note.after(container);
+  entries.forEach(entry => {
+    const block = document.createElement("section");
+    block.className = "section-commentary general-commentary";
+    block.id = "general-commentary-" + entry.id;
+    block.hidden = true;
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "section-commentary-toggle";
+    toggle.setAttribute("aria-expanded", "false");
+    const heading = document.createElement("span");
+    heading.className = "section-commentary-title";
+    heading.textContent = entry.title;
+    toggle.appendChild(heading);
+    const content = document.createElement("div");
+    content.className = "section-commentary-content";
+    content.id = block.id + "-content";
+    content.hidden = true;
+    toggle.setAttribute("aria-controls", content.id);
+    const body = document.createElement("div");
+    body.className = "section-commentary-body";
+    body.innerHTML = entry.content;
+    content.appendChild(body);
+    block.append(toggle, content);
+    const icon = document.createElement("button");
+    icon.type = "button";
+    icon.className = "general-commentary-icon";
+    icon.title = "Загальний коментар";
+    icon.setAttribute("aria-label", "Загальний коментар");
+    icon.setAttribute("aria-expanded", "false");
+    icon.setAttribute("aria-controls", block.id);
+    icon.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v14h5M4 11h5M4 4h5M12 4h8M12 11h8M12 18h8"/></svg>';
+    const setContent = open => {
+      toggle.setAttribute("aria-expanded", String(open));
+      content.hidden = !open;
+    };
+    const setBlock = open => {
+      block.hidden = !open;
+      icon.setAttribute("aria-expanded", String(open));
+      if (!open) setContent(false);
+    };
+    icon.addEventListener("click", () => setBlock(block.hidden));
+    toggle.addEventListener("click", () => setContent(content.hidden));
+    container.append(icon, block);
+    generalCommentaryBlocks.set(entry.id, {block, setBlock, setContent});
+  });
+}).catch(error => console.error("Не вдалося завантажити загальні коментарі:", error));
+window.openGeneralCommentary = async function (id) {
+  await generalCommentariesMounted;
+  await window.tractatusReady;
+  const entry = generalCommentaryBlocks.get(id);
+  if (!entry) return false;
+  showSection("tractatus");
+  if (document.body.classList.contains("language-mode-de")) document.querySelector('.language-button[data-language="uk"]')?.click();
+  entry.setBlock(true);
+  entry.setContent(true);
+  history.replaceState(null, "", "#" + entry.block.id);
+  requestAnimationFrame(() => requestAnimationFrame(() => entry.block.scrollIntoView({behavior: "smooth", block: "start"})));
+  return true;
+};
+generalCommentariesMounted.then(() => {
+  const match = location.hash.match(/^#general-commentary-([a-z0-9-]+)$/);
+  if (!match) return;
+  const navigation = performance.getEntriesByType("navigation")[0];
+  if (navigation?.type === "reload") {
+    history.replaceState(null, "", "#tractatus");
+    return;
+  }
+  window.openGeneralCommentary(match[1]);
+});
+
 window.openSectionCommentary = async function (section) {
   await window.tractatusReady;
   const block = document.getElementById("commentary-" + section);

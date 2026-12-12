@@ -114,3 +114,35 @@
       body.innerHTML = '<tr><td colspan="2" class="comments-index-empty">Не вдалося завантажити покажчик.</td></tr>';
     });
 })();
+
+(() => {
+  const body = document.getElementById("general-comments-index-body");
+  if (!body) return;
+  window.generalCommentariesReady.then(entries => {
+    if (!Array.isArray(entries)) throw new Error("Invalid general commentaries");
+    if (!entries.length) {
+      body.innerHTML = '<tr><td class="comments-index-empty">Коментарів поки немає.</td></tr>';
+      return;
+    }
+    const fragment = document.createDocumentFragment();
+    entries.forEach(entry => {
+      const row = document.createElement("tr");
+      const topic = document.createElement("td");
+      const link = document.createElement("a");
+      link.className = "comments-index-link";
+      link.href = "#general-commentary-" + entry.id;
+      link.textContent = entry.title;
+      link.addEventListener("click", async event => {
+        event.preventDefault();
+        if (!await window.openGeneralCommentary(entry.id)) alert("Не вдалося знайти загальний коментар.");
+      });
+      topic.appendChild(link);
+      row.appendChild(topic);
+      fragment.appendChild(row);
+    });
+    body.replaceChildren(fragment);
+  }).catch(error => {
+    console.error("General comments index:", error);
+    body.innerHTML = '<tr><td class="comments-index-empty">Не вдалося завантажити покажчик.</td></tr>';
+  });
+})();
