@@ -218,5 +218,3 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 
 /* Reduce only the diagram of the fourth section's hierarchy. */
 .general-commentary .section-commentary-body figure img[src="assets/commentary-numbering-1.png"]{max-width:75%}
-.general-commentary .section-commentary-body figure img[src="assets/commentary-numbering-1.png"] + figcaption{font-size:.69em}
-
