@@ -141,6 +141,7 @@
 #tractatus-tree > .proposition.open:has(.proposition[data-number="1.2"].open) + .section-commentary[data-section="1"]{display:block}
 #tractatus-tree > .proposition[data-number="2"].open:has(.proposition[data-number="2.22"].open) + .section-commentary[data-section="2"]{display:block}
 #tractatus-tree > .proposition[data-number="3"].open + .section-commentary[data-section="3"]{display:block}
+#tractatus-tree > .proposition[data-number="4"].open:has(.proposition[data-number="4.5"].open) + .section-commentary[data-section="4"]{display:block}
 body.language-mode-de #tractatus-tree > .section-commentary{display:none!important}
 
 /* Book marker stays to the left of the final nested branch's vertical rule. */
@@ -191,8 +192,8 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 }
 
 /* Preserve the source document’s separate quotations and displayed equations. */
-#commentary-3 .section-commentary-body blockquote{margin:0 0 .8em 1.6em;padding:0;font:inherit}
-#commentary-3 .section-commentary-body math[display="block"]{margin:.7em auto 1em;max-width:100%;overflow-x:auto}
+#commentary-3 .section-commentary-body blockquote,#commentary-4 .section-commentary-body blockquote{margin:0 0 .8em 1.6em;padding:0;font:inherit}
+#commentary-3 .section-commentary-body math[display="block"],#commentary-4 .section-commentary-body math[display="block"]{margin:.7em auto 1em;max-width:100%;overflow-x:auto}
 
 /* Glossary test: color only, preserving typography. */
 ::highlight(glossary-term-match) { color: #B22222; }
