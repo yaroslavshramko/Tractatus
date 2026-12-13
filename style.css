@@ -215,3 +215,6 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 /* Keep the two commentary subsection titles close to their tables. */
 #comments .comments-subsection > h3{margin-bottom:6px}
 #comments .comments-subsection > h3 + .comments-index .comments-index-table{margin-top:0}
+
+/* Reduce only the diagram of the fourth section's hierarchy. */
+.general-commentary .section-commentary-body figure img[src="assets/commentary-numbering-1.png"]{max-width:75%}
