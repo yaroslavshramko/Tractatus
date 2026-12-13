@@ -221,3 +221,6 @@ body.language-mode-de .section-commentary-icon{display:none!important}
 
 /* Separate the general-comments table from the following subsection title. */
 #comments .comments-subsection > .comments-index + h3{margin-top:28px}
+
+/* Reduce the sequential-development diagram independently of its caption. */
+.general-commentary .section-commentary-body figure img[src="assets/commentary-numbering-2.png"]{max-width:50%}
