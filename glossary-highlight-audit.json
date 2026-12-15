@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "9d1806ea6aa2fe30239cebbc3bef930ce4ee7685",
+  "glossaryBlob": "89cb41d6075eceb58acb149601e89fd350c241f5",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -104616,6 +104616,38 @@
             "text": "субстанцією",
             "start": 224,
             "end": 235
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "substanzlos",
+      "uk": "позбавлений субстанції",
+      "proposition": "5.143",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "substanzloser"
+        ],
+        "uk": [
+          "позбавлений субстанції"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "substanzloser",
+            "start": 341,
+            "end": 354
+          }
+        ],
+        "uk": [
+          {
+            "text": "позбавлений субстанції",
+            "start": 307,
+            "end": 329
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"

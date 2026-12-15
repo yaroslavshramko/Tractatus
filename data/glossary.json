@@ -7632,6 +7632,19 @@
     "pears": "substance"
   },
   {
+    "de": "substanzlos",
+    "uk": [
+      {
+        "term": "позбавлений субстанції",
+        "occurrences": [
+          "5.143"
+        ]
+      }
+    ],
+    "ogden": "substance-less",
+    "pears": "unsubstantial"
+  },
+  {
     "de": "Substitutionsmethode",
     "uk": [
       {
