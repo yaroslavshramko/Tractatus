@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "89cb41d6075eceb58acb149601e89fd350c241f5",
+  "glossaryBlob": "7e7928050df309b7b07fdce04ba3337a99f387f7",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -105392,6 +105392,38 @@
     {
       "de": "Symbol",
       "uk": "символ",
+      "proposition": "4.465",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "symbols"
+        ],
+        "uk": [
+          "символу"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Symbols",
+            "start": 165,
+            "end": 172
+          }
+        ],
+        "uk": [
+          {
+            "text": "символу",
+            "start": 130,
+            "end": 137
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Symbol",
+      "uk": "символ",
       "proposition": "4.4661",
       "status": "context_verified",
       "candidates": {
@@ -105918,6 +105950,38 @@
             "text": "символах",
             "start": 431,
             "end": 439
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Symbol",
+      "uk": "символ",
+      "proposition": "6.126",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "symbols"
+        ],
+        "uk": [
+          "символу"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Symbols",
+            "start": 94,
+            "end": 101
+          }
+        ],
+        "uk": [
+          {
+            "text": "символу",
+            "start": 79,
+            "end": 86
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
