@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "ce3b083f31367eb8318397c96d784932562ded1c",
+  "glossaryBlob": "55e770117f2ab5a230cf2b27673912eb4d86a359",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -106014,6 +106014,82 @@
             "text": "символіці",
             "start": 184,
             "end": 193
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Symbolismus",
+      "uk": "символізм",
+      "proposition": "4.4611",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "symbolismus",
+          "symbolismus"
+        ],
+        "uk": [
+          "символізму",
+          "символізму"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Symbolismus",
+            "start": 71,
+            "end": 82
+          },
+          {
+            "text": "Symbolismus",
+            "start": 117,
+            "end": 128
+          }
+        ],
+        "uk": [
+          {
+            "text": "символізму",
+            "start": 65,
+            "end": 75
+          },
+          {
+            "text": "символізму",
+            "start": 113,
+            "end": 123
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "Symbolismus",
+      "uk": "символізм",
+      "proposition": "5.452",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "symbolismus"
+        ],
+        "uk": [
+          "символізму"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "Symbolismus",
+            "start": 43,
+            "end": 54
+          }
+        ],
+        "uk": [
+          {
+            "text": "символізму",
+            "start": 26,
+            "end": 36
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
