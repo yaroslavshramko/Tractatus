@@ -106422,13 +106422,19 @@
         ],
         "uk": [
           {
+            "start": 105,
+            "end": 111,
+            "text": "фактом"
+          },
+          {
             "text": "фактом",
             "start": 140,
             "end": 146
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      },
+      "notes": "Ukrainian noun supplied in German elliptical positive-fact construction; all explicit Ukrainian fact forms selected."
     },
     {
       "de": "Tatsache",
@@ -106790,6 +106796,11 @@
             "end": 163
           },
           {
+            "start": 206,
+            "end": 210,
+            "text": "факт"
+          },
+          {
             "text": "факту",
             "start": 214,
             "end": 219
@@ -106801,7 +106812,8 @@
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
-      }
+      },
+      "notes": "Ukrainian noun supplied in German elliptical positive-fact construction; all explicit Ukrainian fact forms selected."
     },
     {
       "de": "Tatsache",
