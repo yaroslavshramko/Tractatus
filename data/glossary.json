@@ -7844,6 +7844,20 @@
     "pears": "tautology"
   },
   {
+    "de": "tautologisch",
+    "uk": [
+      {
+        "term": "тавтологічний",
+        "occurrences": [
+          "4.46",
+          "6.1231"
+        ]
+      }
+    ],
+    "ogden": "tautological, tautologous",
+    "pears": "tautological"
+  },
+  {
     "de": "Tod",
     "uk": [
       {

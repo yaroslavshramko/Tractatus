@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "7c03767ea88ada477778501af7c4e40963534ded",
+  "glossaryBlob": "1a7c289a147874b7c381b7f0e2202622fed8f383",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -108440,6 +108440,70 @@
             "text": "тавтологією",
             "start": 492,
             "end": 503
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "tautologisch",
+      "uk": "тавтологічний",
+      "proposition": "4.46",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "tautologisch"
+        ],
+        "uk": [
+          "тавтологічними"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "tautologisch",
+            "start": 216,
+            "end": 228
+          }
+        ],
+        "uk": [
+          {
+            "text": "тавтологічними",
+            "start": 187,
+            "end": 201
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "tautologisch",
+      "uk": "тавтологічний",
+      "proposition": "6.1231",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "tautologisch"
+        ],
+        "uk": [
+          "тавтологічним"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "tautologisch",
+            "start": 188,
+            "end": 200
+          }
+        ],
+        "uk": [
+          {
+            "text": "тавтологічним",
+            "start": 167,
+            "end": 180
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
