@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "55e770117f2ab5a230cf2b27673912eb4d86a359",
+  "glossaryBlob": "ddce6a29d201842c32c3091095add84f69bcb78c",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -106014,6 +106014,38 @@
             "text": "символіці",
             "start": 184,
             "end": 193
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "symbolisieren",
+      "uk": "символізувати",
+      "proposition": "5.4733",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "symbolisiert"
+        ],
+        "uk": [
+          "символізує"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "symbolisiert",
+            "start": 478,
+            "end": 490
+          }
+        ],
+        "uk": [
+          {
+            "text": "символізує",
+            "start": 448,
+            "end": 458
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
