@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "9243b32a8490838bab300206d71c988421badb15",
+  "glossaryBlob": "46f289ada9bfdd96e55ae8522d2eee1c3c6231f7",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -83952,7 +83952,7 @@
     },
     {
       "de": "Sagbare",
-      "uk": "те, що сказати можна",
+      "uk": "те, що можна сказати",
       "proposition": "4.115",
       "status": "context_verified",
       "candidates": {
