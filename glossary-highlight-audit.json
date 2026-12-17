@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "f34b3d094e2aac1d69835f1e8a45c555be91e9b9",
+  "glossaryBlob": "9243b32a8490838bab300206d71c988421badb15",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -25195,8 +25195,8 @@
         "uk": [
           {
             "text": "репрезентуючи",
-            "start": 32,
-            "end": 45
+            "start": 48,
+            "end": 61
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -83952,7 +83952,7 @@
     },
     {
       "de": "Sagbare",
-      "uk": "вимовне",
+      "uk": "те, що сказати можна",
       "proposition": "4.115",
       "status": "context_verified",
       "candidates": {
@@ -83960,7 +83960,7 @@
           "sagbare"
         ],
         "uk": [
-          "вимовне"
+          "те, що сказати можна"
         ]
       },
       "flags": [],
@@ -83974,9 +83974,9 @@
         ],
         "uk": [
           {
-            "text": "вимовне",
-            "start": 46,
-            "end": 53
+            "text": "те, що сказати можна",
+            "start": 62,
+            "end": 82
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -110514,7 +110514,7 @@
     },
     {
       "de": "Unsagbare",
-      "uk": "невимовне",
+      "uk": "те, чого не можна сказати",
       "proposition": "4.115",
       "status": "context_verified",
       "candidates": {
@@ -110522,7 +110522,7 @@
           "unsagbare"
         ],
         "uk": [
-          "невимовне"
+          "те, чого не можна сказати"
         ]
       },
       "flags": [],
@@ -110536,9 +110536,9 @@
         ],
         "uk": [
           {
-            "text": "невимовне",
+            "text": "те, чого не можна сказати",
             "start": 16,
-            "end": 25
+            "end": 41
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
