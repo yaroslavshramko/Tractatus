@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "1a7c289a147874b7c381b7f0e2202622fed8f383",
+  "glossaryBlob": "df52ca5f8b9bfc678e7243562f4417108b8d4cc6",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
