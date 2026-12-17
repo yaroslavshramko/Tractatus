@@ -108519,7 +108519,7 @@
           "tod"
         ],
         "uk": [
-          "смерті"
+          "смертю"
         ]
       },
       "flags": [],
@@ -108533,9 +108533,9 @@
         ],
         "uk": [
           {
-            "text": "смерті",
-            "start": 15,
-            "end": 21
+            "text": "смертю",
+            "start": 14,
+            "end": 20
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -123584,8 +123584,8 @@
         "uk": [
           {
             "text": "світ",
-            "start": 22,
-            "end": 26
+            "start": 21,
+            "end": 25
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
