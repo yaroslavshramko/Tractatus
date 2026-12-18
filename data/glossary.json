@@ -8083,7 +8083,10 @@
       {
         "term": "нескінченний",
         "occurrences": [
-          "4.463"
+          "2.0131",
+          "4.463",
+          "5.43",
+          "6.4311"
         ]
       },
       {
@@ -8096,7 +8099,7 @@
         ]
       }
     ],
-    "ogden": "infinite, infinitely",
+    "ogden": "infinite, infinitely, endless",
     "pears": "infinite, infinitely"
   },
   {

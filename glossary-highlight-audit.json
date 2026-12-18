@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "73bb2c889a148cb316f558b8291f81588a822341",
+  "glossaryBlob": "f99d6e6d56854943346d3107c06e6d0f90d87918",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -109768,6 +109768,38 @@
     {
       "de": "unendlich",
       "uk": "нескінченний",
+      "proposition": "2.0131",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "unendlichen"
+        ],
+        "uk": [
+          "нескінченному"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "unendlichen",
+            "start": 33,
+            "end": 44
+          }
+        ],
+        "uk": [
+          {
+            "text": "нескінченному",
+            "start": 36,
+            "end": 49
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "unendlich",
+      "uk": "нескінченний",
       "proposition": "4.463",
       "status": "context_verified",
       "candidates": {
@@ -109792,6 +109824,70 @@
             "text": "нескінченний",
             "start": 311,
             "end": 323
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "unendlich",
+      "uk": "нескінченний",
+      "proposition": "5.43",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "unendliche"
+        ],
+        "uk": [
+          "нескінченна"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "unendliche",
+            "start": 175,
+            "end": 185
+          }
+        ],
+        "uk": [
+          {
+            "text": "нескінченна",
+            "start": 147,
+            "end": 158
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "unendlich",
+      "uk": "нескінченний",
+      "proposition": "6.4311",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "unendliche"
+        ],
+        "uk": [
+          "нескінченну"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "unendliche",
+            "start": 95,
+            "end": 105
+          }
+        ],
+        "uk": [
+          {
+            "text": "нескінченну",
+            "start": 80,
+            "end": 91
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
@@ -109860,12 +109956,10 @@
       "status": "context_verified",
       "candidates": {
         "de": [
-          "unendlich",
-          "unendliche"
+          "unendlich"
         ],
         "uk": [
-          "нескінченно",
-          "нескінченна"
+          "нескінченно"
         ]
       },
       "flags": [],
@@ -109875,11 +109969,6 @@
             "text": "unendlich",
             "start": 26,
             "end": 35
-          },
-          {
-            "text": "unendliche",
-            "start": 175,
-            "end": 185
           }
         ],
         "uk": [
@@ -109887,11 +109976,6 @@
             "text": "нескінченно",
             "start": 43,
             "end": 54
-          },
-          {
-            "text": "нескінченна",
-            "start": 147,
-            "end": 158
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
