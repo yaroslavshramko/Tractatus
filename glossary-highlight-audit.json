@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "f99d6e6d56854943346d3107c06e6d0f90d87918",
+  "glossaryBlob": "187a9e073dcdacba2c89319eed7ea2c62bb8314b",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -33564,6 +33564,38 @@
             "text": "відчуваємо",
             "start": 36,
             "end": 46
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "endlich",
+      "uk": "скінченний",
+      "proposition": "5.32",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "endlichen"
+        ],
+        "uk": [
+          "скінченної"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "endlichen",
+            "start": 72,
+            "end": 81
+          }
+        ],
+        "uk": [
+          {
+            "text": "скінченної",
+            "start": 64,
+            "end": 74
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"

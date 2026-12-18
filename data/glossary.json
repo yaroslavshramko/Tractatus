@@ -2297,6 +2297,19 @@
     "pears": "strike"
   },
   {
+    "de": "endlich",
+    "uk": [
+      {
+        "term": "скінченний",
+        "occurrences": [
+          "5.32"
+        ]
+      }
+    ],
+    "ogden": "finite",
+    "pears": "finite"
+  },
+  {
     "de": "entgegengesetzt",
     "uk": [
       {
