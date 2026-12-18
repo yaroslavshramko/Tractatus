@@ -1770,6 +1770,20 @@
     "pears": "definition"
   },
   {
+    "de": "denkbar",
+    "uk": [
+      {
+        "term": "мислимий",
+        "occurrences": [
+          "3.001",
+          "3.02"
+        ]
+      }
+    ],
+    "ogden": "thinkable",
+    "pears": "thinkable"
+  },
+  {
     "de": "Denkbare",
     "uk": [
       {

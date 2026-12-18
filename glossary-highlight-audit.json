@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "purpose": "Working audit only; not consumed by live highlighting. Candidates and morphology screening are not contextual validation.",
-  "glossaryBlob": "46f289ada9bfdd96e55ae8522d2eee1c3c6231f7",
+  "glossaryBlob": "73bb2c889a148cb316f558b8291f81588a822341",
   "statusDefinitions": {
     "candidate_only": "Automatic candidates, not approved",
     "morphology_screened": "Preliminary morphology filter; contextual validation still required",
@@ -26307,6 +26307,70 @@
             "text": "Означення",
             "start": 0,
             "end": 9
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "denkbar",
+      "uk": "мислимий",
+      "proposition": "3.001",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "denkbar"
+        ],
+        "uk": [
+          "мислимим"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "denkbar",
+            "start": 21,
+            "end": 28
+          }
+        ],
+        "uk": [
+          {
+            "text": "мислимим",
+            "start": 14,
+            "end": 22
+          }
+        ],
+        "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
+      }
+    },
+    {
+      "de": "denkbar",
+      "uk": "мислимий",
+      "proposition": "3.02",
+      "status": "context_verified",
+      "candidates": {
+        "de": [
+          "denkbar"
+        ],
+        "uk": [
+          "мислимим"
+        ]
+      },
+      "flags": [],
+      "selection": {
+        "de": [
+          {
+            "text": "denkbar",
+            "start": 68,
+            "end": 75
+          }
+        ],
+        "uk": [
+          {
+            "text": "мислимим",
+            "start": 71,
+            "end": 79
           }
         ],
         "coordinateSystem": "UTF-16 offsets in HTML with br replaced by newline and tags removed"
